@@ -1,0 +1,81 @@
+== ubusd strings (selected) ==
+accept
+ubus.object.remove
+ubus.object.add
+ubus.
+ubus.acl.sequence
+/var/run/ubus/ubus.sock
+ubusd
+  -s <socket>:		Set the unix domain socket to listen on
+listen
+
+== procd strings (selected) ==
+/lib/ld-musl-x86_64.so.1
+/proc/seAWAVAUL
+/sbin/ubAWAVAUATUSH
+/.dockerenv
+/pantavisor
+/dev
+/dev/watchdog
+/bin/sh
+/etc/hotplug.d
+/sbin/ujail
+/dev/null
+/sbin/askfirst
+/sys/%s/loading
+/sys/%s/data
+/usr/libexec/validate_firmware_image
+
+== combined.img last 256 bytes ==
+0000000  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0  \0
+*
+0000400
+== part1 last 64k nonzero? ==
+last 1MiB all zero: True
+last nonzero byte offset: 23256916 of 126353408 trailing zero bytes: 103096491
+addpart
+brctl
+chroot
+crond
+delpart
+dnsmasq
+dropbear
+e2fsck
+fsck.ext2
+fsck.ext3
+fsck.ext4
+grub-bios-setup
+mke2fs
+mkfs.ext2
+mkfs.ext3
+mkfs.ext4
+mkfs.f2fs
+nft
+ntpd
+ntpd-hotplug
+odhcp6c
+odhcpd
+odhcpd-update
+opkg-key
+partx
+pppd
+px5g
+uhttpd
+cgi-io
+login.sh
+logread-ubox
+luci-peeraddr
+network
+package-manager-call
+syslog-wrapper
+validate_firmware_image
+rootfs/lib/upgrade/fwtool.sh:1:fwtool_check_signature() {
+rootfs/lib/upgrade/fwtool.sh:12:	if ! fwtool -q -s /tmp/sysupgrade.ucert "$1"; then
+rootfs/lib/upgrade/fwtool.sh:21:	fwtool -q -T -s /dev/null "$1" | \
+common.sh
+do_stage2
+fwtool.sh
+keep.d
+platform.sh
+stage2
+tar.sh

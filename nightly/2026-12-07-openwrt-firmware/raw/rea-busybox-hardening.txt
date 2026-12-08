@@ -1,0 +1,139 @@
+evidence_id: ev_560000dc870580843aec402219fbaa31fd289eaa4df41055e1d1eedd9d15345e
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: 5c9d6e5a60a65ff07c38bc689452cafefc1489b4f1650a53eaf0b0e1a1d60458
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: busybox
+  local_path: /home/hatch/workspace/rea-nightly/2026-12-07-openwrt-firmware/raw/work/rootfs/bin/busybox
+provider:
+  id: rea-binary-hardening
+  name: REA binary hardening parser
+  version: "1"
+analysis_profile: null
+predicate_type: rea.analysis
+operation: inspect_binary_hardening
+parameters:
+  path: /home/hatch/workspace/rea-nightly/2026-12-07-openwrt-firmware/raw/work/rootfs/bin/busybox
+  max_file_bytes: 67108864
+raw_result: null
+normalized_result:
+  artifact:
+    path: /home/hatch/workspace/rea-nightly/2026-12-07-openwrt-firmware/raw/work/rootfs/bin/busybox
+    sha256: 5c9d6e5a60a65ff07c38bc689452cafefc1489b4f1650a53eaf0b0e1a1d60458
+    bytes: 401426
+  format: elf
+  images[1]:
+    - format: elf
+      status: parsed
+      reason: null
+      architecture: x86_64
+      bits: 64
+      byte_order: little
+      machine: 62
+      slice: null
+      rows[10]:
+        - property: pie
+          state: disabled
+          confidence: observed
+          basis: e_type is ET_EXEC.
+          location:
+            offset: 16
+            bytes: 2
+          note: null
+          next_probe: null
+        - property: nx
+          state: enabled
+          confidence: observed
+          basis: PT_GNU_STACK p_flags does not include PF_X.
+          location:
+            offset: 572
+            bytes: 4
+          note: null
+          next_probe: null
+        - property: relro
+          state: enabled
+          confidence: derived
+          basis: PT_GNU_RELRO is present and BIND_NOW is set.
+          location:
+            offset: 624
+            bytes: 56
+          note: null
+          next_probe: null
+        - property: stack_protector
+          state: enabled
+          confidence: observed
+          basis: Undefined dynamic symbol __stack_chk_fail is present.
+          location:
+            offset: 10674
+            bytes: 16
+          note: null
+          next_probe: null
+        - property: fortify
+          state: unknown
+          confidence: observed
+          basis: No fortify symbol was found in the dynamic symbol table. A static or stripped image can omit those imports while still using FORTIFY.
+          location: null
+          note: No fortify symbol was found in the dynamic symbol table. A static or stripped image can omit those imports while still using FORTIFY.
+          next_probe: null
+        - property: cet_ibt_shstk
+          state: disabled
+          confidence: observed
+          basis: CET IBT and SHSTK GNU property note is absent. These bits are opt-in.
+          location: null
+          note: null
+          next_probe: null
+        - property: aarch64_bti_pac
+          state: not_applicable
+          confidence: observed
+          basis: AArch64 BTI and PAC notes apply to a different architecture.
+          location: null
+          note: null
+          next_probe: null
+        - property: rpath
+          state: disabled
+          confidence: observed
+          basis: DT_RPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: runpath
+          state: disabled
+          confidence: observed
+          basis: DT_RUNPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: stripped
+          state: unknown
+          confidence: observed
+          basis: "Section headers are absent, so SHT_SYMTAB presence is unknown."
+          location: null
+          note: A missing section header table does not establish that the image was stripped.
+          next_probe: null
+  limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+confidence: derived
+authority: shipped-artifact
+environment: null
+limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+relationship_coverage: null
+locations[5]:
+  - kind: artifact-path
+    path: /home/hatch/workspace/rea-nightly/2026-12-07-openwrt-firmware/raw/work/rootfs/bin/busybox
+  - kind: file-offset-range
+    start: 16
+    end: 18
+  - kind: file-offset-range
+    start: 572
+    end: 576
+  - kind: file-offset-range
+    start: 624
+    end: 680
+  - kind: file-offset-range
+    start: 10674
+    end: 10690
+evidence_links: []
+caller_input_path: raw/work/rootfs/bin/busybox

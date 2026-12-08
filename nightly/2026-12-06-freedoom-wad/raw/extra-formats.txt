@@ -1,0 +1,29 @@
+freedoom1.wad
+  PLAYPAL: [(10557296, 10752)]
+  COLORMAP: [(10568048, 8704)]
+  PNAMES: [(10904056, 8396)]
+  TEXTURE1: [(10852768, 43350)]
+  TEXTURE2: [(10896120, 7936)]
+  DEHACKED: [(10598620, 20938)]
+  GENMIDI: [(10576752, 11908)]
+  PLAYPAL size 10752 = 14 palettes x 768 (14 expected: 8*damage ramp etc), first RGB [0, 0, 0]
+  COLORMAP size 8704 = 34 maps x 256 (34 expected)
+  PNAMES count 1049, size 8396, expected 8396
+  TEXTURE1 count 801, first texture b'AASTINKY' 32x72
+  patch PLAYA1: 36x56 offset=(18,54) size=1680 colofs_first=152
+  DEHACKED head: Patch File for DeHackEd v3.0 | Doom version = 19 | Patch format = 6 |  | # SPDX-License-Identifier: BSD-3-Clause |  | # The following changes turn on full brightness for a few firing frames, | # since these they sh
+freedoom2.wad
+  PLAYPAL: [(9059884, 10752)]
+  COLORMAP: [(9070636, 8704)]
+  PNAMES: [(9285504, 8436)]
+  TEXTURE1: [(9234352, 51152)]
+  DEHACKED: [(9101208, 20934)]
+  GENMIDI: [(9079340, 11908)]
+  PLAYPAL size 10752 = 14 palettes x 768 (14 expected: 8*damage ramp etc), first RGB [0, 0, 0]
+  COLORMAP size 8704 = 34 maps x 256 (34 expected)
+  PNAMES count 1054, size 8436, expected 8436
+  TEXTURE1 count 963, first texture b'AASHITTY' 64x64
+  patch PLAYA1: 36x56 offset=(18,54) size=1680 colofs_first=152
+  DEHACKED head: Patch File for DeHackEd v3.0 | Doom version = 19 | Patch format = 6 |  | # SPDX-License-Identifier: BSD-3-Clause |  | # The following changes turn on full brightness for a few firing frames, | # since these they sh
+freedoom1.wad: out-of-bounds lumps=0 overlapping non-empty spans=0 (overlaps expected: zero-size markers + shared data)
+freedoom2.wad: out-of-bounds lumps=0 overlapping non-empty spans=0 (overlaps expected: zero-size markers + shared data)

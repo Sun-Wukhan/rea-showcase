@@ -1,0 +1,19 @@
+combined.img: 126353408 bytes = 120.5 MiB, sha256=1eef7162a4d77be7c96f10146519d29f3ff8a362cff162d115c178ea4038493f
+boot signature: 55aa
+MBR part 1: boot=0x80 type=0x83 (FAT/EFI-ish) start_lba=512 sectors=32768 bytes=16777216 offset=262144
+MBR part 2: boot=0x00 type=0x83 (FAT/EFI-ish) start_lba=33792 sectors=212992 bytes=109051904 offset=17301504
+first 64 bytes hex: eb639000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+GRUB magic search: 384 384
+
+-- part1 (16777216 bytes) first16=00000000000000000000000000000000 ascii=b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+   jump: 000000 OEM: b'\x00\x00\x00\x00\x00\x00\x00\x00' bytes/sector: 0 sectors/cluster: 0 reserved: 0 fats: 0 media: 0x0 label@0x47: b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00' fstype@0x36: b'\x00\x00\x00\x00\x00'  @0x52: b'\x00\x00\x00\x00\x00'
+   HdrS (bzImage header) at offset in partition: 492034
+   'Linux version' string at: -1 b''
+   GRUB string at: 328064
+
+-- part2 (109051904 bytes) first16=687371731f060000c4bb596800000400 ascii=b'hsqs\x1f\x06\x00\x00\xc4\xbbYh\x00\x00\x04\x00'
+Traceback (most recent call last):
+  File "/tmp/parse2.py", line 18, in <module>
+    fmt="<IHHHHHHHIIIIHHHHHHQQQQQQQQQQ"; sb=struct.unpack(fmt, data[:96])
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+struct.error: unpack requires a buffer of 126 bytes

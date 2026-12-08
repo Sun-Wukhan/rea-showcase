@@ -1,0 +1,7 @@
+Usage of /home/hatch/workspace/k67/dist/k67-linux-amd64:
+  -demo
+    	force the demo cluster
+  -namespace string
+    	namespace for a real cluster (default "default")
+  -once string
+    	non-interactive: render one view (pods|deployments|services|nodes|events), or 'diagnose <pod-status>'

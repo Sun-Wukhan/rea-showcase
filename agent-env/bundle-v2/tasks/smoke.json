@@ -1,0 +1,15 @@
+[
+  {
+    "id": "env",
+    "type": "deploy_env",
+    "env_id": "notes-env-v2",
+    "sandbox_type": "local"
+  },
+  {
+    "id": "serve",
+    "type": "env_outcome_verifier",
+    "env_id": "notes-env-v2",
+    "file_artifact_id": "check_notes-env-v2",
+    "verifier_id": "serve"
+  }
+]

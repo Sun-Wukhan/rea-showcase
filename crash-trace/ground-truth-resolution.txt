@@ -1,0 +1,14 @@
+$ addr2line -e crashy -f -C 0x40141e 0x401529 0x4015a9
+parse_header
+/home/hatch/workspace/rea-examples/crash-trace/level_loader.c:61
+load_level
+/home/hatch/workspace/rea-examples/crash-trace/level_loader.c:79
+main
+/home/hatch/workspace/rea-examples/crash-trace/level_loader.c:91
+
+$ nm crashy | grep -E " (main|load_level|parse_header|find_section|read_file)$"
+0000000000401391 t find_section
+0000000000401491 t load_level
+0000000000401551 T main
+0000000000401402 t parse_header
+0000000000401276 t read_file

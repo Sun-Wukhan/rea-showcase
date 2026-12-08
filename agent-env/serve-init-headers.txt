@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+cache-control: no-cache, no-transform
+connection: keep-alive
+content-type: text/event-stream
+mcp-session-id: 1ab1c0c9-f310-419a-b1e6-b96dfbeb0cff
+x-accel-buffering: no
+Date: Thu, 26 Nov 2026 19:20:59 GMT
+Transfer-Encoding: chunked
+

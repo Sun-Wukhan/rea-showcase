@@ -1,0 +1,41 @@
+status: built
+directory: /home/hatch/workspace/rea-examples/agent-env/bundle
+name: notes-env
+capture:
+  evidence_id: ev_a808bd90ec51212e4f825bcdfc988d58d33eb60aae217347ea5b874b4f9bd3dd
+  operation: inspect_web_network_capture
+  records: 7
+  input: har
+manifest:
+  evidence_id: ev_82b87efeb611e56a691aad95e064a551f9847b561673e61606c7771a05a324c1
+  tools: 4
+  excluded_groups: 0
+  template_rules[4]: after-uid-literal,opaque-token,sibling-variance,prefix-variance
+state:
+  served: true
+  evidence_id: ev_b35e1a9069d355c14a6ab1880eede07fd33da2967128d2dff3fd371d8d464d17
+coverage:
+  reads:
+    state: 1
+    recorded: 1
+    recorded_reasons:
+      "no-init-recording": 1
+  writes:
+    served: []
+    withheld[2]{tool,effect,reason,hint,exemplar_ordinal,contradicted_by}:
+      post_notes,document,no-observation,"Nothing showed the entity or document this write changed. Read a created entity back by id right after the write; for an update or delete the state must already hold the entity, so read it before the write or record the create that made it.",null,null
+      delete_notes_by_id,none,no-state-target,"The write could not be linked to a modelled state target. Check its path template and the recorded collection or item views; if the relevant reads are missing, record them. Some route forms may not be supported as mutation targets.",null,null
+warnings: []
+tool_count: 2
+package_source:
+  kind: registry
+  specifier: rea-agents@6.10.1
+files[7]{path,bytes}:
+  README.md,3209
+  envs/notes-env/env.toml,31
+  envs/notes-env/Dockerfile,457
+  artifacts/check_notes-env/verify.py,1593
+  tasks/smoke.json,271
+  envs/notes-env/manifest.json,9439
+  envs/notes-env/evidence.json,20175
+next[1]: agent-env run /home/hatch/workspace/rea-examples/agent-env/bundle

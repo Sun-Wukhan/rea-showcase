@@ -1,0 +1,4 @@
+{"level":30,"time":1795720789943,"application":"rea","mode":"cli","stage":"inspect","msg":"Building environment"}
+{"level":30,"time":1795720793007,"application":"rea","mode":"cli","stage":"manifest","msg":"Building environment"}
+{"level":30,"time":1795720793227,"application":"rea","mode":"cli","stage":"state","msg":"Building environment"}
+{"level":30,"time":1795720793411,"application":"rea","mode":"cli","stage":"bundle","msg":"Building environment"}

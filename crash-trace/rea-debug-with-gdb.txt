@@ -1,0 +1,21 @@
+code: VALIDATION_ERROR
+message: "REA could not read the command arguments. Check the named argument and its expected type, then try again."
+fieldErrors[1]{code,missing,path,expected,received,message}:
+  invalid_type,true,inferiorTty,string,"","Invalid input: expected string, received undefined"
+exit: 1
+code: capability_unavailable
+category: unsupported_provider
+message: "Could not launch the selected GDB executable \"gdb\" (ENOENT)."
+retryable: false
+remediation:
+  action: "Set REA_GDB_COMMAND to an installed executable GDB command, or make that command available on PATH. Check execute permission on the command and search permission on its parent directories before retrying."
+details:
+  provider_id: gdb
+  operation: start_gdb_session
+  reason: "Could not launch the selected GDB executable \"gdb\" (ENOENT)."
+  diagnostics:
+    system_code: ENOENT
+    syscall: spawn gdb
+    command: gdb
+    boundary: provider-launch
+exit: 1

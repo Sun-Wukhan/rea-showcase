@@ -1,0 +1,7 @@
+$ ./crashy valid.level
+level 'GreenHill': version 3, 4096 tiles, 27 enemies
+exit code: 0
+
+$ ./crashy broken.level
+/bin/bash: line 6: 17735 Segmentation fault      ./crashy broken.level
+exit code: 139 (139 = 128 + SIGSEGV)

@@ -1,0 +1,34 @@
+== freedoom1.wad: magic=IWAD lumps=3163 diroff=28744468 filesize=28795076 diroff+16*n=28795076
+ namespace counts: {'other': 2062, 'sprite': 854, 'flat': 247}
+ top prefixes: [('AQ', 235), ('ST', 177), ('RW', 148), ('SP', 141), ('WI', 136), ('PL', 129), ('WA', 112), ('DO', 92), ('BO', 87), ('M_', 82), ('PO', 80), ('SE', 72)]
+ maps found: 36 ['E1M1', 'E1M2', 'E1M3', 'E1M4', 'E1M5', 'E1M6', 'E1M7', 'E1M8', 'E1M9', 'E2M1', 'E2M2', 'E2M3', 'E2M4', 'E2M5', 'E2M6', 'E2M7', 'E2M8', 'E2M9', 'E3M1', 'E3M2', 'E3M3', 'E3M4', 'E3M5', 'E3M6', 'E3M7', 'E3M8', 'E3M9', 'E4M1', 'E4M2', 'E4M3', 'E4M4', 'E4M5', 'E4M6', 'E4M7', 'E4M8', 'E4M9']
+  E1M1: [('THINGS', 2920), ('LINEDEFS', 16450), ('SIDEDEFS', 54870), ('VERTEXES', 4784), ('SEGS', 24684), ('SSECTORS', 2728), ('NODES', 19068), ('SECTORS', 4732), ('REJECT', 4141), ('BLOCKMAP', 7528)]
+  E1M2: [('THINGS', 3560), ('LINEDEFS', 32060), ('SIDEDEFS', 98880), ('VERTEXES', 8924), ('SEGS', 43800), ('SSECTORS', 4416), ('NODES', 30884), ('SECTORS', 9880), ('REJECT', 18050), ('BLOCKMAP', 10776)]
+  E1M3: [('THINGS', 3820), ('LINEDEFS', 30366), ('SIDEDEFS', 84660), ('VERTEXES', 7904), ('SEGS', 35772), ('SSECTORS', 3284), ('NODES', 22960), ('SECTORS', 8580), ('REJECT', 13613), ('BLOCKMAP', 9818)]
+ largest lumps: [('SIDEDEFS', 4340928, 264180), ('SIDEDEFS', 9223280, 235740), ('SIDEDEFS', 6841316, 207510), ('SIDEDEFS', 3689432, 201450), ('SIDEDEFS', 7618036, 188160), ('SIDEDEFS', 1399912, 187590), ('SIDEDEFS', 5194152, 183060), ('SIDEDEFS', 10151392, 165780)]
+  prefix D_: 41
+  prefix DS: 69
+  prefix DP: 67
+  prefix M_: 82
+  E1M1 THINGS: 292 types top: [(2014, 30), (2015, 22), (2035, 22), (47, 18), (3001, 18), (2008, 18), (54, 15), (9, 13)] player_start=[(-416, 256, 0, 1, 7)]
+  E1M1 VERTEXES=1196 LINEDEFS=1175 SECTORS=182 NODES=681
+  E1M1 BSP root node: partition=(792,64)->(+-643,+0) bboxR=(2336, 64, -704, 3248) bboxL=(64, -1064, -128, 2544) children=453 (0x01c5),679 (0x02a7) high-bit=subsector flag
+  E1M1 REJECT size=4141 bytes = sector x sector bitmatrix, sectors=182, expected ceil(n^2/8)=4141
+
+== freedoom2.wad: magic=IWAD lumps=3610 diroff=28729988 filesize=28787748 diroff+16*n=28787748
+ namespace counts: {'other': 2012, 'sprite': 1351, 'flat': 247}
+ top prefixes: [('AQ', 235), ('ST', 177), ('BO', 158), ('RW', 152), ('SP', 141), ('PL', 129), ('WA', 112), ('DS', 109), ('DP', 107), ('SK', 100), ('DO', 92), ('SS', 86)]
+ maps found: 32 ['MAP01', 'MAP02', 'MAP03', 'MAP04', 'MAP05', 'MAP06', 'MAP07', 'MAP08', 'MAP09', 'MAP10', 'MAP11', 'MAP12', 'MAP13', 'MAP14', 'MAP15', 'MAP16', 'MAP17', 'MAP18', 'MAP19', 'MAP20', 'MAP21', 'MAP22', 'MAP23', 'MAP24', 'MAP25', 'MAP26', 'MAP27', 'MAP28', 'MAP29', 'MAP30', 'MAP31', 'MAP32']
+  MAP01: [('THINGS', 2000), ('LINEDEFS', 17836), ('SIDEDEFS', 61230), ('VERTEXES', 4756), ('SEGS', 26796), ('SSECTORS', 2792), ('NODES', 19516), ('SECTORS', 5486), ('REJECT', 5566), ('BLOCKMAP', 6304)]
+  MAP02: [('THINGS', 1960), ('LINEDEFS', 15722), ('SIDEDEFS', 51630), ('VERTEXES', 4204), ('SEGS', 22632), ('SSECTORS', 2152), ('NODES', 15036), ('SECTORS', 5902), ('REJECT', 6442), ('BLOCKMAP', 5666)]
+  MAP03: [('THINGS', 2700), ('LINEDEFS', 39970), ('SIDEDEFS', 122670), ('VERTEXES', 12064), ('SEGS', 55452), ('SSECTORS', 6124), ('NODES', 42840), ('SECTORS', 8190), ('REJECT', 12404), ('BLOCKMAP', 14882)]
+ largest lumps: [('SIDEDEFS', 8026908, 312360), ('SIDEDEFS', 2731896, 298890), ('SIDEDEFS', 6674100, 230700), ('SIDEDEFS', 3843320, 224280), ('SIDEDEFS', 2157900, 196770), ('SIDEDEFS', 7537732, 168150), ('DSBOSSIT', 11260400, 154358), ('SIDEDEFS', 5242264, 144720)]
+  prefix D_: 35
+  prefix DS: 109
+  prefix DP: 107
+  prefix M_: 78
+  MAP01 THINGS: 200 types top: [(3004, 25), (2015, 20), (43, 19), (2008, 12), (2014, 11), (9, 11), (2011, 11), (11, 10)] player_start=[(-192, -192, 0, 1, 7)]
+  MAP01 VERTEXES=1189 LINEDEFS=1274 SECTORS=211 NODES=697
+  MAP01 BSP root node: partition=(1184,312)->(+-192,+0) bboxR=(1600, 312, 448, 1728) bboxL=(312, -1800, -248, 2176) children=193 (0x00c1),695 (0x02b7) high-bit=subsector flag
+  MAP01 REJECT size=5566 bytes = sector x sector bitmatrix, sectors=211, expected ceil(n^2/8)=5566
+

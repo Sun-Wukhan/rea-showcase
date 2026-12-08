@@ -1,0 +1,134 @@
+evidence_id: ev_86392fb3a1fbf991acd505e6af6f77530d62f958c15b56a3bbf8231b8217489f
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: 7cc5102088d6e9e8335d13e67611951873f504297a8536efff401cf03eff2feb
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: k67-linux-amd64
+  local_path: /home/hatch/workspace/k67/dist/k67-linux-amd64
+provider:
+  id: rea-binary-hardening
+  name: REA binary hardening parser
+  version: "1"
+analysis_profile: null
+predicate_type: rea.analysis
+operation: inspect_binary_hardening
+parameters:
+  path: /home/hatch/workspace/k67/dist/k67-linux-amd64
+  max_file_bytes: 67108864
+raw_result: null
+normalized_result:
+  artifact:
+    path: /home/hatch/workspace/k67/dist/k67-linux-amd64
+    sha256: 7cc5102088d6e9e8335d13e67611951873f504297a8536efff401cf03eff2feb
+    bytes: 9491733
+  format: elf
+  images[1]:
+    - format: elf
+      status: parsed
+      reason: null
+      architecture: x86_64
+      bits: 64
+      byte_order: little
+      machine: 62
+      slice: null
+      rows[10]:
+        - property: pie
+          state: disabled
+          confidence: observed
+          basis: e_type is ET_EXEC.
+          location:
+            offset: 16
+            bytes: 2
+          note: null
+          next_probe: null
+        - property: nx
+          state: enabled
+          confidence: observed
+          basis: PT_GNU_STACK p_flags does not include PF_X.
+          location:
+            offset: 348
+            bytes: 4
+          note: null
+          next_probe: null
+        - property: relro
+          state: disabled
+          confidence: observed
+          basis: PT_GNU_RELRO is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: stack_protector
+          state: unknown
+          confidence: observed
+          basis: "The dynamic symbol table is absent, so stack protector use is unknown."
+          location: null
+          note: "The dynamic symbol table is absent, so stack protector use is unknown."
+          next_probe: null
+        - property: fortify
+          state: unknown
+          confidence: observed
+          basis: "The dynamic symbol table is absent, so FORTIFY use is unknown."
+          location: null
+          note: "The dynamic symbol table is absent, so FORTIFY use is unknown."
+          next_probe: null
+        - property: cet_ibt_shstk
+          state: disabled
+          confidence: observed
+          basis: CET IBT and SHSTK GNU property note is absent. These bits are opt-in.
+          location: null
+          note: null
+          next_probe: null
+        - property: aarch64_bti_pac
+          state: not_applicable
+          confidence: observed
+          basis: AArch64 BTI and PAC notes apply to a different architecture.
+          location: null
+          note: null
+          next_probe: null
+        - property: rpath
+          state: disabled
+          confidence: observed
+          basis: DT_RPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: runpath
+          state: disabled
+          confidence: observed
+          basis: DT_RUNPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: stripped
+          state: disabled
+          confidence: observed
+          basis: A section header has type SHT_SYMTAB.
+          location:
+            offset: 1744
+            bytes: 64
+          note: null
+          next_probe: null
+  limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+confidence: observed
+authority: shipped-artifact
+environment: null
+limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+relationship_coverage: null
+locations[4]:
+  - kind: artifact-path
+    path: /home/hatch/workspace/k67/dist/k67-linux-amd64
+  - kind: file-offset-range
+    start: 16
+    end: 18
+  - kind: file-offset-range
+    start: 348
+    end: 352
+  - kind: file-offset-range
+    start: 1744
+    end: 1808
+evidence_links: []
+caller_input_path: /home/hatch/workspace/k67/dist/k67-linux-amd64

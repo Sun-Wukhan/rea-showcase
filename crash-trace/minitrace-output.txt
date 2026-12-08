@@ -1,0 +1,9 @@
+signal:        11 (Segmentation fault)
+fault address: (nil) (si_addr)
+RIP at fault:  0x40141e
+RBP chain (return addresses):
+  #0 ret 0x401529  (frame rbp 0x7ffd147f48c0)
+  #1 ret 0x4015a9  (frame rbp 0x7ffd147f4910)
+  #2 ret 0x7c308043c1ca  (frame rbp 0x7ffd147f4930)
+  #3 ret 0x7c308043c28b  (frame rbp 0x7ffd147f49d0)
+  #4 ret 0x4011b5  (frame rbp 0x7ffd147f4a30)

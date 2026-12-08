@@ -1,0 +1,9 @@
+Target: org.fdroid.fdroid 2.0.3 (versionCode 2000053), official APK from https://f-droid.org/repo/org.fdroid.fdroid_2000053.apk
+APK SHA-256: dac55a0d17b1edf7e7286b48cfbd70c7c52fbb32a00af062c68830a437c47959
+APK size: 13 MB compressed, 973 entries, 25,800,078 bytes uncompressed; dex: classes.dex 9,297,616 + classes2.dex 9,625,192 + classes3.dex 1,667,468
+JADX 1.5.3 decompile: 11,951 .java files, finished with 53 errors (normal for obfuscated/compose code)
+APK Signing Block (4096 bytes): id 0x7109871a v2 (1524), id 0xf05368c0 v3 (1524), id 0x42726577 verity padding (980); v1 JAR sig also present (META-INF/CIARANG.SF/.RSA, MANIFEST.MF)
+Signer cert: CN=Ciaran Gultnieks, C=UK, L=Wetherby; serial 0x4c49cd00; 2010-07-23 to 2037-12-08; sha1WithRSAEncryption
+Signer SHA-256 fingerprint: 43:23:8D:51:2C:1E:5E:B2:D6:56:9F:4A:3A:FB:F5:52:34:18:B8:2E:0A:3E:D1:55:27:70:AB:B9:A9:C9:CC:AB
+Manifest: 31 uses-permission; 0 exported providers; exported activities include PanicActivity, PanicResponderActivity, MainActivity, decoy CalculatorActivity/IconCalculatorActivity
+Key sources: org/fdroid/index/JarIndexVerifier.java, org/fdroid/index/IndexUtils.java, org/fdroid/repo/KnownReposKt.java (5 hardcoded repo fingerprints), org/fdroid/fdroid/nearby/LocalHTTPD.java + LocalRepoKeyStore.java (DEFAULT_SIG_ALG=SHA1withRSA), res/xml/network_security_config.xml, res/xml/backup_rules.xml (excludes all files)

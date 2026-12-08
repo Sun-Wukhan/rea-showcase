@@ -1,0 +1,127 @@
+== init.d services ==
+boot
+cron
+dnsmasq
+done
+dropbear
+firewall
+gpio_switch
+led
+log
+network
+odhcpd
+packet_steering
+rpcd
+sysctl
+sysfixtime
+sysntpd
+system
+ucitrack
+uhttpd
+umount
+urandom_seed
+urngd
+
+== rc.d enabled (S*) ==
+S00sysfixtime
+S00urngd
+S10boot
+S10system
+S11sysctl
+S12log
+S12rpcd
+S19dnsmasq
+S19dropbear
+S19firewall
+S20network
+S25packet_steering
+S35odhcpd
+S50cron
+S50uhttpd
+S80ucitrack
+S94gpio_switch
+S95done
+S96led
+S98sysntpd
+S99urandom_seed
+
+== passwd ==
+root:x:0:0:root:/root:/bin/ash
+daemon:*:1:1:daemon:/var:/bin/false
+ftp:*:55:55:ftp:/home/ftp:/bin/false
+network:*:101:101:network:/var:/bin/false
+nobody:*:65534:65534:nobody:/var:/bin/false
+ntp:x:123:123:ntp:/var/run/ntp:/bin/false
+dnsmasq:x:453:453:dnsmasq:/var/run/dnsmasq:/bin/false
+logd:x:514:514:logd:/var/run/logd:/bin/false
+ubus:x:81:81:ubus:/var/run/ubus:/bin/false
+== shadow ==
+root:::0:99999:7:::
+daemon:*:0:0:99999:7:::
+ftp:*:0:0:99999:7:::
+network:*:0:0:99999:7:::
+nobody:*:0:0:99999:7:::
+ntp:x:0:0:99999:7:::
+dnsmasq:x:0:0:99999:7:::
+logd:x:0:0:99999:7:::
+ubus:x:0:0:99999:7:::
+
+== setuid/setgid files ==
+
+== lib/modules version ==
+6.6.93
+== busybox applets count ==
+213
+bin/busybox: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-musl-x86_64.so.1, no section header
+== opkg packages installed ==
+129
+Package: liblucihttp0
+Package: cgi-io
+Package: libc
+Package: mkf2fs
+Package: opkg
+Package: libpthread
+Package: ubus
+Package: rpcd
+Package: busybox
+Package: libiwinfo20230701
+Package: kmod-nft-fib
+Package: kmod-nfnetlink
+Package: kmod-crypto-hash
+Package: kmod-nf-reject6
+Package: luci-mod-system
+Package: kmod-nf-flow
+Package: libnl-tiny1
+Package: kmod-lib-crc-ccitt
+Package: px5g-mbedtls
+Package: getrandom
+Package: ucode-mod-ubus
+Package: luci-theme-bootstrap
+Package: kmod-pppoe
+Package: libuuid1
+Package: kmod-pppox
+Package: kmod-nf-reject
+Package: procd-ujail
+Package: base-files
+Package: kmod-nf-nat
+Package: kmod-input-core
+Package: kmod-crypto-crc32c
+Package: ucode-mod-uci
+Package: partx-utils
+Package: libustream-mbedtls20201210
+Package: netifd
+Package: libf2fs6
+Package: libsmartcols1
+Package: firewall4
+Package: dnsmasq
+Package: procd
+Package: ubusd
+Package: kmod-crypto-acompress
+Package: rpcd-mod-ucode
+Package: ucode-mod-math
+Package: kmod-lib-crc32c
+Package: libubus20250102
+Package: luci-mod-status
+Package: kmod-fs-vfat
+Package: kmod-nft-nat
+Package: luci-app-firewall

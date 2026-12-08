@@ -1,0 +1,41 @@
+status: built
+directory: /home/hatch/workspace/rea-examples/agent-env/bundle-v3
+name: notes-env-v3
+capture:
+  evidence_id: ev_1bf08dfcb26c24d5bec90c30aae4efb5501000ee454b5a7ecfa47c48308d9ae0
+  operation: inspect_web_network_capture
+  records: 8
+  input: har
+manifest:
+  evidence_id: ev_1bac67793a34b12fa05e5a356ecfd1a6663a3793af6a1c45dc53c00b2100feaf
+  tools: 4
+  excluded_groups: 0
+  template_rules[4]: after-uid-literal,opaque-token,sibling-variance,prefix-variance
+state:
+  served: true
+  evidence_id: ev_5f32ebd81fe61e16ee30d486e7481760eb74c1df8238c7f1f056dc1fb7d56fc1
+coverage:
+  reads:
+    state: 0
+    recorded: 2
+    recorded_reasons:
+      "no-init-recording": 2
+  writes:
+    served: []
+    withheld[2]{tool,effect,reason,hint,exemplar_ordinal,contradicted_by}:
+      post_notes,none,no-state-target,"The write could not be linked to a modelled state target. Check its path template and the recorded collection or item views; if the relevant reads are missing, record them. Some route forms may not be supported as mutation targets.",null,null
+      delete_notes_by_id,none,no-state-target,"The write could not be linked to a modelled state target. Check its path template and the recorded collection or item views; if the relevant reads are missing, record them. Some route forms may not be supported as mutation targets.",null,null
+warnings: []
+tool_count: 2
+package_source:
+  kind: registry
+  specifier: rea-agents@6.10.1
+files[7]{path,bytes}:
+  README.md,3218
+  envs/notes-env-v3/env.toml,34
+  envs/notes-env-v3/Dockerfile,460
+  artifacts/check_notes-env-v3/verify.py,1593
+  tasks/smoke.json,280
+  envs/notes-env-v3/manifest.json,9551
+  envs/notes-env-v3/evidence.json,22313
+next[1]: agent-env run /home/hatch/workspace/rea-examples/agent-env/bundle-v3

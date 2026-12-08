@@ -1,0 +1,7 @@
+# RE Nightly — Targets Log
+| Date | Target | Category | Headline finding |
+|---|---|---|---|
+| 2026-12-05 | K67 v0.5.0 k67-linux-amd64 (own shipped binary) | (e) release-exposure audit / (a) native teardown | Release ships unstripped with full DWARF (8,844 symbols, ~32% of file) and a `(devel)` build stamp; redaction engine verified intact in the shipped artifact |
+| 2026-12-06 | Freedoom 0.13.0 freedoom1.wad + freedoom2.wad | (f) WAD/data-format teardown | 68 maps verified to the byte: every map is a fixed 10-lump sequence with prebuilt BSP (NODES), exact REJECT visibility bitmatrix (ceil(n^2/8) on all maps) and BLOCKMAP; 0 out-of-bounds or overlapping lumps in 3,163 + 3,610 lumps |
+| 2026-12-07 | OpenWrt 24.10.2 x86-64 generic squashfs-combined firmware image | (d) router/IoT firmware | Boot chain verified byte-for-byte (embedded vmlinuz identical to standalone kernel.bin, kernel 6.6.93); the official .img.gz carries a 34-byte trailer outside the gzip stream that literally reads "# fake certificate", and the 120.5 MiB disk is 82% zeros by design (5.7 MiB SquashFS in a 104 MiB partition) |
+| 2026-12-08 | F-Droid client 2.0.3 org.fdroid.fdroid_2000053.apk (open-source Android app store) | (g) Android APK | Whole store's trust is one JAR signer pinned TOFU-style: JarIndexVerifier demands exactly one signer/cert (min 256-byte cert, fingerprint = SHA-256 of cert); the client itself is still signed v2+v3 by F-Droid's 2010 sha1WithRSA cert (fp 43238D51…CCAB) |

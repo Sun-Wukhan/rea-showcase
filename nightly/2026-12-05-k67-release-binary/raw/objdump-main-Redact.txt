@@ -1,0 +1,61 @@
+
+/home/hatch/workspace/k67/dist/k67-linux-amd64:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+00000000006dcfe0 <main.Redact>:
+  6dcfe0:	49 3b 66 10          	cmp    0x10(%r14),%rsp
+  6dcfe4:	76 6a                	jbe    6dd050 <main.Redact+0x70>
+  6dcfe6:	55                   	push   %rbp
+  6dcfe7:	48 89 e5             	mov    %rsp,%rbp
+  6dcfea:	48 83 ec 38          	sub    $0x38,%rsp
+  6dcfee:	48 89 44 24 48       	mov    %rax,0x48(%rsp)
+  6dcff3:	48 8b 15 b6 bd 33 00 	mov    0x33bdb6(%rip),%rdx        # a18db0 <main.redactPatterns>
+  6dcffa:	48 89 54 24 30       	mov    %rdx,0x30(%rsp)
+  6dcfff:	48 8b 35 b2 bd 33 00 	mov    0x33bdb2(%rip),%rsi        # a18db8 <main.redactPatterns+0x8>
+  6dd006:	48 89 74 24 28       	mov    %rsi,0x28(%rsp)
+  6dd00b:	31 c9                	xor    %ecx,%ecx
+  6dd00d:	eb 36                	jmp    6dd045 <main.Redact+0x65>
+  6dd00f:	48 89 4c 24 20       	mov    %rcx,0x20(%rsp)
+  6dd014:	48 8b 34 ca          	mov    (%rdx,%rcx,8),%rsi
+  6dd018:	48 8d 3d 41 62 0c 00 	lea    0xc6241(%rip),%rdi        # 7a3260 <go:func.*+0x900>
+  6dd01f:	49 89 c0             	mov    %rax,%r8
+  6dd022:	48 89 f0             	mov    %rsi,%rax
+  6dd025:	49 89 d9             	mov    %rbx,%r9
+  6dd028:	4c 89 c3             	mov    %r8,%rbx
+  6dd02b:	4c 89 c9             	mov    %r9,%rcx
+  6dd02e:	e8 ad df fc ff       	call   6aafe0 <regexp.(*Regexp).ReplaceAllStringFunc>
+  6dd033:	48 8b 4c 24 20       	mov    0x20(%rsp),%rcx
+  6dd038:	48 ff c1             	inc    %rcx
+  6dd03b:	48 8b 54 24 30       	mov    0x30(%rsp),%rdx
+  6dd040:	48 8b 74 24 28       	mov    0x28(%rsp),%rsi
+  6dd045:	48 39 f1             	cmp    %rsi,%rcx
+  6dd048:	7c c5                	jl     6dd00f <main.Redact+0x2f>
+  6dd04a:	48 83 c4 38          	add    $0x38,%rsp
+  6dd04e:	5d                   	pop    %rbp
+  6dd04f:	c3                   	ret
+  6dd050:	48 89 44 24 08       	mov    %rax,0x8(%rsp)
+  6dd055:	48 89 5c 24 10       	mov    %rbx,0x10(%rsp)
+  6dd05a:	e8 a1 4a d9 ff       	call   471b00 <runtime.morestack_noctxt.abi0>
+  6dd05f:	48 8b 44 24 08       	mov    0x8(%rsp),%rax
+  6dd064:	48 8b 5c 24 10       	mov    0x10(%rsp),%rbx
+  6dd069:	e9 72 ff ff ff       	jmp    6dcfe0 <main.Redact>
+  6dd06e:	cc                   	int3
+  6dd06f:	cc                   	int3
+  6dd070:	cc                   	int3
+  6dd071:	cc                   	int3
+  6dd072:	cc                   	int3
+  6dd073:	cc                   	int3
+  6dd074:	cc                   	int3
+  6dd075:	cc                   	int3
+  6dd076:	cc                   	int3
+  6dd077:	cc                   	int3
+  6dd078:	cc                   	int3
+  6dd079:	cc                   	int3
+  6dd07a:	cc                   	int3
+  6dd07b:	cc                   	int3
+  6dd07c:	cc                   	int3
+  6dd07d:	cc                   	int3
+  6dd07e:	cc                   	int3
+  6dd07f:	cc                   	int3

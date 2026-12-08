@@ -1,0 +1,431 @@
+evidence_id: ev_e3f02bae61d62807caf70faad958694397f00ef39ed1528e4501386226d28ad3
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: 16bd026776750b4164f338ccd3513843399ff60bbb957504594609377747dbc9
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: crashy
+  local_path: /home/hatch/workspace/rea-examples/crash-trace/crashy
+provider:
+  id: ghidra
+  name: Ghidra
+  version: "12.2"
+analysis_profile:
+  provider:
+    id: ghidra
+    name: Ghidra
+    version: "12.2"
+  parameters:
+    target_kind: executable
+    target_format: elf
+    architecture: x86_64
+    available_architectures[1]: x86_64
+    import_mode: ephemeral-source-immutable
+    producer:
+      rea_version: 6.10.1
+      sources_sha256: 2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f
+    annotation_policy: atomic-function-entry-metadata
+    loader_relocation_semantics: volatile-unapplied-relocation-destinations
+    no_return_repair: returning-imports-decoded-return
+    process_launch: inspected-jvm-launch-support
+    decompiler_jump_loads: true
+    loader: auto-from-header
+    language_id: auto-from-header
+    compiler_spec_id: auto-default
+    analyzer_preset: ghidra-default
+    function_coordinate_context:
+      kind: native-function-coordinate-context-v1
+      selected_image: null
+      mapping_sha256: 55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198
+  digest: 8f13ffcb71522f802c03749eaf0cab47276df4f310ca153a01fc418ffe6c1991
+predicate_type: rea.analysis
+operation: procedure_references
+parameters:
+  procedure: load_level
+  direction: incoming
+caller_input_path: ./crashy
+raw_result: null
+normalized_result:
+  procedure:
+    address: 0x401491
+    name: load_level
+    symbol:
+      primary: true
+      dynamic: false
+      external: false
+      type: function
+      source: imported
+    classification:
+      external: false
+      thunk: false
+      thunk_target: null
+      provenance: ghidra-function-manager
+    body:
+      available: true
+      provenance: ghidra-function-body-address-set
+      ranges[1]{start,end}:
+        0x401491,0x401550
+      total_bytes: 192
+      span_bytes: 192
+      non_contiguous: false
+      contains_entry: true
+  direction: incoming
+  references[6]:
+    - source_address: 0x4014d4
+      target_address: 0x4014ff
+      source_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      target_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      kind:
+        available: true
+        provenance: ghidra-reference-manager
+        type: CONDITIONAL_JUMP
+        flow: true
+        call: false
+        jump: true
+        data: false
+        read: false
+        write: false
+        indirect: false
+        computed: false
+        conditional: true
+        terminal: false
+        primary: true
+        operand_index: 0
+        external: false
+    - source_address: 0x4014fd
+      target_address: 0x40153b
+      source_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      target_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      kind:
+        available: true
+        provenance: ghidra-reference-manager
+        type: UNCONDITIONAL_JUMP
+        flow: true
+        call: false
+        jump: true
+        data: false
+        read: false
+        write: false
+        indirect: false
+        computed: false
+        conditional: false
+        terminal: false
+        primary: true
+        operand_index: 0
+        external: false
+    - source_address: 0x401548
+      target_address: 0x40154f
+      source_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      target_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      kind:
+        available: true
+        provenance: ghidra-reference-manager
+        type: CONDITIONAL_JUMP
+        flow: true
+        call: false
+        jump: true
+        data: false
+        read: false
+        write: false
+        indirect: false
+        computed: false
+        conditional: true
+        terminal: false
+        primary: true
+        operand_index: 0
+        external: false
+    - source_address: 0x4015a4
+      target_address: 0x401491
+      source_procedure:
+        address: 0x401551
+        name: main
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401551,0x4015aa
+          total_bytes: 90
+          span_bytes: 90
+          non_contiguous: false
+          contains_entry: true
+      target_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      kind:
+        available: true
+        provenance: ghidra-reference-manager
+        type: UNCONDITIONAL_CALL
+        flow: true
+        call: true
+        jump: false
+        data: false
+        read: false
+        write: false
+        indirect: false
+        computed: false
+        conditional: false
+        terminal: false
+        primary: true
+        operand_index: 0
+        external: false
+    - source_address: 0x4020c0
+      target_address: 0x401491
+      source_procedure: null
+      target_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      kind:
+        available: true
+        provenance: ghidra-reference-manager
+        type: INDIRECTION
+        flow: true
+        call: false
+        jump: false
+        data: false
+        read: false
+        write: false
+        indirect: true
+        computed: false
+        conditional: false
+        terminal: false
+        primary: true
+        operand_index: 0
+        external: false
+    - source_address: 0x4021b8
+      target_address: 0x401491
+      source_procedure: null
+      target_procedure:
+        address: 0x401491
+        name: load_level
+        symbol:
+          primary: true
+          dynamic: false
+          external: false
+          type: function
+          source: imported
+        classification:
+          external: false
+          thunk: false
+          thunk_target: null
+          provenance: ghidra-function-manager
+        body:
+          available: true
+          provenance: ghidra-function-body-address-set
+          ranges[1]{start,end}:
+            0x401491,0x401550
+          total_bytes: 192
+          span_bytes: 192
+          non_contiguous: false
+          contains_entry: true
+      kind:
+        available: true
+        provenance: ghidra-reference-manager
+        type: DATA
+        flow: false
+        call: false
+        jump: false
+        data: true
+        read: false
+        write: false
+        indirect: false
+        computed: false
+        conditional: false
+        terminal: false
+        primary: true
+        operand_index: 0
+        external: false
+  reference_kinds_available: true
+  unresolved_calls: []
+confidence: observed
+authority: shipped-artifact
+environment: null
+limitations[10]: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.,"Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).",Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.,"Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.","References cover the complete Ghidra function-body AddressSet and exact entry, including instruction-interior destinations and embedded-data sources; an enclosing address span does not establish function ownership.",Reference kinds are direct Ghidra ReferenceManager observations; unresolved computed flows without a target are absent and remain unknown.,Synthetic Ghidra entry-point references without actionable memory sources are omitted.,"Ghidra Listing reports a terminal call at 0x40154a to 0x401110 <EXTERNAL>::__stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.","Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.","Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it."
+relationship_coverage: null
+locations: []
+evidence_links: []

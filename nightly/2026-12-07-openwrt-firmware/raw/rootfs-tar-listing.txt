@@ -1,0 +1,1280 @@
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./bin/
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/ash -> busybox
+-rwxr-xr-x 0/0             205 2025-06-23 20:40 ./bin/board_detect
+-rwxr-xr-x 0/0          401426 2025-06-23 20:40 ./bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/cat -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/chgrp -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/chmod -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/chown -> busybox
+-rwxr-xr-x 0/0           12076 2025-06-23 20:40 ./bin/config_generate
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/cp -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/date -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/dd -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/df -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/dmesg -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/echo -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/egrep -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/false -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/fgrep -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/fsync -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/grep -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/gunzip -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/gzip -> busybox
+-rwxr-xr-x 0/0            3043 2025-06-23 20:40 ./bin/ipcalc.sh
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/kill -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/ln -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/lock -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/login -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/ls -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/mkdir -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/mknod -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/mktemp -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/mount -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/mv -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/netmsg -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/netstat -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/nice -> busybox
+-rwxr-xr-x 0/0          155131 2025-06-23 20:40 ./bin/opkg
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/passwd -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/pidof -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/ping -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/ping6 -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/ps -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/pwd -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/rm -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/rmdir -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/sed -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/sh -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/sleep -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/sync -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/tar -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/touch -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/traceroute -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/traceroute6 -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/true -> busybox
+-rwxr-xr-x 0/0           20493 2025-06-23 20:40 ./bin/ubus
+-rwxr-xr-x 0/0           24619 2025-06-23 20:40 ./bin/uclient-fetch
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/umount -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/uname -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/vi -> busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./bin/zcat -> busybox
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./dev/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/TZ -> /tmp/TZ
+-rw-r--r-- 0/0             397 2025-06-23 20:40 ./etc/banner
+-rw-r--r-- 0/0             461 2025-06-23 20:40 ./etc/banner.failsafe
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/board.d/
+-rw-r--r-- 0/0            1387 2025-06-23 20:40 ./etc/board.d/01_leds
+-rw-r--r-- 0/0            5406 2025-06-23 20:40 ./etc/board.d/02_network
+-rw-r--r-- 0/0             256 2025-06-23 20:40 ./etc/board.d/99-default_network
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/capabilities/
+-rw-r--r-- 0/0             317 2025-06-23 20:40 ./etc/capabilities/ntpd.json
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/config/
+-rw------- 0/0            1183 2025-06-23 20:40 ./etc/config/dhcp
+-rw------- 0/0             221 2025-06-23 20:40 ./etc/config/dropbear
+-rw-r--r-- 0/0            4066 2025-06-23 20:40 ./etc/config/firewall
+-rw-r--r-- 0/0             687 2025-06-23 20:40 ./etc/config/luci
+-rw------- 0/0             167 2025-06-23 20:40 ./etc/config/rpcd
+-rw------- 0/0            4546 2025-06-23 20:40 ./etc/config/uhttpd
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/crontabs/
+-rw-r--r-- 0/0             123 2025-06-23 20:40 ./etc/device_info
+-rw-r--r-- 0/0            1301 2025-06-23 20:40 ./etc/diag.sh
+-rw------- 0/0            1368 2025-06-23 20:40 ./etc/dnsmasq.conf
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/dropbear/
+-rw-r--r-- 0/0              38 2025-06-23 20:40 ./etc/e2fsck.conf
+-rw-r--r-- 0/0             130 2025-06-23 20:40 ./etc/ethers
+-rw-r--r-- 0/0              61 2025-06-23 20:40 ./etc/fstab
+-rw-r--r-- 0/0             204 2025-06-23 20:40 ./etc/group
+-rw-r--r-- 0/0             110 2025-06-23 20:40 ./etc/hosts
+-rw------- 0/0             305 2025-06-23 20:40 ./etc/hotplug-preinit.json
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/dhcp/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/iface/
+-rw-r--r-- 0/0             155 2025-06-23 20:40 ./etc/hotplug.d/iface/00-netstate
+-rw-r--r-- 0/0             498 2025-06-23 20:40 ./etc/hotplug.d/iface/20-firewall
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/leds/
+-rw-r--r-- 0/0              72 2025-06-23 20:40 ./etc/hotplug.d/leds/00-init
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/neigh/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/net/
+-rw-r--r-- 0/0             236 2025-06-23 20:40 ./etc/hotplug.d/net/00-sysctl
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/ntp/
+-rw-r--r-- 0/0             277 2025-06-23 20:40 ./etc/hotplug.d/ntp/25-dnsmasqsec
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/hotplug.d/tftp/
+-rw------- 0/0            1927 2025-06-23 20:40 ./etc/hotplug.json
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/init.d/
+-rwxr-xr-x 0/0            1583 2025-06-23 20:40 ./etc/init.d/boot
+-rwxr-xr-x 0/0             846 2025-06-23 20:40 ./etc/init.d/cron
+-rwxr-xr-x 0/0           36975 2025-06-23 20:40 ./etc/init.d/dnsmasq
+-rwxr-xr-x 0/0             263 2025-06-23 20:40 ./etc/init.d/done
+-rwxr-xr-x 0/0           12314 2025-06-23 20:40 ./etc/init.d/dropbear
+-rwxr-xr-x 0/0             418 2025-06-23 20:40 ./etc/init.d/firewall
+-rwxr-xr-x 0/0            1379 2025-06-23 20:40 ./etc/init.d/gpio_switch
+-rwxr-xr-x 0/0            5191 2025-06-23 20:40 ./etc/init.d/led
+-rwxr-xr-x 0/0            2665 2025-06-23 20:40 ./etc/init.d/log
+-rwxr-xr-x 0/0            2701 2025-06-23 20:40 ./etc/init.d/network
+-rwxr-xr-x 0/0             292 2025-06-23 20:40 ./etc/init.d/odhcpd
+-rwxr-xr-x 0/0             682 2025-06-23 20:40 ./etc/init.d/packet_steering
+-rwxr-xr-x 0/0             393 2025-06-23 20:40 ./etc/init.d/rpcd
+-rwxr-xr-x 0/0            1212 2025-06-23 20:40 ./etc/init.d/sysctl
+-rwxr-xr-x 0/0             764 2025-06-23 20:40 ./etc/init.d/sysfixtime
+-rwxr-xr-x 0/0            3226 2025-06-23 20:40 ./etc/init.d/sysntpd
+-rwxr-xr-x 0/0            1007 2025-06-23 20:40 ./etc/init.d/system
+-rwxr-xr-x 0/0            1582 2025-06-23 20:40 ./etc/init.d/ucitrack
+-rwxr-xr-x 0/0            7404 2025-06-23 20:40 ./etc/init.d/uhttpd
+-rwxr-xr-x 0/0             125 2025-06-23 20:40 ./etc/init.d/umount
+-rwxr-xr-x 0/0             239 2025-06-23 20:40 ./etc/init.d/urandom_seed
+-rwxr-xr-x 0/0             220 2025-06-23 20:40 ./etc/init.d/urngd
+-rw-r--r-- 0/0             183 2025-06-23 20:40 ./etc/inittab
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/iproute2/
+-rw-r--r-- 0/0              81 2025-06-23 20:40 ./etc/iproute2/ematch_map
+-rw-r--r-- 0/0             152 2025-06-23 20:40 ./etc/iproute2/rt_protos
+-rw-r--r-- 0/0             100 2025-06-23 20:40 ./etc/iproute2/rt_tables
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/localtime -> /tmp/localtime
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/luci-uploads/
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./etc/luci-uploads/.placeholder
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/modules-boot.d/
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/modules-boot.d/02-crypto-hash -> ../modules.d/02-crypto-hash
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/modules-boot.d/04-crypto-crc32c -> ../modules.d/04-crypto-crc32c
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/modules-boot.d/30-button-hotplug -> ../modules.d/30-button-hotplug
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/modules-boot.d/30-fs-vfat -> ../modules.d/30-fs-vfat
+-rw-r--r-- 0/0              55 2025-06-23 20:40 ./etc/modules.conf
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/modules.d/
+-rw-r--r-- 0/0              12 2025-06-23 20:40 ./etc/modules.d/02-crypto-hash
+-rw-r--r-- 0/0              15 2025-06-23 20:40 ./etc/modules.d/04-crypto-crc32c
+-rw-r--r-- 0/0              17 2025-06-23 20:40 ./etc/modules.d/09-crypto-acompress
+-rw-r--r-- 0/0              10 2025-06-23 20:40 ./etc/modules.d/25-nls-cp437
+-rw-r--r-- 0/0              14 2025-06-23 20:40 ./etc/modules.d/25-nls-iso8859-1
+-rw-r--r-- 0/0               9 2025-06-23 20:40 ./etc/modules.d/25-nls-utf8
+-rw-r--r-- 0/0              15 2025-06-23 20:40 ./etc/modules.d/30-button-hotplug
+-rw-r--r-- 0/0               9 2025-06-23 20:40 ./etc/modules.d/30-fs-vfat
+-rw-r--r-- 0/0              10 2025-06-23 20:40 ./etc/modules.d/lib-crc-ccitt
+-rw-r--r-- 0/0              10 2025-06-23 20:40 ./etc/modules.d/lib-crc32c
+-rw-r--r-- 0/0              40 2025-06-23 20:40 ./etc/modules.d/lib-lzo
+-rw-r--r-- 0/0              43 2025-06-23 20:40 ./etc/modules.d/nf-conntrack
+-rw-r--r-- 0/0              31 2025-06-23 20:40 ./etc/modules.d/nf-flow
+-rw-r--r-- 0/0              14 2025-06-23 20:40 ./etc/modules.d/nf-log
+-rw-r--r-- 0/0               7 2025-06-23 20:40 ./etc/modules.d/nf-nat
+-rw-r--r-- 0/0              15 2025-06-23 20:40 ./etc/modules.d/nf-reject
+-rw-r--r-- 0/0              15 2025-06-23 20:40 ./etc/modules.d/nf-reject6
+-rw-r--r-- 0/0              10 2025-06-23 20:40 ./etc/modules.d/nfnetlink
+-rw-r--r-- 0/0             134 2025-06-23 20:40 ./etc/modules.d/nft-core
+-rw-r--r-- 0/0              47 2025-06-23 20:40 ./etc/modules.d/nft-fib
+-rw-r--r-- 0/0              31 2025-06-23 20:40 ./etc/modules.d/nft-nat
+-rw-r--r-- 0/0              36 2025-06-23 20:40 ./etc/modules.d/nft-offload
+-rw-r--r-- 0/0              10 2025-06-23 20:40 ./etc/modules.d/ppp
+-rw-r--r-- 0/0               6 2025-06-23 20:40 ./etc/modules.d/pppoe
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/mtab -> /proc/mounts
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/nftables.d/
+-rw-r--r-- 0/0            1139 2025-06-23 20:40 ./etc/nftables.d/10-custom-filter-chains.nft
+-rw-r--r-- 0/0             197 2025-06-23 20:40 ./etc/nftables.d/README
+-rw------- 0/0              75 2025-06-23 20:40 ./etc/odhcp6c.user
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/odhcp6c.user.d/
+-rw-r--r-- 0/0             204 2025-06-23 20:40 ./etc/openwrt_release
+-rw-r--r-- 0/0              18 2025-06-23 20:40 ./etc/openwrt_version
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/opkg/
+-rw-r--r-- 0/0             103 2025-06-23 20:40 ./etc/opkg/customfeeds.conf
+-rw-r--r-- 0/0             686 2025-06-23 20:40 ./etc/opkg/distfeeds.conf
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/opkg/keys/
+-rw-r--r-- 0/0             118 2025-06-23 20:40 ./etc/opkg/keys/d310c6f2833e97f7
+-rw-r--r-- 0/0             108 2025-06-23 20:40 ./etc/opkg.conf
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/os-release -> ../usr/lib/os-release
+-rw-r--r-- 0/0             374 2025-06-23 20:40 ./etc/passwd
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/ppp/
+-rw------- 0/0              41 2025-06-23 20:40 ./etc/ppp/chap-secrets
+-rw-r--r-- 0/0             260 2025-06-23 20:40 ./etc/ppp/filter
+-rw-r--r-- 0/0              79 2025-06-23 20:40 ./etc/ppp/options
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/ppp/resolv.conf -> /tmp/resolv.conf.ppp
+-rwxr-xr-x 0/0             609 2025-06-23 20:40 ./etc/preinit
+-rw-r--r-- 0/0            1046 2025-06-23 20:40 ./etc/profile
+-rw-r--r-- 0/0            2541 2025-06-23 20:40 ./etc/protocols
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/rc.button/
+-rwxr-xr-x 0/0              87 2025-06-23 20:40 ./etc/rc.button/failsafe
+-rwxr-xr-x 0/0              81 2025-06-23 20:40 ./etc/rc.button/power
+-rwxr-xr-x 0/0             134 2025-06-23 20:40 ./etc/rc.button/reboot
+-rwxr-xr-x 0/0             419 2025-06-23 20:40 ./etc/rc.button/reset
+-rwxr-xr-x 0/0             526 2025-06-23 20:40 ./etc/rc.button/rfkill
+-rwxr-xr-x 0/0            3522 2025-06-23 20:40 ./etc/rc.common
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/rc.d/
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K10gpio_switch -> ../init.d/gpio_switch
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K50dropbear -> ../init.d/dropbear
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K85odhcpd -> ../init.d/odhcpd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K89log -> ../init.d/log
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K90boot -> ../init.d/boot
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K90network -> ../init.d/network
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K90sysfixtime -> ../init.d/sysfixtime
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/K90umount -> ../init.d/umount
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S00sysfixtime -> ../init.d/sysfixtime
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S00urngd -> ../init.d/urngd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S10boot -> ../init.d/boot
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S10system -> ../init.d/system
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S11sysctl -> ../init.d/sysctl
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S12log -> ../init.d/log
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S12rpcd -> ../init.d/rpcd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S19dnsmasq -> ../init.d/dnsmasq
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S19dropbear -> ../init.d/dropbear
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S19firewall -> ../init.d/firewall
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S20network -> ../init.d/network
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S25packet_steering -> ../init.d/packet_steering
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S35odhcpd -> ../init.d/odhcpd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S50cron -> ../init.d/cron
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S50uhttpd -> ../init.d/uhttpd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S80ucitrack -> ../init.d/ucitrack
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S94gpio_switch -> ../init.d/gpio_switch
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S95done -> ../init.d/done
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S96led -> ../init.d/led
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S98sysntpd -> ../init.d/sysntpd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/rc.d/S99urandom_seed -> ../init.d/urandom_seed
+-rw-r--r-- 0/0             132 2025-06-23 20:40 ./etc/rc.local
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/resolv.conf -> /tmp/resolv.conf
+-rw-r--r-- 0/0            3073 2025-06-23 20:40 ./etc/services
+-rw------- 0/0             204 2025-06-23 20:40 ./etc/shadow
+-rw-r--r-- 0/0               9 2025-06-23 20:40 ./etc/shells
+-rw-r--r-- 0/0             475 2025-06-23 20:40 ./etc/shinit
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/ssl/
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./etc/ssl/cert.pem -> /etc/ssl/certs/ca-certificates.crt
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/ssl/certs/
+-rw-r--r-- 0/0          227909 2025-06-23 20:40 ./etc/ssl/certs/ca-certificates.crt
+-rw-r--r-- 0/0             154 2025-06-23 20:40 ./etc/sysctl.conf
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/sysctl.d/
+-rw-r--r-- 0/0             730 2025-06-23 20:40 ./etc/sysctl.d/10-default.conf
+-rw-r--r-- 0/0             342 2025-06-23 20:40 ./etc/sysctl.d/11-nf-conntrack.conf
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./etc/syslog.conf
+-rw-r--r-- 0/0             128 2025-06-23 20:40 ./etc/sysupgrade.conf
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/uci-defaults/
+-rw-r--r-- 0/0             251 2025-06-23 20:40 ./etc/uci-defaults/00_uhttpd_ubus
+-rw-r--r-- 0/0             395 2025-06-23 20:40 ./etc/uci-defaults/10_migrate-shadow
+-rw-r--r-- 0/0             997 2025-06-23 20:40 ./etc/uci-defaults/11_network-migrate-bridges
+-rw-r--r-- 0/0             228 2025-06-23 20:40 ./etc/uci-defaults/12_network-generate-ula
+-rw-r--r-- 0/0             278 2025-06-23 20:40 ./etc/uci-defaults/13_fix-group-user
+-rw-r--r-- 0/0             425 2025-06-23 20:40 ./etc/uci-defaults/14_migrate-dhcp-release
+-rwxr-xr-x 0/0            1092 2025-06-23 20:40 ./etc/uci-defaults/15_odhcpd
+-rwxr-xr-x 0/0             298 2025-06-23 20:40 ./etc/uci-defaults/20_migrate-feeds
+-rwxr-xr-x 0/0             483 2025-06-23 20:40 ./etc/uci-defaults/30_luci-theme-bootstrap
+-rwxr-xr-x 0/0             509 2025-06-23 20:40 ./etc/uci-defaults/50-dnsmasq-migrate-ipset.sh
+-rwxr-xr-x 0/0             189 2025-06-23 20:40 ./etc/uci-defaults/50-dnsmasq-migrate-resolv-conf-auto.sh
+-rw-r--r-- 0/0             556 2025-06-23 20:40 ./etc/uci-defaults/50-dropbear
+-rwxr-xr-x 0/0             162 2025-06-23 20:40 ./etc/uci-defaults/50-migrate-rpcd-ubus-sock.sh
+-rw-r--r-- 0/0             510 2025-06-23 20:40 ./etc/uci-defaults/50-root-passwd
+-rwxr-xr-x 0/0             461 2025-06-23 20:40 ./etc/uci-defaults/50_luci-mod-admin-full
+-rw-r--r-- 0/0              70 2025-06-23 20:40 ./etc/udhcpc.user
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./etc/udhcpc.user.d/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/config/
+-rw-r--r-- 0/0            4282 2025-06-23 20:40 ./lib/config/uci.sh
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/firmware/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/functions/
+-rw-r--r-- 0/0            4852 2025-06-23 20:40 ./lib/functions/caldata.sh
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/functions/fsck/
+-rw-r--r-- 0/0             784 2025-06-23 20:40 ./lib/functions/fsck/e2fsck.sh
+-rw-r--r-- 0/0            5573 2025-06-23 20:40 ./lib/functions/ipv4.sh
+-rw-r--r-- 0/0            2587 2025-06-23 20:40 ./lib/functions/leds.sh
+-rw-r--r-- 0/0            1456 2025-06-23 20:40 ./lib/functions/migrations.sh
+-rw-r--r-- 0/0            8503 2025-06-23 20:40 ./lib/functions/network.sh
+-rw-r--r-- 0/0            1812 2025-06-23 20:40 ./lib/functions/preinit.sh
+-rw-r--r-- 0/0           15056 2025-06-23 20:40 ./lib/functions/procd.sh
+-rw-r--r-- 0/0            2748 2025-06-23 20:40 ./lib/functions/service.sh
+-rw-r--r-- 0/0            6864 2025-06-23 20:40 ./lib/functions/system.sh
+-rw-r--r-- 0/0           15560 2025-06-23 20:40 ./lib/functions/uci-defaults.sh
+-rw-r--r-- 0/0           12126 2025-06-23 20:40 ./lib/functions.sh
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./lib/ld-musl-x86_64.so.1 -> libc.so
+-rw-r--r-- 0/0           12290 2025-06-23 20:40 ./lib/libblobmsg_json.so.20240329
+-rwxr-xr-x 0/0          513028 2025-06-23 20:40 ./lib/libc.so
+-rw-r--r-- 0/0           37474 2025-06-23 20:40 ./lib/libfstools.so
+-rw-r--r-- 0/0           98320 2025-06-23 20:40 ./lib/libgcc_s.so.1
+-rw-r--r-- 0/0           12329 2025-06-23 20:40 ./lib/libjson_script.so.20240329
+-rw-r--r-- 0/0           32770 2025-06-23 20:40 ./lib/libpreload-seccomp.so
+-rw-r--r-- 0/0           12290 2025-06-23 20:40 ./lib/libpreload-trace.so
+-rw-r--r-- 0/0           12290 2025-06-23 20:40 ./lib/libsetlbf.so
+-rw-r--r-- 0/0           57452 2025-06-23 20:40 ./lib/libubox.so.20240329
+-rw-r--r-- 0/0           28874 2025-06-23 20:40 ./lib/libubus.so.20250102
+-rwxr-xr-x 0/0           41050 2025-06-23 20:40 ./lib/libuci.so.20250120
+-rw-r--r-- 0/0           16386 2025-06-23 20:40 ./lib/libustream-ssl.so
+-rw-r--r-- 0/0           21658 2025-06-23 20:40 ./lib/libvalidate.so
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/modules/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/modules/6.6.93/
+-rw-r--r-- 0/0           11888 2025-06-23 20:40 ./lib/modules/6.6.93/button-hotplug.ko
+-rw-r--r-- 0/0            5112 2025-06-23 20:40 ./lib/modules/6.6.93/crc-ccitt.ko
+-rw-r--r-- 0/0           18352 2025-06-23 20:40 ./lib/modules/6.6.93/crypto_acompress.ko
+-rw-r--r-- 0/0          127928 2025-06-23 20:40 ./lib/modules/6.6.93/fat.ko
+-rw-r--r-- 0/0            5408 2025-06-23 20:40 ./lib/modules/6.6.93/libcrc32c.ko
+-rw-r--r-- 0/0            7768 2025-06-23 20:40 ./lib/modules/6.6.93/lzo-rle.ko
+-rw-r--r-- 0/0            7696 2025-06-23 20:40 ./lib/modules/6.6.93/lzo.ko
+-rw-r--r-- 0/0            9432 2025-06-23 20:40 ./lib/modules/6.6.93/lzo_compress.ko
+-rw-r--r-- 0/0            4816 2025-06-23 20:40 ./lib/modules/6.6.93/lzo_decompress.ko
+-rw-r--r-- 0/0            3957 2025-06-23 20:40 ./lib/modules/6.6.93/modules.builtin
+-rw-r--r-- 0/0           12810 2025-06-23 20:40 ./lib/modules/6.6.93/modules.builtin.modinfo
+-rw-r--r-- 0/0          201688 2025-06-23 20:40 ./lib/modules/6.6.93/nf_conntrack.ko
+-rw-r--r-- 0/0            7688 2025-06-23 20:40 ./lib/modules/6.6.93/nf_defrag_ipv4.ko
+-rw-r--r-- 0/0           20752 2025-06-23 20:40 ./lib/modules/6.6.93/nf_defrag_ipv6.ko
+-rw-r--r-- 0/0           57360 2025-06-23 20:40 ./lib/modules/6.6.93/nf_flow_table.ko
+-rw-r--r-- 0/0            6944 2025-06-23 20:40 ./lib/modules/6.6.93/nf_flow_table_inet.ko
+-rw-r--r-- 0/0           29752 2025-06-23 20:40 ./lib/modules/6.6.93/nf_log_syslog.ko
+-rw-r--r-- 0/0           58232 2025-06-23 20:40 ./lib/modules/6.6.93/nf_nat.ko
+-rw-r--r-- 0/0           12104 2025-06-23 20:40 ./lib/modules/6.6.93/nf_reject_ipv4.ko
+-rw-r--r-- 0/0           12656 2025-06-23 20:40 ./lib/modules/6.6.93/nf_reject_ipv6.ko
+-rw-r--r-- 0/0          423584 2025-06-23 20:40 ./lib/modules/6.6.93/nf_tables.ko
+-rw-r--r-- 0/0           21888 2025-06-23 20:40 ./lib/modules/6.6.93/nfnetlink.ko
+-rw-r--r-- 0/0            6904 2025-06-23 20:40 ./lib/modules/6.6.93/nft_chain_nat.ko
+-rw-r--r-- 0/0           30656 2025-06-23 20:40 ./lib/modules/6.6.93/nft_ct.ko
+-rw-r--r-- 0/0            7232 2025-06-23 20:40 ./lib/modules/6.6.93/nft_fib.ko
+-rw-r--r-- 0/0            6152 2025-06-23 20:40 ./lib/modules/6.6.93/nft_fib_inet.ko
+-rw-r--r-- 0/0            9016 2025-06-23 20:40 ./lib/modules/6.6.93/nft_fib_ipv4.ko
+-rw-r--r-- 0/0           10840 2025-06-23 20:40 ./lib/modules/6.6.93/nft_fib_ipv6.ko
+-rw-r--r-- 0/0           12696 2025-06-23 20:40 ./lib/modules/6.6.93/nft_flow_offload.ko
+-rw-r--r-- 0/0            9864 2025-06-23 20:40 ./lib/modules/6.6.93/nft_hash.ko
+-rw-r--r-- 0/0           13736 2025-06-23 20:40 ./lib/modules/6.6.93/nft_limit.ko
+-rw-r--r-- 0/0            8264 2025-06-23 20:40 ./lib/modules/6.6.93/nft_log.ko
+-rw-r--r-- 0/0           10168 2025-06-23 20:40 ./lib/modules/6.6.93/nft_masq.ko
+-rw-r--r-- 0/0            9856 2025-06-23 20:40 ./lib/modules/6.6.93/nft_nat.ko
+-rw-r--r-- 0/0            8968 2025-06-23 20:40 ./lib/modules/6.6.93/nft_numgen.ko
+-rw-r--r-- 0/0            9512 2025-06-23 20:40 ./lib/modules/6.6.93/nft_quota.ko
+-rw-r--r-- 0/0            9672 2025-06-23 20:40 ./lib/modules/6.6.93/nft_redir.ko
+-rw-r--r-- 0/0            5992 2025-06-23 20:40 ./lib/modules/6.6.93/nft_reject.ko
+-rw-r--r-- 0/0            6512 2025-06-23 20:40 ./lib/modules/6.6.93/nft_reject_inet.ko
+-rw-r--r-- 0/0            5824 2025-06-23 20:40 ./lib/modules/6.6.93/nft_reject_ipv4.ko
+-rw-r--r-- 0/0            5832 2025-06-23 20:40 ./lib/modules/6.6.93/nft_reject_ipv6.ko
+-rw-r--r-- 0/0           10288 2025-06-23 20:40 ./lib/modules/6.6.93/nls_cp437.ko
+-rw-r--r-- 0/0            8608 2025-06-23 20:40 ./lib/modules/6.6.93/nls_iso8859-1.ko
+-rw-r--r-- 0/0            5304 2025-06-23 20:40 ./lib/modules/6.6.93/nls_utf8.ko
+-rw-r--r-- 0/0           20776 2025-06-23 20:40 ./lib/modules/6.6.93/ppp_async.ko
+-rw-r--r-- 0/0           74560 2025-06-23 20:40 ./lib/modules/6.6.93/ppp_generic.ko
+-rw-r--r-- 0/0           27560 2025-06-23 20:40 ./lib/modules/6.6.93/pppoe.ko
+-rw-r--r-- 0/0            8088 2025-06-23 20:40 ./lib/modules/6.6.93/pppox.ko
+-rw-r--r-- 0/0           11120 2025-06-23 20:40 ./lib/modules/6.6.93/slhc.ko
+-rw-r--r-- 0/0           31528 2025-06-23 20:40 ./lib/modules/6.6.93/vfat.ko
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/netifd/
+-rwxr-xr-x 0/0            3161 2025-06-23 20:40 ./lib/netifd/dhcp.script
+-rwxr-xr-x 0/0            7133 2025-06-23 20:40 ./lib/netifd/dhcpv6.script
+-rw-r--r-- 0/0            9875 2025-06-23 20:40 ./lib/netifd/netifd-proto.sh
+-rwxr-xr-x 0/0             238 2025-06-23 20:40 ./lib/netifd/ppp-down
+-rwxr-xr-x 0/0             551 2025-06-23 20:40 ./lib/netifd/ppp-up
+-rwxr-xr-x 0/0             955 2025-06-23 20:40 ./lib/netifd/ppp6-up
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/netifd/proto/
+-rwxr-xr-x 0/0            2875 2025-06-23 20:40 ./lib/netifd/proto/dhcp.sh
+-rwxr-xr-x 0/0            5170 2025-06-23 20:40 ./lib/netifd/proto/dhcpv6.sh
+-rwxr-xr-x 0/0            7880 2025-06-23 20:40 ./lib/netifd/proto/ppp.sh
+-rw-r--r-- 0/0             761 2025-06-23 20:40 ./lib/netifd/utils.sh
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/network/
+-rwxr-xr-x 0/0            1480 2025-06-23 20:40 ./lib/network/config.sh
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/preinit/
+-rw-r--r-- 0/0             338 2025-06-23 20:40 ./lib/preinit/00_preinit.conf
+-rw-r--r-- 0/0            1340 2025-06-23 20:40 ./lib/preinit/01_sysinfo
+-rw-r--r-- 0/0             100 2025-06-23 20:40 ./lib/preinit/02_default_set_state
+-rw-r--r-- 0/0             220 2025-06-23 20:40 ./lib/preinit/02_load_x86_ucode
+-rw-r--r-- 0/0             378 2025-06-23 20:40 ./lib/preinit/02_sysinfo
+-rw-r--r-- 0/0             615 2025-06-23 20:40 ./lib/preinit/10_indicate_failsafe
+-rw-r--r-- 0/0            4466 2025-06-23 20:40 ./lib/preinit/10_indicate_preinit
+-rw-r--r-- 0/0             144 2025-06-23 20:40 ./lib/preinit/15_essential_fs_x86
+-rw-r--r-- 0/0             126 2025-06-23 20:40 ./lib/preinit/20_check_iso
+-rw-r--r-- 0/0            2740 2025-06-23 20:40 ./lib/preinit/30_failsafe_wait
+-rw-r--r-- 0/0             370 2025-06-23 20:40 ./lib/preinit/40_run_failsafe_hook
+-rw-r--r-- 0/0             185 2025-06-23 20:40 ./lib/preinit/45_mount_xenfs
+-rw-r--r-- 0/0             244 2025-06-23 20:40 ./lib/preinit/50_indicate_regular_preinit
+-rw-r--r-- 0/0             233 2025-06-23 20:40 ./lib/preinit/70_initramfs_test
+-rw-r--r-- 0/0             455 2025-06-23 20:40 ./lib/preinit/79_move_config
+-rw-r--r-- 0/0            1485 2025-06-23 20:40 ./lib/preinit/80_mount_root
+-rw-r--r-- 0/0             691 2025-06-23 20:40 ./lib/preinit/81_urandom_seed
+-rw-r--r-- 0/0             992 2025-06-23 20:40 ./lib/preinit/99_10_failsafe_dropbear
+-rw-r--r-- 0/0             749 2025-06-23 20:40 ./lib/preinit/99_10_failsafe_login
+-rw-r--r-- 0/0             152 2025-06-23 20:40 ./lib/preinit/99_10_run_init
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/upgrade/
+-rw-r--r-- 0/0            7275 2025-06-23 20:40 ./lib/upgrade/common.sh
+-rwxr-xr-x 0/0             451 2025-06-23 20:40 ./lib/upgrade/do_stage2
+-rw-r--r-- 0/0            2706 2025-06-23 20:40 ./lib/upgrade/fwtool.sh
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./lib/upgrade/keep.d/
+-rw-r--r-- 0/0              82 2025-06-23 20:40 ./lib/upgrade/keep.d/base-files
+-rw-r--r-- 0/0             170 2025-06-23 20:40 ./lib/upgrade/keep.d/base-files-essential
+-rw-r--r-- 0/0              15 2025-06-23 20:40 ./lib/upgrade/keep.d/busybox
+-rw-r--r-- 0/0              16 2025-06-23 20:40 ./lib/upgrade/keep.d/dnsmasq
+-rw-r--r-- 0/0             144 2025-06-23 20:40 ./lib/upgrade/keep.d/dropbear
+-rw-r--r-- 0/0              17 2025-06-23 20:40 ./lib/upgrade/keep.d/firewall4
+-rw-r--r-- 0/0              18 2025-06-23 20:40 ./lib/upgrade/keep.d/luci-base
+-rw-r--r-- 0/0              20 2025-06-23 20:40 ./lib/upgrade/keep.d/netifd
+-rw-r--r-- 0/0              21 2025-06-23 20:40 ./lib/upgrade/keep.d/odhcp6c
+-rw-r--r-- 0/0              16 2025-06-23 20:40 ./lib/upgrade/keep.d/opkg
+-rw-r--r-- 0/0              68 2025-06-23 20:40 ./lib/upgrade/keep.d/ppp
+-rw-r--r-- 0/0              32 2025-06-23 20:40 ./lib/upgrade/keep.d/uhttpd
+-rw-r--r-- 0/0            3339 2025-06-23 20:40 ./lib/upgrade/platform.sh
+-rwxr-xr-x 0/0            4167 2025-06-23 20:40 ./lib/upgrade/stage2
+-rw-r--r-- 0/0            2174 2025-06-23 20:40 ./lib/upgrade/tar.sh
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./lib64 -> lib
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./mnt/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./overlay/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./proc/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./rom/
+-rw-r--r-- 0/0             116 2025-06-23 20:40 ./rom/note
+drwxr-x--- 0/0               0 2025-06-23 20:40 ./root/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./sbin/
+-rwxr-xr-x 0/0           12290 2025-06-23 20:40 ./sbin/askfirst
+-rwxr-xr-x 0/0             200 2025-06-23 20:40 ./sbin/devstatus
+-rwxr-xr-x 0/0              31 2025-06-23 20:40 ./sbin/firstboot
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/fw3 -> fw4
+-rwxr-xr-x 0/0            3050 2025-06-23 20:40 ./sbin/fw4
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/halt -> ../bin/busybox
+-rwxr-xr-x 0/0             359 2025-06-23 20:40 ./sbin/hotplug-call
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/hwclock -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/ifconfig -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/ifdown -> ifup
+-rwxr-xr-x 0/0             273 2025-06-23 20:40 ./sbin/ifstatus
+-rwxr-xr-x 0/0             674 2025-06-23 20:40 ./sbin/ifup
+-rwxr-xr-x 0/0           20649 2025-06-23 20:40 ./sbin/init
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/insmod -> /sbin/kmodloader
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/ip -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/jffs2mark -> jffs2reset
+-rwxr-xr-x 0/0           12107 2025-06-23 20:40 ./sbin/jffs2reset
+-rwxr-xr-x 0/0           24651 2025-06-23 20:40 ./sbin/kmodloader
+-rwxr-xr-x 0/0             496 2025-06-23 20:40 ./sbin/led.sh
+-rwxr-xr-x 0/0           16994 2025-06-23 20:40 ./sbin/logd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/logread -> /usr/libexec/logread-ubox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/lsmod -> /sbin/kmodloader
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/mkswap -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/modinfo -> /sbin/kmodloader
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/modprobe -> /sbin/kmodloader
+-rwxr-xr-x 0/0           12147 2025-06-23 20:40 ./sbin/mount_root
+-rwxr-xr-x 0/0           24595 2025-06-23 20:40 ./sbin/mtd
+-rwxr-xr-x 0/0          233563 2025-06-23 20:40 ./sbin/netifd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/pivot_root -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/poweroff -> ../bin/busybox
+-rwxr-xr-x 0/0          101803 2025-06-23 20:40 ./sbin/procd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/reboot -> ../bin/busybox
+-rwxr-xr-x 0/0             490 2025-06-23 20:40 ./sbin/reload_config
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/rmmod -> /sbin/kmodloader
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/route -> ../bin/busybox
+-rwxr-xr-x 0/0           62091 2025-06-23 20:40 ./sbin/rpcd
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/seccomp-trace -> utrace
+-rwxr-xr-x 0/0             716 2025-06-23 20:40 ./sbin/service
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/start-stop-daemon -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/swapoff -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/swapon -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/switch_root -> ../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/sysctl -> ../bin/busybox
+-rwxr-xr-x 0/0           11031 2025-06-23 20:40 ./sbin/sysupgrade
+-rwxr-xr-x 0/0           32970 2025-06-23 20:40 ./sbin/ubusd
+-rwxr-xr-x 0/0           16395 2025-06-23 20:40 ./sbin/uci
+-rwxr-xr-x 0/0           12290 2025-06-23 20:40 ./sbin/udevtrigger
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./sbin/udhcpc -> ../bin/busybox
+-rwxr-xr-x 0/0          107803 2025-06-23 20:40 ./sbin/ujail
+-rwxr-xr-x 0/0           12304 2025-06-23 20:40 ./sbin/upgraded
+-rwxr-xr-x 0/0             397 2025-06-23 20:40 ./sbin/urandom_seed
+-rwxr-xr-x 0/0           20251 2025-06-23 20:40 ./sbin/urngd
+-rwxr-xr-x 0/0           32770 2025-06-23 20:40 ./sbin/utrace
+-rwxr-xr-x 0/0           12179 2025-06-23 20:40 ./sbin/validate_data
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./sys/
+drwxrwxrwt 0/0               0 2025-06-23 20:40 ./tmp/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/bin/
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/[ -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/[[ -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/awk -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/basename -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/clear -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/cmp -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/crontab -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/cut -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/dbclient -> ../sbin/dropbear
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/dirname -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/dropbearkey -> ../sbin/dropbear
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/du -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/env -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/expr -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/find -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/flock -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/free -> ../../bin/busybox
+-rwxr-xr-x 0/0           12300 2025-06-23 20:40 ./usr/bin/fwtool
+-rwxr-xr-x 0/0           12187 2025-06-23 20:40 ./usr/bin/getrandom
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/head -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/hexdump -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/id -> ../../bin/busybox
+-rwxr-xr-x 0/0           16395 2025-06-23 20:40 ./usr/bin/jshn
+-rwxr-xr-x 0/0           24771 2025-06-23 20:40 ./usr/bin/jsonfilter
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/killall -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/ldd -> ../../lib/libc.so
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/less -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/logger -> ../../bin/busybox
+-rwxr-xr-x 0/0           20493 2025-06-23 20:40 ./usr/bin/luci-bwc
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/md5sum -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/mkfifo -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/nc -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/nslookup -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/pgrep -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/printf -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/readlink -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/reset -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/resize -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/scp -> /usr/sbin/dropbear
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/seq -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/setsid -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/sha256sum -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/signify -> usign
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/sort -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/ssh -> /usr/sbin/dropbear
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/ssh-keygen -> /usr/sbin/dropbear
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/strings -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/tail -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/taskset -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/tee -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/test -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/time -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/top -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/tr -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/ucc -> ucode
+-rwxr-xr-x 0/0           24035 2025-06-23 20:40 ./usr/bin/ucode
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/uniq -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/uptime -> ../../bin/busybox
+-rwxr-xr-x 0/0           32531 2025-06-23 20:40 ./usr/bin/usign
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/utpl -> ucode
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/wc -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/wget -> /bin/uclient-fetch
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/which -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/xargs -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/bin/yes -> ../../bin/busybox
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/dnsmasq/
+-rwxr-xr-x 0/0            1003 2025-06-23 20:40 ./usr/lib/dnsmasq/dhcp-script.sh
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libblkid.so.1 -> libblkid.so.1.1.0
+-rwxr-xr-x 0/0          250827 2025-06-23 20:40 ./usr/lib/libblkid.so.1.1.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libcom_err.so.0 -> libcom_err.so.0.0
+-rwxr-xr-x 0/0           16394 2025-06-23 20:40 ./usr/lib/libcom_err.so.0.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libe2p.so.2 -> libe2p.so.2.3
+-rwxr-xr-x 0/0           38778 2025-06-23 20:40 ./usr/lib/libe2p.so.2.3
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libext2fs.so.2 -> libext2fs.so.2.4
+-rwxr-xr-x 0/0          378915 2025-06-23 20:40 ./usr/lib/libext2fs.so.2.4
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libf2fs.so.10 -> libf2fs.so.10.0.0
+-rwxr-xr-x 0/0           98333 2025-06-23 20:40 ./usr/lib/libf2fs.so.10.0.0
+-rwxr-xr-x 0/0           69655 2025-06-23 20:40 ./usr/lib/libiwinfo.so.20230701
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libjansson.so.4 -> libjansson.so.4.14.0
+-rw-r--r-- 0/0           53312 2025-06-23 20:40 ./usr/lib/libjansson.so.4.14.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libjson-c.so.5 -> libjson-c.so.5.4.0
+-rw-r--r-- 0/0           69702 2025-06-23 20:40 ./usr/lib/libjson-c.so.5.4.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/liblucihttp.so.0 -> liblucihttp.so.0.1
+-rw-r--r-- 0/0           20482 2025-06-23 20:40 ./usr/lib/liblucihttp.so.0.1
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libmbedcrypto.so.16 -> libmbedcrypto.so.3.6.3
+-rw-r--r-- 0/0          430475 2025-06-23 20:40 ./usr/lib/libmbedcrypto.so.3.6.3
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libmbedtls.so.21 -> libmbedtls.so.3.6.3
+-rw-r--r-- 0/0          159778 2025-06-23 20:40 ./usr/lib/libmbedtls.so.3.6.3
+-rw-r--r-- 0/0           81923 2025-06-23 20:40 ./usr/lib/libmbedx509.so.3.6.3
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libmbedx509.so.7 -> libmbedx509.so.3.6.3
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libmnl.so.0 -> libmnl.so.0.2.0
+-rwxr-xr-x 0/0           20482 2025-06-23 20:40 ./usr/lib/libmnl.so.0.2.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libnftables.so -> libnftables.so.1.1.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libnftables.so.1 -> libnftables.so.1.1.0
+-rwxr-xr-x 0/0          816203 2025-06-23 20:40 ./usr/lib/libnftables.so.1.1.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libnftnl.so.11 -> libnftnl.so.11.6.0
+-rwxr-xr-x 0/0          186922 2025-06-23 20:40 ./usr/lib/libnftnl.so.11.6.0
+-rw-r--r-- 0/0           37586 2025-06-23 20:40 ./usr/lib/libnl-tiny.so.1
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libsmartcols.so.1 -> libsmartcols.so.1.1.0
+-rwxr-xr-x 0/0          139273 2025-06-23 20:40 ./usr/lib/libsmartcols.so.1.1.0
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libss.so.2 -> libss.so.2.0
+-rwxr-xr-x 0/0           28684 2025-06-23 20:40 ./usr/lib/libss.so.2.0
+-rw-r--r-- 0/0           28674 2025-06-23 20:40 ./usr/lib/libuclient.so
+-rw-r--r-- 0/0          168539 2025-06-23 20:40 ./usr/lib/libucode.so.20230711
+-rw-r--r-- 0/0           12361 2025-06-23 20:40 ./usr/lib/libudebug.so
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib/libuuid.so.1 -> libuuid.so.1.3.0
+-rwxr-xr-x 0/0           28684 2025-06-23 20:40 ./usr/lib/libuuid.so.1.3.0
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/
+-rw-r--r-- 0/0             237 2025-06-23 20:40 ./usr/lib/opkg/info/base-files.conffiles
+-rw-r--r-- 0/0             418 2025-06-23 20:40 ./usr/lib/opkg/info/base-files.control
+-rw-r--r-- 0/0            2356 2025-06-23 20:40 ./usr/lib/opkg/info/base-files.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/base-files.prerm
+-rw-r--r-- 0/0              17 2025-06-23 20:40 ./usr/lib/opkg/info/busybox.conffiles
+-rw-r--r-- 0/0             527 2025-06-23 20:40 ./usr/lib/opkg/info/busybox.control
+-rw-r--r-- 0/0            1694 2025-06-23 20:40 ./usr/lib/opkg/info/busybox.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/busybox.prerm
+-rw-r--r-- 0/0             340 2025-06-23 20:40 ./usr/lib/opkg/info/ca-bundle.control
+-rw-r--r-- 0/0              53 2025-06-23 20:40 ./usr/lib/opkg/info/ca-bundle.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ca-bundle.prerm
+-rw-r--r-- 0/0             397 2025-06-23 20:40 ./usr/lib/opkg/info/cgi-io.control
+-rw-r--r-- 0/0             116 2025-06-23 20:40 ./usr/lib/opkg/info/cgi-io.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/cgi-io.prerm
+-rw-r--r-- 0/0              35 2025-06-23 20:40 ./usr/lib/opkg/info/dnsmasq.conffiles
+-rw-r--r-- 0/0             447 2025-06-23 20:40 ./usr/lib/opkg/info/dnsmasq.control
+-rw-r--r-- 0/0             377 2025-06-23 20:40 ./usr/lib/opkg/info/dnsmasq.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/dnsmasq.prerm
+-rw-r--r-- 0/0              21 2025-06-23 20:40 ./usr/lib/opkg/info/dropbear.conffiles
+-rw-r--r-- 0/0             577 2025-06-23 20:40 ./usr/lib/opkg/info/dropbear.control
+-rw-r--r-- 0/0             196 2025-06-23 20:40 ./usr/lib/opkg/info/dropbear.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/dropbear.prerm
+-rw-r--r-- 0/0              17 2025-06-23 20:40 ./usr/lib/opkg/info/e2fsprogs.conffiles
+-rw-r--r-- 0/0             507 2025-06-23 20:40 ./usr/lib/opkg/info/e2fsprogs.control
+-rw-r--r-- 0/0             201 2025-06-23 20:40 ./usr/lib/opkg/info/e2fsprogs.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/e2fsprogs.prerm
+-rw-r--r-- 0/0              88 2025-06-23 20:40 ./usr/lib/opkg/info/firewall4.conffiles
+-rw-r--r-- 0/0             572 2025-06-23 20:40 ./usr/lib/opkg/info/firewall4.control
+-rw-r--r-- 0/0             798 2025-06-23 20:40 ./usr/lib/opkg/info/firewall4.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/firewall4.prerm
+-rw-r--r-- 0/0             308 2025-06-23 20:40 ./usr/lib/opkg/info/fstools.control
+-rw-r--r-- 0/0              69 2025-06-23 20:40 ./usr/lib/opkg/info/fstools.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/fstools.prerm
+-rw-r--r-- 0/0             342 2025-06-23 20:40 ./usr/lib/opkg/info/fwtool.control
+-rw-r--r-- 0/0              16 2025-06-23 20:40 ./usr/lib/opkg/info/fwtool.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/fwtool.prerm
+-rw-r--r-- 0/0             305 2025-06-23 20:40 ./usr/lib/opkg/info/getrandom.control
+-rw-r--r-- 0/0              19 2025-06-23 20:40 ./usr/lib/opkg/info/getrandom.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/getrandom.prerm
+-rw-r--r-- 0/0             322 2025-06-23 20:40 ./usr/lib/opkg/info/grub2-bios-setup.control
+-rw-r--r-- 0/0              26 2025-06-23 20:40 ./usr/lib/opkg/info/grub2-bios-setup.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/grub2-bios-setup.prerm
+-rw-r--r-- 0/0             317 2025-06-23 20:40 ./usr/lib/opkg/info/grub2-efi.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/grub2-efi.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/grub2-efi.prerm
+-rw-r--r-- 0/0             312 2025-06-23 20:40 ./usr/lib/opkg/info/grub2.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/grub2.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/grub2.prerm
+-rw-r--r-- 0/0             414 2025-06-23 20:40 ./usr/lib/opkg/info/jansson4.control
+-rw-r--r-- 0/0              55 2025-06-23 20:40 ./usr/lib/opkg/info/jansson4.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/jansson4.prerm
+-rw-r--r-- 0/0             379 2025-06-23 20:40 ./usr/lib/opkg/info/jshn.control
+-rw-r--r-- 0/0              41 2025-06-23 20:40 ./usr/lib/opkg/info/jshn.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/jshn.prerm
+-rw-r--r-- 0/0             385 2025-06-23 20:40 ./usr/lib/opkg/info/jsonfilter.control
+-rw-r--r-- 0/0              20 2025-06-23 20:40 ./usr/lib/opkg/info/jsonfilter.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/jsonfilter.prerm
+-rw-r--r-- 0/0             326 2025-06-23 20:40 ./usr/lib/opkg/info/kernel.control
+-rw-r--r-- 0/0              80 2025-06-23 20:40 ./usr/lib/opkg/info/kernel.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kernel.prerm
+-rw-r--r-- 0/0             444 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-button-hotplug.control
+-rw-r--r-- 0/0             109 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-button-hotplug.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-button-hotplug.prerm
+-rw-r--r-- 0/0             344 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-acompress.control
+-rw-r--r-- 0/0              75 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-acompress.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-acompress.prerm
+-rw-r--r-- 0/0             341 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-crc32c.control
+-rw-r--r-- 0/0              69 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-crc32c.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-crc32c.prerm
+-rw-r--r-- 0/0             326 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-hash.control
+-rw-r--r-- 0/0              65 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-hash.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-crypto-hash.prerm
+-rw-r--r-- 0/0             408 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-fs-vfat.control
+-rw-r--r-- 0/0             112 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-fs-vfat.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-fs-vfat.prerm
+-rw-r--r-- 0/0             345 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-input-core.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-input-core.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-input-core.prerm
+-rw-r--r-- 0/0             341 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-crc-ccitt.control
+-rw-r--r-- 0/0              62 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-crc-ccitt.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-crc-ccitt.prerm
+-rw-r--r-- 0/0             354 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-crc32c.control
+-rw-r--r-- 0/0              59 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-crc32c.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-crc32c.prerm
+-rw-r--r-- 0/0             378 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-lzo.control
+-rw-r--r-- 0/0             155 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-lzo.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-lib-lzo.prerm
+-rw-r--r-- 0/0             335 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-conntrack.control
+-rw-r--r-- 0/0             175 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-conntrack.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-conntrack.prerm
+-rw-r--r-- 0/0             359 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-conntrack6.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-conntrack6.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-conntrack6.prerm
+-rw-r--r-- 0/0             346 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-flow.control
+-rw-r--r-- 0/0              60 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-flow.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-flow.prerm
+-rw-r--r-- 0/0             316 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-log.control
+-rw-r--r-- 0/0              59 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-log.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-log.prerm
+-rw-r--r-- 0/0             335 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-log6.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-log6.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-log6.prerm
+-rw-r--r-- 0/0             331 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-nat.control
+-rw-r--r-- 0/0              52 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-nat.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-nat.prerm
+-rw-r--r-- 0/0             331 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-reject.control
+-rw-r--r-- 0/0              63 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-reject.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-reject.prerm
+-rw-r--r-- 0/0             332 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-reject6.control
+-rw-r--r-- 0/0              64 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-reject6.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nf-reject6.prerm
+-rw-r--r-- 0/0             364 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nfnetlink.control
+-rw-r--r-- 0/0              58 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nfnetlink.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nfnetlink.prerm
+-rw-r--r-- 0/0             462 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-core.control
+-rw-r--r-- 0/0             434 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-core.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-core.prerm
+-rw-r--r-- 0/0             346 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-fib.control
+-rw-r--r-- 0/0             162 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-fib.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-fib.prerm
+-rw-r--r-- 0/0             359 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-nat.control
+-rw-r--r-- 0/0             123 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-nat.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-nat.prerm
+-rw-r--r-- 0/0             379 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-offload.control
+-rw-r--r-- 0/0             109 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-offload.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nft-offload.prerm
+-rw-r--r-- 0/0             348 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-base.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-base.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-base.prerm
+-rw-r--r-- 0/0             375 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-cp437.control
+-rw-r--r-- 0/0              61 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-cp437.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-cp437.prerm
+-rw-r--r-- 0/0             363 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-iso8859-1.control
+-rw-r--r-- 0/0              69 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-iso8859-1.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-iso8859-1.prerm
+-rw-r--r-- 0/0             343 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-utf8.control
+-rw-r--r-- 0/0              59 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-utf8.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-nls-utf8.prerm
+-rw-r--r-- 0/0             358 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-ppp.control
+-rw-r--r-- 0/0              87 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-ppp.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-ppp.prerm
+-rw-r--r-- 0/0             371 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-pppoe.control
+-rw-r--r-- 0/0              50 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-pppoe.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-pppoe.prerm
+-rw-r--r-- 0/0             355 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-pppox.control
+-rw-r--r-- 0/0              29 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-pppox.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-pppox.prerm
+-rw-r--r-- 0/0             347 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-slhc.control
+-rw-r--r-- 0/0              28 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-slhc.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/kmod-slhc.prerm
+-rw-r--r-- 0/0             805 2025-06-23 20:40 ./usr/lib/opkg/info/libblkid1.control
+-rw-r--r-- 0/0              50 2025-06-23 20:40 ./usr/lib/opkg/info/libblkid1.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libblkid1.prerm
+-rw-r--r-- 0/0             396 2025-06-23 20:40 ./usr/lib/opkg/info/libblobmsg-json20240329.control
+-rw-r--r-- 0/0              33 2025-06-23 20:40 ./usr/lib/opkg/info/libblobmsg-json20240329.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libblobmsg-json20240329.prerm
+-rw-r--r-- 0/0             372 2025-06-23 20:40 ./usr/lib/opkg/info/libc.control
+-rw-r--r-- 0/0              51 2025-06-23 20:40 ./usr/lib/opkg/info/libc.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libc.prerm
+-rw-r--r-- 0/0             469 2025-06-23 20:40 ./usr/lib/opkg/info/libcomerr0.control
+-rw-r--r-- 0/0              52 2025-06-23 20:40 ./usr/lib/opkg/info/libcomerr0.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libcomerr0.prerm
+-rw-r--r-- 0/0             464 2025-06-23 20:40 ./usr/lib/opkg/info/libe2p2.control
+-rw-r--r-- 0/0              44 2025-06-23 20:40 ./usr/lib/opkg/info/libe2p2.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libe2p2.prerm
+-rw-r--r-- 0/0             478 2025-06-23 20:40 ./usr/lib/opkg/info/libext2fs2.control
+-rw-r--r-- 0/0              50 2025-06-23 20:40 ./usr/lib/opkg/info/libext2fs2.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libext2fs2.prerm
+-rw-r--r-- 0/0             461 2025-06-23 20:40 ./usr/lib/opkg/info/libf2fs6.control
+-rw-r--r-- 0/0              50 2025-06-23 20:40 ./usr/lib/opkg/info/libf2fs6.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libf2fs6.prerm
+-rw-r--r-- 0/0             395 2025-06-23 20:40 ./usr/lib/opkg/info/libgcc1.control
+-rw-r--r-- 0/0              19 2025-06-23 20:40 ./usr/lib/opkg/info/libgcc1.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libgcc1.prerm
+-rw-r--r-- 0/0             310 2025-06-23 20:40 ./usr/lib/opkg/info/libiwinfo-data.control
+-rw-r--r-- 0/0              33 2025-06-23 20:40 ./usr/lib/opkg/info/libiwinfo-data.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libiwinfo-data.prerm
+-rw-r--r-- 0/0             485 2025-06-23 20:40 ./usr/lib/opkg/info/libiwinfo20230701.control
+-rw-r--r-- 0/0              31 2025-06-23 20:40 ./usr/lib/opkg/info/libiwinfo20230701.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libiwinfo20230701.prerm
+-rw-r--r-- 0/0             453 2025-06-23 20:40 ./usr/lib/opkg/info/libjson-c5.control
+-rw-r--r-- 0/0              52 2025-06-23 20:40 ./usr/lib/opkg/info/libjson-c5.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libjson-c5.prerm
+-rw-r--r-- 0/0             388 2025-06-23 20:40 ./usr/lib/opkg/info/libjson-script20240329.control
+-rw-r--r-- 0/0              32 2025-06-23 20:40 ./usr/lib/opkg/info/libjson-script20240329.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libjson-script20240329.prerm
+-rw-r--r-- 0/0             393 2025-06-23 20:40 ./usr/lib/opkg/info/liblucihttp-ucode.control
+-rw-r--r-- 0/0              27 2025-06-23 20:40 ./usr/lib/opkg/info/liblucihttp-ucode.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/liblucihttp-ucode.prerm
+-rw-r--r-- 0/0             370 2025-06-23 20:40 ./usr/lib/opkg/info/liblucihttp0.control
+-rw-r--r-- 0/0              54 2025-06-23 20:40 ./usr/lib/opkg/info/liblucihttp0.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/liblucihttp0.prerm
+-rw-r--r-- 0/0             556 2025-06-23 20:40 ./usr/lib/opkg/info/libmbedtls21.control
+-rw-r--r-- 0/0             172 2025-06-23 20:40 ./usr/lib/opkg/info/libmbedtls21.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libmbedtls21.prerm
+-rw-r--r-- 0/0            1423 2025-06-23 20:40 ./usr/lib/opkg/info/libmnl0.control
+-rw-r--r-- 0/0              46 2025-06-23 20:40 ./usr/lib/opkg/info/libmnl0.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libmnl0.prerm
+-rw-r--r-- 0/0             554 2025-06-23 20:40 ./usr/lib/opkg/info/libnftnl11.control
+-rw-r--r-- 0/0              52 2025-06-23 20:40 ./usr/lib/opkg/info/libnftnl11.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libnftnl11.prerm
+-rw-r--r-- 0/0             373 2025-06-23 20:40 ./usr/lib/opkg/info/libnl-tiny1.control
+-rw-r--r-- 0/0              25 2025-06-23 20:40 ./usr/lib/opkg/info/libnl-tiny1.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libnl-tiny1.prerm
+-rw-r--r-- 0/0             389 2025-06-23 20:40 ./usr/lib/opkg/info/libpthread.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/libpthread.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libpthread.prerm
+-rw-r--r-- 0/0             402 2025-06-23 20:40 ./usr/lib/opkg/info/librt.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/librt.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/librt.prerm
+-rw-r--r-- 0/0             628 2025-06-23 20:40 ./usr/lib/opkg/info/libsmartcols1.control
+-rw-r--r-- 0/0              58 2025-06-23 20:40 ./usr/lib/opkg/info/libsmartcols1.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libsmartcols1.prerm
+-rw-r--r-- 0/0             462 2025-06-23 20:40 ./usr/lib/opkg/info/libss2.control
+-rw-r--r-- 0/0              42 2025-06-23 20:40 ./usr/lib/opkg/info/libss2.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libss2.prerm
+-rw-r--r-- 0/0             337 2025-06-23 20:40 ./usr/lib/opkg/info/libubox20240329.control
+-rw-r--r-- 0/0              25 2025-06-23 20:40 ./usr/lib/opkg/info/libubox20240329.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libubox20240329.prerm
+-rw-r--r-- 0/0             360 2025-06-23 20:40 ./usr/lib/opkg/info/libubus20250102.control
+-rw-r--r-- 0/0              25 2025-06-23 20:40 ./usr/lib/opkg/info/libubus20250102.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libubus20250102.prerm
+-rw-r--r-- 0/0             385 2025-06-23 20:40 ./usr/lib/opkg/info/libuci20250120.control
+-rw-r--r-- 0/0              24 2025-06-23 20:40 ./usr/lib/opkg/info/libuci20250120.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libuci20250120.prerm
+-rw-r--r-- 0/0             362 2025-06-23 20:40 ./usr/lib/opkg/info/libuclient20201210.control
+-rw-r--r-- 0/0              23 2025-06-23 20:40 ./usr/lib/opkg/info/libuclient20201210.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libuclient20201210.prerm
+-rw-r--r-- 0/0             411 2025-06-23 20:40 ./usr/lib/opkg/info/libucode20230711.control
+-rw-r--r-- 0/0              30 2025-06-23 20:40 ./usr/lib/opkg/info/libucode20230711.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libucode20230711.prerm
+-rw-r--r-- 0/0             325 2025-06-23 20:40 ./usr/lib/opkg/info/libudebug.control
+-rw-r--r-- 0/0              22 2025-06-23 20:40 ./usr/lib/opkg/info/libudebug.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libudebug.prerm
+-rw-r--r-- 0/0             456 2025-06-23 20:40 ./usr/lib/opkg/info/libustream-mbedtls20201210.control
+-rw-r--r-- 0/0              23 2025-06-23 20:40 ./usr/lib/opkg/info/libustream-mbedtls20201210.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libustream-mbedtls20201210.prerm
+-rw-r--r-- 0/0             809 2025-06-23 20:40 ./usr/lib/opkg/info/libuuid1.control
+-rw-r--r-- 0/0              48 2025-06-23 20:40 ./usr/lib/opkg/info/libuuid1.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/libuuid1.prerm
+-rw-r--r-- 0/0             462 2025-06-23 20:40 ./usr/lib/opkg/info/logd.control
+-rw-r--r-- 0/0              80 2025-06-23 20:40 ./usr/lib/opkg/info/logd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/logd.prerm
+-rw-r--r-- 0/0             406 2025-06-23 20:40 ./usr/lib/opkg/info/luci-app-firewall.control
+-rw-r--r-- 0/0             484 2025-06-23 20:40 ./usr/lib/opkg/info/luci-app-firewall.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-app-firewall.prerm
+-rw-r--r-- 0/0             426 2025-06-23 20:40 ./usr/lib/opkg/info/luci-app-package-manager.control
+-rw-r--r-- 0/0             190 2025-06-23 20:40 ./usr/lib/opkg/info/luci-app-package-manager.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-app-package-manager.prerm
+-rw-r--r-- 0/0              48 2025-06-23 20:40 ./usr/lib/opkg/info/luci-base.conffiles
+-rw-r--r-- 0/0             524 2025-06-23 20:40 ./usr/lib/opkg/info/luci-base.control
+-rw-r--r-- 0/0            2787 2025-06-23 20:40 ./usr/lib/opkg/info/luci-base.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-base.prerm
+-rw-r--r-- 0/0             527 2025-06-23 20:40 ./usr/lib/opkg/info/luci-light.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/luci-light.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-light.prerm
+-rw-r--r-- 0/0             456 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-admin-full.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-admin-full.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-admin-full.prerm
+-rw-r--r-- 0/0             388 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-network.control
+-rw-r--r-- 0/0             713 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-network.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-network.prerm
+-rw-r--r-- 0/0             397 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-status.control
+-rw-r--r-- 0/0            1592 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-status.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-status.prerm
+-rw-r--r-- 0/0             385 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-system.control
+-rw-r--r-- 0/0            1189 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-system.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-mod-system.prerm
+-rw-r--r-- 0/0             377 2025-06-23 20:40 ./usr/lib/opkg/info/luci-proto-ipv6.control
+-rw-r--r-- 0/0             358 2025-06-23 20:40 ./usr/lib/opkg/info/luci-proto-ipv6.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-proto-ipv6.prerm
+-rw-r--r-- 0/0             360 2025-06-23 20:40 ./usr/lib/opkg/info/luci-proto-ppp.control
+-rw-r--r-- 0/0             221 2025-06-23 20:40 ./usr/lib/opkg/info/luci-proto-ppp.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-proto-ppp.prerm
+-rw-r--r-- 0/0             440 2025-06-23 20:40 ./usr/lib/opkg/info/luci-ssl.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/luci-ssl.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-ssl.prerm
+-rw-r--r-- 0/0             379 2025-06-23 20:40 ./usr/lib/opkg/info/luci-theme-bootstrap.control
+-rw-r--r-- 0/0             639 2025-06-23 20:40 ./usr/lib/opkg/info/luci-theme-bootstrap.list
+-rwxr-xr-x 0/0             180 2025-06-23 20:40 ./usr/lib/opkg/info/luci-theme-bootstrap.postrm
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci-theme-bootstrap.prerm
+-rw-r--r-- 0/0             420 2025-06-23 20:40 ./usr/lib/opkg/info/luci.control
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/info/luci.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/luci.prerm
+-rw-r--r-- 0/0             503 2025-06-23 20:40 ./usr/lib/opkg/info/mkf2fs.control
+-rw-r--r-- 0/0              20 2025-06-23 20:40 ./usr/lib/opkg/info/mkf2fs.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/mkf2fs.prerm
+-rw-r--r-- 0/0             320 2025-06-23 20:40 ./usr/lib/opkg/info/mtd.control
+-rw-r--r-- 0/0              10 2025-06-23 20:40 ./usr/lib/opkg/info/mtd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/mtd.prerm
+-rw-r--r-- 0/0              17 2025-06-23 20:40 ./usr/lib/opkg/info/netifd.conffiles
+-rw-r--r-- 0/0             441 2025-06-23 20:40 ./usr/lib/opkg/info/netifd.control
+-rw-r--r-- 0/0             430 2025-06-23 20:40 ./usr/lib/opkg/info/netifd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/netifd.prerm
+-rw-r--r-- 0/0             402 2025-06-23 20:40 ./usr/lib/opkg/info/nftables-json.control
+-rw-r--r-- 0/0              94 2025-06-23 20:40 ./usr/lib/opkg/info/nftables-json.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/nftables-json.prerm
+-rw-r--r-- 0/0              18 2025-06-23 20:40 ./usr/lib/opkg/info/odhcp6c.conffiles
+-rw-r--r-- 0/0             337 2025-06-23 20:40 ./usr/lib/opkg/info/odhcp6c.control
+-rw-r--r-- 0/0             118 2025-06-23 20:40 ./usr/lib/opkg/info/odhcp6c.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/odhcp6c.prerm
+-rw-r--r-- 0/0             778 2025-06-23 20:40 ./usr/lib/opkg/info/odhcpd-ipv6only.control
+-rw-r--r-- 0/0              88 2025-06-23 20:40 ./usr/lib/opkg/info/odhcpd-ipv6only.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/odhcpd-ipv6only.prerm
+-rw-r--r-- 0/0             446 2025-06-23 20:40 ./usr/lib/opkg/info/openwrt-keyring.control
+-rw-r--r-- 0/0              32 2025-06-23 20:40 ./usr/lib/opkg/info/openwrt-keyring.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/openwrt-keyring.prerm
+-rw-r--r-- 0/0              42 2025-06-23 20:40 ./usr/lib/opkg/info/opkg.conffiles
+-rw-r--r-- 0/0             713 2025-06-23 20:40 ./usr/lib/opkg/info/opkg.control
+-rw-r--r-- 0/0             131 2025-06-23 20:40 ./usr/lib/opkg/info/opkg.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/opkg.prerm
+-rw-r--r-- 0/0             569 2025-06-23 20:40 ./usr/lib/opkg/info/partx-utils.control
+-rw-r--r-- 0/0              52 2025-06-23 20:40 ./usr/lib/opkg/info/partx-utils.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/partx-utils.prerm
+-rw-r--r-- 0/0             403 2025-06-23 20:40 ./usr/lib/opkg/info/ppp-mod-pppoe.control
+-rw-r--r-- 0/0              29 2025-06-23 20:40 ./usr/lib/opkg/info/ppp-mod-pppoe.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ppp-mod-pppoe.prerm
+-rw-r--r-- 0/0              55 2025-06-23 20:40 ./usr/lib/opkg/info/ppp.conffiles
+-rw-r--r-- 0/0             390 2025-06-23 20:40 ./usr/lib/opkg/info/ppp.control
+-rw-r--r-- 0/0             200 2025-06-23 20:40 ./usr/lib/opkg/info/ppp.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ppp.prerm
+-rw-r--r-- 0/0             361 2025-06-23 20:40 ./usr/lib/opkg/info/procd-seccomp.control
+-rw-r--r-- 0/0              85 2025-06-23 20:40 ./usr/lib/opkg/info/procd-seccomp.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/procd-seccomp.prerm
+-rw-r--r-- 0/0             381 2025-06-23 20:40 ./usr/lib/opkg/info/procd-ujail.control
+-rw-r--r-- 0/0              12 2025-06-23 20:40 ./usr/lib/opkg/info/procd-ujail.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/procd-ujail.prerm
+-rw-r--r-- 0/0             495 2025-06-23 20:40 ./usr/lib/opkg/info/procd.control
+-rw-r--r-- 0/0             191 2025-06-23 20:40 ./usr/lib/opkg/info/procd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/procd.prerm
+-rw-r--r-- 0/0             468 2025-06-23 20:40 ./usr/lib/opkg/info/px5g-mbedtls.control
+-rw-r--r-- 0/0              15 2025-06-23 20:40 ./usr/lib/opkg/info/px5g-mbedtls.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/px5g-mbedtls.prerm
+-rw-r--r-- 0/0             366 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-file.control
+-rw-r--r-- 0/0              22 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-file.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-file.prerm
+-rw-r--r-- 0/0             405 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-iwinfo.control
+-rw-r--r-- 0/0              24 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-iwinfo.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-iwinfo.prerm
+-rw-r--r-- 0/0             378 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-luci.control
+-rw-r--r-- 0/0              22 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-luci.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-luci.prerm
+-rw-r--r-- 0/0             376 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-rrdns.control
+-rw-r--r-- 0/0              23 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-rrdns.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-rrdns.prerm
+-rw-r--r-- 0/0             379 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-ucode.control
+-rw-r--r-- 0/0              23 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-ucode.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd-mod-ucode.prerm
+-rw-r--r-- 0/0              17 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd.conffiles
+-rw-r--r-- 0/0             467 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd.control
+-rw-r--r-- 0/0             135 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/rpcd.prerm
+-rw-r--r-- 0/0              18 2025-06-23 20:40 ./usr/lib/opkg/info/ubox.conffiles
+-rw-r--r-- 0/0             550 2025-06-23 20:40 ./usr/lib/opkg/info/ubox.control
+-rw-r--r-- 0/0              75 2025-06-23 20:40 ./usr/lib/opkg/info/ubox.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ubox.prerm
+-rw-r--r-- 0/0             342 2025-06-23 20:40 ./usr/lib/opkg/info/ubus.control
+-rw-r--r-- 0/0              10 2025-06-23 20:40 ./usr/lib/opkg/info/ubus.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ubus.prerm
+-rw-r--r-- 0/0             358 2025-06-23 20:40 ./usr/lib/opkg/info/ubusd.control
+-rw-r--r-- 0/0              12 2025-06-23 20:40 ./usr/lib/opkg/info/ubusd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ubusd.prerm
+-rw-r--r-- 0/0             333 2025-06-23 20:40 ./usr/lib/opkg/info/uci.control
+-rw-r--r-- 0/0              29 2025-06-23 20:40 ./usr/lib/opkg/info/uci.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/uci.prerm
+-rw-r--r-- 0/0             398 2025-06-23 20:40 ./usr/lib/opkg/info/uclient-fetch.control
+-rw-r--r-- 0/0              19 2025-06-23 20:40 ./usr/lib/opkg/info/uclient-fetch.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/uclient-fetch.prerm
+-rw-r--r-- 0/0             353 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-fs.control
+-rw-r--r-- 0/0              21 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-fs.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-fs.prerm
+-rw-r--r-- 0/0             326 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-html.control
+-rw-r--r-- 0/0              23 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-html.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-html.prerm
+-rw-r--r-- 0/0             343 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-math.control
+-rw-r--r-- 0/0              23 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-math.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-math.prerm
+-rw-r--r-- 0/0             408 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-ubus.control
+-rw-r--r-- 0/0              23 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-ubus.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-ubus.prerm
+-rw-r--r-- 0/0             364 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-uci.control
+-rw-r--r-- 0/0              22 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-uci.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ucode-mod-uci.prerm
+-rw-r--r-- 0/0             397 2025-06-23 20:40 ./usr/lib/opkg/info/ucode.control
+-rw-r--r-- 0/0              42 2025-06-23 20:40 ./usr/lib/opkg/info/ucode.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/ucode.prerm
+-rw-r--r-- 0/0             442 2025-06-23 20:40 ./usr/lib/opkg/info/uhttpd-mod-ubus.control
+-rw-r--r-- 0/0              57 2025-06-23 20:40 ./usr/lib/opkg/info/uhttpd-mod-ubus.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/uhttpd-mod-ubus.prerm
+-rw-r--r-- 0/0              19 2025-06-23 20:40 ./usr/lib/opkg/info/uhttpd.conffiles
+-rw-r--r-- 0/0             501 2025-06-23 20:40 ./usr/lib/opkg/info/uhttpd.control
+-rw-r--r-- 0/0              82 2025-06-23 20:40 ./usr/lib/opkg/info/uhttpd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/uhttpd.prerm
+-rw-r--r-- 0/0             308 2025-06-23 20:40 ./usr/lib/opkg/info/urandom-seed.control
+-rw-r--r-- 0/0              73 2025-06-23 20:40 ./usr/lib/opkg/info/urandom-seed.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/urandom-seed.prerm
+-rw-r--r-- 0/0             799 2025-06-23 20:40 ./usr/lib/opkg/info/urngd.control
+-rw-r--r-- 0/0              30 2025-06-23 20:40 ./usr/lib/opkg/info/urngd.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/urngd.prerm
+-rw-r--r-- 0/0             320 2025-06-23 20:40 ./usr/lib/opkg/info/usign.control
+-rw-r--r-- 0/0              32 2025-06-23 20:40 ./usr/lib/opkg/info/usign.list
+-rwxr-xr-x 0/0             117 2025-06-23 20:40 ./usr/lib/opkg/info/usign.prerm
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/opkg/lists/
+-rw-r--r-- 0/0           28783 2025-06-23 20:40 ./usr/lib/opkg/status
+-rw-r--r-- 0/0             560 2025-06-23 20:40 ./usr/lib/os-release
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/pppd/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/pppd/2.5.1/
+-rwxr-xr-x 0/0           29858 2025-06-23 20:40 ./usr/lib/pppd/2.5.1/pppoe.so
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/rpcd/
+-rwxr-xr-x 0/0           20690 2025-06-23 20:40 ./usr/lib/rpcd/file.so
+-rwxr-xr-x 0/0           20690 2025-06-23 20:40 ./usr/lib/rpcd/iwinfo.so
+-rwxr-xr-x 0/0           33074 2025-06-23 20:40 ./usr/lib/rpcd/luci.so
+-rwxr-xr-x 0/0           16594 2025-06-23 20:40 ./usr/lib/rpcd/rrdns.so
+-rwxr-xr-x 0/0           24714 2025-06-23 20:40 ./usr/lib/rpcd/ucode.so
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/ucode/
+-rwxr-xr-x 0/0           32770 2025-06-23 20:40 ./usr/lib/ucode/fs.so
+-rwxr-xr-x 0/0          118787 2025-06-23 20:40 ./usr/lib/ucode/html.so
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/lib/ucode/luci/
+-rwxr-xr-x 0/0           24578 2025-06-23 20:40 ./usr/lib/ucode/luci/core.so
+-rw-r--r-- 0/0           16386 2025-06-23 20:40 ./usr/lib/ucode/lucihttp.so
+-rwxr-xr-x 0/0           12290 2025-06-23 20:40 ./usr/lib/ucode/math.so
+-rwxr-xr-x 0/0           45058 2025-06-23 20:40 ./usr/lib/ucode/ubus.so
+-rwxr-xr-x 0/0           24658 2025-06-23 20:40 ./usr/lib/ucode/uci.so
+-rwxr-xr-x 0/0           24698 2025-06-23 20:40 ./usr/lib/uhttpd_ubus.so
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/lib64 -> lib
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/libexec/
+-rwxr-xr-x 0/0           24707 2025-06-23 20:40 ./usr/libexec/cgi-io
+-rwxr-xr-x 0/0             290 2025-06-23 20:40 ./usr/libexec/login.sh
+-rwxr-xr-x 0/0           16393 2025-06-23 20:40 ./usr/libexec/logread-ubox
+-rwxr-xr-x 0/0            1365 2025-06-23 20:40 ./usr/libexec/luci-peeraddr
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/libexec/network/
+-rwxr-xr-x 0/0            5980 2025-06-23 20:40 ./usr/libexec/network/packet-steering.uc
+-rwxr-xr-x 0/0            2297 2025-06-23 20:40 ./usr/libexec/package-manager-call
+-rwxr-xr-x 0/0             267 2025-06-23 20:40 ./usr/libexec/syslog-wrapper
+-rwxr-xr-x 0/0            1565 2025-06-23 20:40 ./usr/libexec/validate_firmware_image
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/sbin/
+-rwxr-xr-x 0/0           16393 2025-06-23 20:40 ./usr/sbin/addpart
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/brctl -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/chroot -> ../../bin/busybox
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/crond -> ../../bin/busybox
+-rwxr-xr-x 0/0           16393 2025-06-23 20:40 ./usr/sbin/delpart
+-rwxr-xr-x 0/0          269169 2025-06-23 20:40 ./usr/sbin/dnsmasq
+-rwxr-xr-x 0/0          205811 2025-06-23 20:40 ./usr/sbin/dropbear
+-rwxr-xr-x 0/0          280547 2025-06-23 20:40 ./usr/sbin/e2fsck
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/fsck.ext2 -> e2fsck
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/fsck.ext3 -> e2fsck
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/fsck.ext4 -> e2fsck
+-rwxr-xr-x 0/0          769062 2025-06-23 20:40 ./usr/sbin/grub-bios-setup
+-rwxr-xr-x 0/0          102658 2025-06-23 20:40 ./usr/sbin/mke2fs
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/mkfs.ext2 -> mke2fs
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/mkfs.ext3 -> mke2fs
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/mkfs.ext4 -> mke2fs
+-rwxr-xr-x 0/0           41611 2025-06-23 20:40 ./usr/sbin/mkfs.f2fs
+-rwxr-xr-x 0/0           16107 2025-06-23 20:40 ./usr/sbin/nft
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/sbin/ntpd -> ../../bin/busybox
+-rwxr-xr-x 0/0             265 2025-06-23 20:40 ./usr/sbin/ntpd-hotplug
+-rwxr-xr-x 0/0           51123 2025-06-23 20:40 ./usr/sbin/odhcp6c
+-rwxr-xr-x 0/0           87113 2025-06-23 20:40 ./usr/sbin/odhcpd
+-rwxr-xr-x 0/0             120 2025-06-23 20:40 ./usr/sbin/odhcpd-update
+-rwxr-xr-x 0/0            1079 2025-06-23 20:40 ./usr/sbin/opkg-key
+-rwxr-xr-x 0/0          106512 2025-06-23 20:40 ./usr/sbin/partx
+-rwxr-xr-x 0/0          304260 2025-06-23 20:40 ./usr/sbin/pppd
+-rwxr-xr-x 0/0           15931 2025-06-23 20:40 ./usr/sbin/px5g
+-rwxr-xr-x 0/0           58090 2025-06-23 20:40 ./usr/sbin/uhttpd
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/acl.d/
+-rw-r--r-- 0/0             217 2025-06-23 20:40 ./usr/share/acl.d/dnsmasq_acl.json
+-rw-r--r-- 0/0              43 2025-06-23 20:40 ./usr/share/acl.d/logd.json
+-rw-r--r-- 0/0              91 2025-06-23 20:40 ./usr/share/acl.d/luci-base.json
+-rw-r--r-- 0/0              84 2025-06-23 20:40 ./usr/share/acl.d/ntpd.json
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/dnsmasq/
+-rw------- 0/0             340 2025-06-23 20:40 ./usr/share/dnsmasq/dhcpbogushostname.conf
+-rw------- 0/0             311 2025-06-23 20:40 ./usr/share/dnsmasq/rfc6761.conf
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/firewall4/
+-rw-r--r-- 0/0            2195 2025-06-23 20:40 ./usr/share/firewall4/helpers
+-rw-r--r-- 0/0            3016 2025-06-23 20:40 ./usr/share/firewall4/main.uc
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/firewall4/templates/
+-rw-r--r-- 0/0            4343 2025-06-23 20:40 ./usr/share/firewall4/templates/mangle-rule.uc
+-rw-r--r-- 0/0            4700 2025-06-23 20:40 ./usr/share/firewall4/templates/redirect.uc
+-rw-r--r-- 0/0            5331 2025-06-23 20:40 ./usr/share/firewall4/templates/rule.uc
+-rw-r--r-- 0/0           15037 2025-06-23 20:40 ./usr/share/firewall4/templates/ruleset.uc
+-rw-r--r-- 0/0             614 2025-06-23 20:40 ./usr/share/firewall4/templates/zone-drop-invalid.uc
+-rw-r--r-- 0/0             360 2025-06-23 20:40 ./usr/share/firewall4/templates/zone-jump.uc
+-rw-r--r-- 0/0             933 2025-06-23 20:40 ./usr/share/firewall4/templates/zone-masq.uc
+-rw-r--r-- 0/0             856 2025-06-23 20:40 ./usr/share/firewall4/templates/zone-match.uc
+-rw-r--r-- 0/0             404 2025-06-23 20:40 ./usr/share/firewall4/templates/zone-mssfix.uc
+-rw-r--r-- 0/0             864 2025-06-23 20:40 ./usr/share/firewall4/templates/zone-notrack.uc
+-rw-r--r-- 0/0             907 2025-06-23 20:40 ./usr/share/firewall4/templates/zone-verdict.uc
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/libiwinfo/
+-rw-r--r-- 0/0           17753 2025-06-23 20:40 ./usr/share/libiwinfo/devices.txt
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/libubox/
+-rw-r--r-- 0/0            6018 2025-06-23 20:40 ./usr/share/libubox/jshn.sh
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/luci/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/luci/menu.d/
+-rw-r--r-- 0/0            1241 2025-06-23 20:40 ./usr/share/luci/menu.d/luci-app-firewall.json
+-rw-r--r-- 0/0             207 2025-06-23 20:40 ./usr/share/luci/menu.d/luci-app-package-manager.json
+-rw-r--r-- 0/0            2557 2025-06-23 20:40 ./usr/share/luci/menu.d/luci-base.json
+-rw-r--r-- 0/0            1566 2025-06-23 20:40 ./usr/share/luci/menu.d/luci-mod-network.json
+-rw-r--r-- 0/0            2924 2025-06-23 20:40 ./usr/share/luci/menu.d/luci-mod-status.json
+-rw-r--r-- 0/0            2815 2025-06-23 20:40 ./usr/share/luci/menu.d/luci-mod-system.json
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/nftables.d/
+-rw-r--r-- 0/0             991 2025-06-23 20:40 ./usr/share/nftables.d/README
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/rpcd/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/rpcd/acl.d/
+-rw-r--r-- 0/0             411 2025-06-23 20:40 ./usr/share/rpcd/acl.d/luci-app-firewall.json
+-rw-r--r-- 0/0            1279 2025-06-23 20:40 ./usr/share/rpcd/acl.d/luci-app-package-manager.json
+-rw-r--r-- 0/0             946 2025-06-23 20:40 ./usr/share/rpcd/acl.d/luci-base.json
+-rw-r--r-- 0/0            1843 2025-06-23 20:40 ./usr/share/rpcd/acl.d/luci-mod-network.json
+-rw-r--r-- 0/0            1463 2025-06-23 20:40 ./usr/share/rpcd/acl.d/luci-mod-status-index.json
+-rw-r--r-- 0/0            1969 2025-06-23 20:40 ./usr/share/rpcd/acl.d/luci-mod-status.json
+-rw-r--r-- 0/0            4691 2025-06-23 20:40 ./usr/share/rpcd/acl.d/luci-mod-system.json
+-rw-r--r-- 0/0             179 2025-06-23 20:40 ./usr/share/rpcd/acl.d/unauthenticated.json
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/rpcd/ucode/
+-rw-r--r-- 0/0           14258 2025-06-23 20:40 ./usr/share/rpcd/ucode/luci
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucitrack/
+-rw-r--r-- 0/0             105 2025-06-23 20:40 ./usr/share/ucitrack/luci-app-firewall.json
+-rw-r--r-- 0/0              71 2025-06-23 20:40 ./usr/share/ucitrack/luci-mod-network-dnsmasq.json
+-rw-r--r-- 0/0              72 2025-06-23 20:40 ./usr/share/ucitrack/luci-mod-network-interfaces.json
+-rw-r--r-- 0/0              43 2025-06-23 20:40 ./usr/share/ucitrack/luci-mod-network-odhcpd.json
+-rw-r--r-- 0/0              56 2025-06-23 20:40 ./usr/share/ucitrack/luci-mod-network-wireless.json
+-rw-r--r-- 0/0              47 2025-06-23 20:40 ./usr/share/ucitrack/luci-mod-system-dropbear.json
+-rw-r--r-- 0/0              53 2025-06-23 20:40 ./usr/share/ucitrack/luci-mod-system-mounts.json
+-rw-r--r-- 0/0             123 2025-06-23 20:40 ./usr/share/ucitrack/luci-mod-system-system.json
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/
+-rw-r--r-- 0/0           79820 2025-06-23 20:40 ./usr/share/ucode/fw4.uc
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/controller/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/controller/admin/
+-rw-r--r-- 0/0            4033 2025-06-23 20:40 ./usr/share/ucode/luci/controller/admin/index.uc
+-rw-r--r-- 0/0            3304 2025-06-23 20:40 ./usr/share/ucode/luci/controller/admin/uci.uc
+-rw-r--r-- 0/0           21964 2025-06-23 20:40 ./usr/share/ucode/luci/dispatcher.uc
+-rw-r--r-- 0/0           13202 2025-06-23 20:40 ./usr/share/ucode/luci/http.uc
+-rw-r--r-- 0/0            4631 2025-06-23 20:40 ./usr/share/ucode/luci/runtime.uc
+-rw-r--r-- 0/0            3368 2025-06-23 20:40 ./usr/share/ucode/luci/sys.uc
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/template/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/template/admin_status/
+-rw-r--r-- 0/0            1626 2025-06-23 20:40 ./usr/share/ucode/luci/template/admin_status/index.ut
+-rw-r--r-- 0/0             603 2025-06-23 20:40 ./usr/share/ucode/luci/template/csrftoken.ut
+-rw-r--r-- 0/0             435 2025-06-23 20:40 ./usr/share/ucode/luci/template/error404.ut
+-rw-r--r-- 0/0            1127 2025-06-23 20:40 ./usr/share/ucode/luci/template/error500.ut
+-rw-r--r-- 0/0            1271 2025-06-23 20:40 ./usr/share/ucode/luci/template/footer.ut
+-rw-r--r-- 0/0            1055 2025-06-23 20:40 ./usr/share/ucode/luci/template/header.ut
+-rw-r--r-- 0/0            2186 2025-06-23 20:40 ./usr/share/ucode/luci/template/sysauth.ut
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/template/themes/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/template/themes/bootstrap/
+-rw-r--r-- 0/0             671 2025-06-23 20:40 ./usr/share/ucode/luci/template/themes/bootstrap/footer.ut
+-rw-r--r-- 0/0            3640 2025-06-23 20:40 ./usr/share/ucode/luci/template/themes/bootstrap/header.ut
+-rw-r--r-- 0/0            1345 2025-06-23 20:40 ./usr/share/ucode/luci/template/themes/bootstrap/sysauth.ut
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/template/themes/bootstrap-dark -> bootstrap
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./usr/share/ucode/luci/template/themes/bootstrap-light -> bootstrap
+-rw-r--r-- 0/0             231 2025-06-23 20:40 ./usr/share/ucode/luci/template/view.ut
+-rw-r--r-- 0/0             204 2025-06-23 20:40 ./usr/share/ucode/luci/uhttpd.uc
+-rw-r--r-- 0/0              86 2025-06-23 20:40 ./usr/share/ucode/luci/version.uc
+-rw-r--r-- 0/0           15986 2025-06-23 20:40 ./usr/share/ucode/luci/zoneinfo.uc
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./usr/share/udhcpc/
+-rwxr-xr-x 0/0            1348 2025-06-23 20:40 ./usr/share/udhcpc/default.script
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./var -> tmp
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/cgi-bin/
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./www/cgi-bin/cgi-backup -> ../../usr/libexec/cgi-io
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./www/cgi-bin/cgi-download -> ../../usr/libexec/cgi-io
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./www/cgi-bin/cgi-exec -> ../../usr/libexec/cgi-io
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./www/cgi-bin/cgi-upload -> ../../usr/libexec/cgi-io
+-rwxr-xr-x 0/0             660 2025-06-23 20:40 ./www/cgi-bin/luci
+-rw-r--r-- 0/0             664 2025-06-23 20:40 ./www/index.html
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/bootstrap/
+-rw-r--r-- 0/0           45008 2025-06-23 20:40 ./www/luci-static/bootstrap/cascade.css
+-rw-r--r-- 0/0             536 2025-06-23 20:40 ./www/luci-static/bootstrap/logo.svg
+-rw-r--r-- 0/0            2337 2025-06-23 20:40 ./www/luci-static/bootstrap/logo_48.png
+-rw-r--r-- 0/0            7228 2025-06-23 20:40 ./www/luci-static/bootstrap/mobile.css
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./www/luci-static/bootstrap-dark -> bootstrap
+lrwxrwxrwx 0/0               0 2025-06-23 20:40 ./www/luci-static/bootstrap-light -> bootstrap
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/cbi/
+-rw-r--r-- 0/0             389 2025-06-23 20:40 ./www/luci-static/resources/cbi/file.svg
+-rw-r--r-- 0/0             415 2025-06-23 20:40 ./www/luci-static/resources/cbi/folder.svg
+-rw-r--r-- 0/0             444 2025-06-23 20:40 ./www/luci-static/resources/cbi/link.svg
+-rw-r--r-- 0/0           14535 2025-06-23 20:40 ./www/luci-static/resources/cbi.js
+-rw-r--r-- 0/0           10109 2025-06-23 20:40 ./www/luci-static/resources/firewall.js
+-rw-r--r-- 0/0           58423 2025-06-23 20:40 ./www/luci-static/resources/form.js
+-rw-r--r-- 0/0            3721 2025-06-23 20:40 ./www/luci-static/resources/fs.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/icons/
+-rw-r--r-- 0/0             651 2025-06-23 20:40 ./www/luci-static/resources/icons/alias.png
+-rw-r--r-- 0/0             371 2025-06-23 20:40 ./www/luci-static/resources/icons/alias_disabled.png
+-rw-r--r-- 0/0             646 2025-06-23 20:40 ./www/luci-static/resources/icons/bridge.png
+-rw-r--r-- 0/0             385 2025-06-23 20:40 ./www/luci-static/resources/icons/bridge_disabled.png
+-rw-r--r-- 0/0             664 2025-06-23 20:40 ./www/luci-static/resources/icons/ethernet.png
+-rw-r--r-- 0/0             384 2025-06-23 20:40 ./www/luci-static/resources/icons/ethernet_disabled.png
+-rw-r--r-- 0/0            1786 2025-06-23 20:40 ./www/luci-static/resources/icons/loading.gif
+-rw-r--r-- 0/0             489 2025-06-23 20:40 ./www/luci-static/resources/icons/port_down.png
+-rw-r--r-- 0/0             561 2025-06-23 20:40 ./www/luci-static/resources/icons/port_up.png
+-rw-r--r-- 0/0             451 2025-06-23 20:40 ./www/luci-static/resources/icons/signal-0-25.png
+-rw-r--r-- 0/0             430 2025-06-23 20:40 ./www/luci-static/resources/icons/signal-0.png
+-rw-r--r-- 0/0             454 2025-06-23 20:40 ./www/luci-static/resources/icons/signal-25-50.png
+-rw-r--r-- 0/0             454 2025-06-23 20:40 ./www/luci-static/resources/icons/signal-50-75.png
+-rw-r--r-- 0/0             440 2025-06-23 20:40 ./www/luci-static/resources/icons/signal-75-100.png
+-rw-r--r-- 0/0             624 2025-06-23 20:40 ./www/luci-static/resources/icons/signal-none.png
+-rw-r--r-- 0/0             656 2025-06-23 20:40 ./www/luci-static/resources/icons/switch.png
+-rw-r--r-- 0/0             388 2025-06-23 20:40 ./www/luci-static/resources/icons/switch_disabled.png
+-rw-r--r-- 0/0             339 2025-06-23 20:40 ./www/luci-static/resources/icons/tunnel.png
+-rw-r--r-- 0/0             234 2025-06-23 20:40 ./www/luci-static/resources/icons/tunnel_disabled.png
+-rw-r--r-- 0/0             656 2025-06-23 20:40 ./www/luci-static/resources/icons/vlan.png
+-rw-r--r-- 0/0             388 2025-06-23 20:40 ./www/luci-static/resources/icons/vlan_disabled.png
+-rw-r--r-- 0/0             745 2025-06-23 20:40 ./www/luci-static/resources/icons/wifi.png
+-rw-r--r-- 0/0             480 2025-06-23 20:40 ./www/luci-static/resources/icons/wifi_disabled.png
+-rw-r--r-- 0/0           29337 2025-06-23 20:40 ./www/luci-static/resources/luci.js
+-rw-r--r-- 0/0            2161 2025-06-23 20:40 ./www/luci-static/resources/menu-bootstrap.js
+-rw-r--r-- 0/0           50664 2025-06-23 20:40 ./www/luci-static/resources/network.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/protocol/
+-rw-r--r-- 0/0            1001 2025-06-23 20:40 ./www/luci-static/resources/protocol/464xlat.js
+-rw-r--r-- 0/0            2738 2025-06-23 20:40 ./www/luci-static/resources/protocol/6in4.js
+-rw-r--r-- 0/0            1844 2025-06-23 20:40 ./www/luci-static/resources/protocol/6rd.js
+-rw-r--r-- 0/0            1140 2025-06-23 20:40 ./www/luci-static/resources/protocol/6to4.js
+-rw-r--r-- 0/0            1110 2025-06-23 20:40 ./www/luci-static/resources/protocol/dhcp.js
+-rw-r--r-- 0/0            1306 2025-06-23 20:40 ./www/luci-static/resources/protocol/dhcpv6.js
+-rw-r--r-- 0/0            1730 2025-06-23 20:40 ./www/luci-static/resources/protocol/dslite.js
+-rw-r--r-- 0/0            1964 2025-06-23 20:40 ./www/luci-static/resources/protocol/ipip6.js
+-rw-r--r-- 0/0            1243 2025-06-23 20:40 ./www/luci-static/resources/protocol/l2tp.js
+-rw-r--r-- 0/0            2455 2025-06-23 20:40 ./www/luci-static/resources/protocol/map.js
+-rw-r--r-- 0/0             116 2025-06-23 20:40 ./www/luci-static/resources/protocol/none.js
+-rw-r--r-- 0/0            3458 2025-06-23 20:40 ./www/luci-static/resources/protocol/ppp.js
+-rw-r--r-- 0/0            3156 2025-06-23 20:40 ./www/luci-static/resources/protocol/pppoa.js
+-rw-r--r-- 0/0            2931 2025-06-23 20:40 ./www/luci-static/resources/protocol/pppoe.js
+-rw-r--r-- 0/0            2771 2025-06-23 20:40 ./www/luci-static/resources/protocol/pptp.js
+-rw-r--r-- 0/0            5227 2025-06-23 20:40 ./www/luci-static/resources/protocol/static.js
+-rw-r--r-- 0/0            3901 2025-06-23 20:40 ./www/luci-static/resources/rpc.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/svg/
+-rw-r--r-- 0/0            1065 2025-06-23 20:40 ./www/luci-static/resources/svg/bandwidth.svg
+-rw-r--r-- 0/0            1677 2025-06-23 20:40 ./www/luci-static/resources/svg/channel_analysis.svg
+-rw-r--r-- 0/0            1162 2025-06-23 20:40 ./www/luci-static/resources/svg/connections.svg
+-rw-r--r-- 0/0            1187 2025-06-23 20:40 ./www/luci-static/resources/svg/load.svg
+-rw-r--r-- 0/0             973 2025-06-23 20:40 ./www/luci-static/resources/svg/wifirate.svg
+-rw-r--r-- 0/0            1066 2025-06-23 20:40 ./www/luci-static/resources/svg/wireless.svg
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/tools/
+-rw-r--r-- 0/0           14520 2025-06-23 20:40 ./www/luci-static/resources/tools/firewall.js
+-rw-r--r-- 0/0           40116 2025-06-23 20:40 ./www/luci-static/resources/tools/network.js
+-rw-r--r-- 0/0            1275 2025-06-23 20:40 ./www/luci-static/resources/tools/prng.js
+-rw-r--r-- 0/0             994 2025-06-23 20:40 ./www/luci-static/resources/tools/views.js
+-rw-r--r-- 0/0           14751 2025-06-23 20:40 ./www/luci-static/resources/tools/widgets.js
+-rw-r--r-- 0/0            8611 2025-06-23 20:40 ./www/luci-static/resources/uci.js
+-rw-r--r-- 0/0           81448 2025-06-23 20:40 ./www/luci-static/resources/ui.js
+-rw-r--r-- 0/0           14785 2025-06-23 20:40 ./www/luci-static/resources/validation.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/bootstrap/
+-rw-r--r-- 0/0             643 2025-06-23 20:40 ./www/luci-static/resources/view/bootstrap/sysauth.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/firewall/
+-rw-r--r-- 0/0            1034 2025-06-23 20:40 ./www/luci-static/resources/view/firewall/custom.js
+-rw-r--r-- 0/0           11852 2025-06-23 20:40 ./www/luci-static/resources/view/firewall/forwards.js
+-rw-r--r-- 0/0            5085 2025-06-23 20:40 ./www/luci-static/resources/view/firewall/ipsets.js
+-rw-r--r-- 0/0           16755 2025-06-23 20:40 ./www/luci-static/resources/view/firewall/rules.js
+-rw-r--r-- 0/0           12304 2025-06-23 20:40 ./www/luci-static/resources/view/firewall/snats.js
+-rw-r--r-- 0/0           13542 2025-06-23 20:40 ./www/luci-static/resources/view/firewall/zones.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/network/
+-rw-r--r-- 0/0           40340 2025-06-23 20:40 ./www/luci-static/resources/view/network/dhcp.js
+-rw-r--r-- 0/0            4362 2025-06-23 20:40 ./www/luci-static/resources/view/network/diagnostics.js
+-rw-r--r-- 0/0           53045 2025-06-23 20:40 ./www/luci-static/resources/view/network/interfaces.js
+-rw-r--r-- 0/0            8499 2025-06-23 20:40 ./www/luci-static/resources/view/network/routes.js
+-rw-r--r-- 0/0            9031 2025-06-23 20:40 ./www/luci-static/resources/view/network/switch.js
+-rw-r--r-- 0/0           79171 2025-06-23 20:40 ./www/luci-static/resources/view/network/wireless.js
+-rw-r--r-- 0/0           29449 2025-06-23 20:40 ./www/luci-static/resources/view/package-manager.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/status/
+-rw-r--r-- 0/0            7235 2025-06-23 20:40 ./www/luci-static/resources/view/status/bandwidth.js
+-rw-r--r-- 0/0           12490 2025-06-23 20:40 ./www/luci-static/resources/view/status/channel_analysis.js
+-rw-r--r-- 0/0           10736 2025-06-23 20:40 ./www/luci-static/resources/view/status/connections.js
+-rw-r--r-- 0/0            1616 2025-06-23 20:40 ./www/luci-static/resources/view/status/dmesg.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/
+-rw-r--r-- 0/0            1744 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/10_system.js
+-rw-r--r-- 0/0            1377 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/20_memory.js
+-rw-r--r-- 0/0            1725 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/25_storage.js
+-rw-r--r-- 0/0            8681 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/29_ports.js
+-rw-r--r-- 0/0            2469 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/30_network.js
+-rw-r--r-- 0/0            4560 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/40_dhcp.js
+-rw-r--r-- 0/0            1162 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/50_dsl.js
+-rw-r--r-- 0/0            9388 2025-06-23 20:40 ./www/luci-static/resources/view/status/include/60_wifi.js
+-rw-r--r-- 0/0            2117 2025-06-23 20:40 ./www/luci-static/resources/view/status/index.js
+-rw-r--r-- 0/0            9656 2025-06-23 20:40 ./www/luci-static/resources/view/status/iptables.js
+-rw-r--r-- 0/0            7224 2025-06-23 20:40 ./www/luci-static/resources/view/status/load.js
+-rw-r--r-- 0/0           18213 2025-06-23 20:40 ./www/luci-static/resources/view/status/nftables.js
+-rw-r--r-- 0/0            1885 2025-06-23 20:40 ./www/luci-static/resources/view/status/processes.js
+-rw-r--r-- 0/0            7277 2025-06-23 20:40 ./www/luci-static/resources/view/status/routes.js
+-rw-r--r-- 0/0            5754 2025-06-23 20:40 ./www/luci-static/resources/view/status/syslog.js
+-rw-r--r-- 0/0            8802 2025-06-23 20:40 ./www/luci-static/resources/view/status/wireless.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/system/
+-rw-r--r-- 0/0             975 2025-06-23 20:40 ./www/luci-static/resources/view/system/crontab.js
+-rw-r--r-- 0/0            1390 2025-06-23 20:40 ./www/luci-static/resources/view/system/dropbear.js
+-rw-r--r-- 0/0           14447 2025-06-23 20:40 ./www/luci-static/resources/view/system/flash.js
+drwxr-xr-x 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/view/system/led-trigger/
+-rw-r--r-- 0/0             201 2025-06-23 20:40 ./www/luci-static/resources/view/system/led-trigger/default-on.js
+-rw-r--r-- 0/0             560 2025-06-23 20:40 ./www/luci-static/resources/view/system/led-trigger/heartbeat.js
+-rw-r--r-- 0/0             655 2025-06-23 20:40 ./www/luci-static/resources/view/system/led-trigger/netdev.js
+-rw-r--r-- 0/0             460 2025-06-23 20:40 ./www/luci-static/resources/view/system/led-trigger/none.js
+-rw-r--r-- 0/0             549 2025-06-23 20:40 ./www/luci-static/resources/view/system/led-trigger/timer.js
+-rw-r--r-- 0/0            2897 2025-06-23 20:40 ./www/luci-static/resources/view/system/leds.js
+-rw-r--r-- 0/0           11473 2025-06-23 20:40 ./www/luci-static/resources/view/system/mounts.js
+-rw-r--r-- 0/0            2671 2025-06-23 20:40 ./www/luci-static/resources/view/system/password.js
+-rw-r--r-- 0/0            1301 2025-06-23 20:40 ./www/luci-static/resources/view/system/reboot.js
+-rw-r--r-- 0/0            6446 2025-06-23 20:40 ./www/luci-static/resources/view/system/repokeys.js
+-rw-r--r-- 0/0            2420 2025-06-23 20:40 ./www/luci-static/resources/view/system/repokeys.js.o
+-rw-r--r-- 0/0            6828 2025-06-23 20:40 ./www/luci-static/resources/view/system/sshkeys.js
+-rw-r--r-- 0/0            3874 2025-06-23 20:40 ./www/luci-static/resources/view/system/startup.js
+-rw-r--r-- 0/0            7080 2025-06-23 20:40 ./www/luci-static/resources/view/system/system.js
+-rw-r--r-- 0/0             640 2025-06-23 20:40 ./www/luci-static/resources/view/system/uhttpd.js
+-rw-r--r-- 0/0               0 2025-06-23 20:40 ./www/luci-static/resources/xhr.js

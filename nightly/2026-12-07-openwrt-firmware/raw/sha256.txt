@@ -1,0 +1,5 @@
+openwrt-24.10.2-x86-64-generic-squashfs-combined.img.gz  2bceffbdba4563374ae7412553b1c8b8c5394225dc38fbf3c6a33a4649811158  (official, MATCH)
+decompressed combined.img (126353408 bytes)  1eef7162a4d77be7c96f10146519d29f3ff8a362cff162d115c178ea4038493f
+openwrt-24.10.2-x86-64-generic-kernel.bin  179d7164f8f0d163c5b11fe34043f25016dfbdcad01fd2b9a2f42f57ef0e26b7  (official, MATCH; byte-identical to /boot/vmlinuz extracted from partition 1)
+openwrt-24.10.2-x86-64-rootfs.tar.gz  5f3725bbeeb4fdfc1a0453de3b15b3f25ed15b5a56878429ea860fad1bf7e6b2  (official, MATCH)
+trailing-after-gzip.bin (34 bytes)  8900c7ed23771d5b0684ed1a2f6e46ad3fad09154adc0c2aca5c46ec6dbdb391
