@@ -29,6 +29,13 @@ artifact from what was *inferred*, and these reports keep that discipline.
     split network policy (cleartext for local/onion repos, HTTPS + Certificate
     Transparency for the public ones). The 100 MB JADX tree and the APK are not
     committed; the report and evidence summary carry the findings.
+  - [WebTorrent Desktop 0.24.0](nightly/2026-12-09-webtorrent-desktop/REPORT.md) — an
+    Electron bundle feature investigation: the torrent engine is a hidden 150×150
+    window talking to the UI over IPC, both windows run `nodeIntegration: true` on
+    Electron 10.1.0 (frozen since 2020), the playback server is reachable
+    unauthenticated on the LAN, and the 36 MB ASAR ships 9,313 files of which 64 are
+    the app itself. The ASAR and release zip are not committed; the header, full file
+    listing and report carry the findings.
 
 ## The worked examples
 

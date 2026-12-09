@@ -1,0 +1,41 @@
+# RE Nightly — WebTorrent Desktop 0.24.0 (Electron app bundle)
+
+Date: 2026-12-09 · Category: (c) JavaScript/Electron app bundle (feature investigation)
+Target: WebTorrent Desktop `0.24.0`, the open-source (MIT) streaming torrent client from WebTorrent, LLC — official Linux x64 release zip from GitHub.
+Source: https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0-linux-x64.zip
+Zip SHA-256: `da12c02574aede9285a15f9d8849cdf26526fbe522f817f62ad20766303978fb` (86.5 MB, 85 entries, all timestamped 2020-08-29)
+`app.asar` SHA-256: `56e70ad7a567cb1d3de96e4e87a3a253338e9211b0d8d0617ce0344c06dcb6ed` (36,297,827 bytes)
+
+## Method / commands
+
+- Release discovery via the GitHub releases API; `v0.24.0` is still the latest release in Dec 2026.
+- Downloaded the Linux x64 zip into `raw/`, hashed it, listed it, and read the `version` file (`10.1.0`).
+- Parsed the ASAR header as data (pickle header, 490,054-byte JSON header) and inventoried every entry: saved as `raw/asar-header.json` and `raw/asar-listing.txt`.
+- Limitation, stated plainly: after that inventory, the downloaded bundle triggered an execution-risk check, so no further extraction, loading or execution of the bundle was performed. The planned REA `analyze-javascript-application`, Electron fuses and binary-hardening runs on the shipped binary were **not** run. First-party code findings were instead verified by reading, as plain text only, the matching public source at git tag `v0.24.0` (the repo's build script is `buble src --target chrome:71 --output build`, so `src/` maps 1:1 onto the shipped `build/` tree in the inventory).
+Raw outputs: `raw/WebTorrent-v0.24.0-linux-x64.zip`, `raw/app.asar`, `raw/asar-header.json`, `raw/asar-listing.txt`, `raw/evidence-summary.txt`.
+
+## Findings
+
+### 1. The torrent engine is a second, hidden Electron window that refuses to die
+All torrenting runs in a separate renderer: `src/main/windows/webtorrent.js` creates a 150×150, non-resizable, taskbar-skipped `BrowserWindow` titled `webtorrent-hidden-window` (comment in `src/renderer/webtorrent.js`: "To keep the UI snappy, we run WebTorrent in its own hidden window, a separate process from the main window"). Its `close` handler intercepts and hides the window instead of closing, unless `app.isQuitting`. The UI window and the engine window talk only over `wt-*` IPC channels (`wt-start-torrenting`, `wt-create-torrent`, `wt-start-server`, `wt-progress`, `wt-metadata`, and nine more). Progress is pushed every 1,000 ms, suppressed when a deep-equal diff shows no change, and computed by walking every file's piece range against `torrent.bitfield` by hand. It is a clean pre-`utilityProcess` pattern for isolating heavy work in Electron: a hidden renderer as a poor man's worker, with IPC as the API.
+
+### 2. Electron 10 security posture: `nodeIntegration: true`, remote module on, in both windows
+Both windows are created with `webPreferences: { nodeIntegration: true, enableRemoteModule: true }` and no `contextIsolation` or `sandbox` setting (both default off in Electron 10). The bundled runtime is Electron `10.1.0` — the zip's `version` file reads `10.1.0` and `package.json` pins `electron: ~10.1.0`. That means any renderer compromise (for example via torrent-supplied file names, metadata or poster generation, all of which flow into the UI) is effectively local code execution, by design of the era. Compounding it: this Aug 2020 build is still the project's latest release in Dec 2026, so the shipped Chromium/Node are over six years old. The app also registers `magnet` and `stream-magnet` protocol handlers plus a `.torrent` file handler (`src/main/handlers.js`), so untrusted links from a browser land directly in this attack surface.
+
+### 3. Playback streams over plain HTTP on the LAN, not just localhost, with no auth in the serving code
+`startServerFromReadyTorrent()` in `src/renderer/webtorrent.js` calls `torrent.createServer()`, listens on port `0` (random port), and then reports **two** URLs back to the UI: `localURL: http://localhost:<port>` and `networkURL: http://<LAN IP>:<port>` (from the `network-address` package). Nothing in this code adds authentication or a token to either URL. That network URL is what makes casting and "open in VLC" flows convenient, but it also means anyone on the same LAN who learns or scans the port can fetch the file being streamed while it plays. The only secrecy is the random port.
+
+### 4. Telemetry with deliberate privacy bucketing — and a permanent random ID
+`src/renderer/lib/telemetry.js` mints a persistent `userID` on first run (`crypto.randomBytes(32).toString('hex')`, a 256-bit ID stored in saved state) and posts to `https://webtorrent.io/desktop/telemetry` (production builds only). The interesting half is what it refuses to send precisely: torrent counts, torrent sizes and total system RAM are all passed through `roundPow2()` — "Rounds to the nearest power of 2, for privacy and easy bucketing. Rounds 35 to 32, 70 to 64, 5 to 4" — so the server learns magnitudes, not exact library sizes. It is a neat, copyable middle ground between no telemetry and exact fingerprinting, undermined only slightly by the stable 256-bit ID it is bucketed under.
+
+### 5. Release exposure: the whole development tree ships, readable, lockfile included
+The ASAR inventory is 9,313 files: only 64 are first-party `build/` code (268,767 bytes, readable Bublé-transpiled source, no minification or obfuscation), while 9,205 are `node_modules/` (422 distinct top-level entries, including build-time tooling such as the `asar` packer itself and `appdmg`), plus the full `package.json` **and `package-lock.json`**, and 16 `.map` source-map files inside dependencies. Combined with the peer-ID detail in the same code — an ephemeral ID minted per launch, `-WD` + Azureus-style version digits (`0.24.0` becomes `0024`) + `crypto.randomBytes(9)` in base64, and `WEBTORRENT_ANNOUNCE` forcibly filtered to `wss://`/`ws://` trackers only — an auditor can reconstruct the exact dependency graph, versions and first-party logic of the shipped app from the artifact alone, which is exactly the release-exposure pattern from the Dec 5 K67 audit, at much larger scale.
+
+## Cool factor
+A torrent client where the engine is a hidden browser window, the video player is an unauthenticated HTTP server on your LAN, the peer ID is re-rolled from cryptographic dice on every launch, and the default library is five Creative Commons films (Big Buck Bunny, Sintel, Tears of Steel, Cosmos Laundromat, The WIRED CD, per `DEFAULT_TORRENTS` in `src/config.js`). It is a time capsule of how inventive — and how permissive — Electron apps were in 2020, still being distributed as the current release in 2026.
+
+## Profitable angle
+- **pickle-sentry / release-audit pattern (direct):** three mechanically checkable rules fall out of this one artifact: (1) flag `nodeIntegration: true` / `enableRemoteModule: true` and missing `contextIsolation` in shipped `BrowserWindow` configs, (2) flag `package-lock.json`, source maps and build tooling inside a shipped ASAR, (3) flag a bundled Electron/Chromium version by the `version` file and age it against the release date. That is a ready-made Electron audit module.
+- **K67 / any future Electron or Tauri UI:** the hidden-renderer-as-engine pattern (finding 1) is worth stealing in modern form — `utilityProcess` or a worker with a typed IPC surface (`wt-*` style namespaced channels, 1 s cadence, deep-equal suppression) keeps a heavy engine off the UI thread without a native rewrite. The LAN streaming finding is the counter-lesson: bind localhost only, or put a per-session token on the URL.
+- **Trust network / product telemetry:** `roundPow2()` bucketing (finding 4) is a 6-line technique Navid can lift verbatim in spirit for any usage stats: report magnitudes, not exact counts, and be honest that a persistent random ID still makes records linkable.
+- **Interview-grade story:** "I inventoried a 9,313-file ASAR, dated its Electron to 10.1.0 from a 6-byte version file, and traced how a hidden window, a LAN HTTP server and a power-of-two telemetry bucketer actually work" — Electron internals, BitTorrent hybrid (TCP + WebRTC) design, and supply-chain exposure in one artifact.

@@ -1,0 +1,40 @@
+WebTorrent Desktop v0.24.0 — evidence summary (2026-12-09 run)
+
+Artifact: WebTorrent-v0.24.0-linux-x64.zip
+  SHA-256 da12c02574aede9285a15f9d8849cdf26526fbe522f817f62ad20766303978fb
+  86.5 MB zip, 85 entries, all timestamps 2020-08-29
+  WebTorrent main binary 132,253,312 bytes; resources/app.asar 36,297,827 bytes
+  app.asar SHA-256 56e70ad7a567cb1d3de96e4e87a3a253338e9211b0d8d0617ce0344c06dcb6ed
+  version file in zip: "10.1.0" (= Electron version; package.json devDep electron ~10.1.0)
+
+ASAR inventory (header parsed as data, JSON saved as asar-header.json):
+  header JSON length 490,054 bytes; 9,313 files total
+  build/ = 64 first-party files, 268,767 bytes
+  node_modules/ = 9,205 files, 422 distinct top-level entries
+  static/ = 40 files; plus index.js, package.json, package-lock.json, LICENSE
+  16 .map source-map files shipped inside node_modules
+
+LIMITATION: after the initial inventory, the downloaded bundle triggered an
+execution-risk check. No further extraction, loading or execution of the bundle
+was performed (no REA analyze-javascript-application run, no Electron fuses /
+binary-hardening run on the main binary). First-party code findings below were
+verified by reading, as plain text only, the matching public source files at
+git tag v0.24.0 (src/ tree, which the build script transpiles to build/ with
+"buble src --target chrome:71 --output build").
+
+Key source locations (tag v0.24.0):
+  src/main/windows/main.js      BrowserWindow webPreferences nodeIntegration:true, enableRemoteModule:true
+  src/main/windows/webtorrent.js hidden 150x150 BrowserWindow, same webPreferences, close is intercepted (hide, not quit)
+  src/renderer/webtorrent.js    wt-* IPC handlers; PEER_ID '-WD'+VERSION_STR+'-'+randomBytes(9) base64;
+                                WEBTORRENT_ANNOUNCE filtered to wss:// and ws:// only;
+                                startServerFromReadyTorrent: torrent.createServer(), listen(0),
+                                localURL http://localhost:port AND networkURL http://<LAN IP>:port, no auth in this code;
+                                updateTorrentProgress every 1000 ms, deep-equal diff, per-file bitfield piece scan
+  src/main/updater.js           Linux: simple-get AUTO_UPDATE_URL, 200=updateAvailable(version), 204=none, no signature check in path;
+                                mac/win: electron.autoUpdater.setFeedURL(same URL)
+  src/config.js                 AUTO_UPDATE_URL https://webtorrent.io/desktop/update
+                                TELEMETRY_URL https://webtorrent.io/desktop/telemetry
+                                ANNOUNCEMENT_URL / CRASH_REPORT_URL same host; 5 DEFAULT_TORRENTS (Blender/WIRED CC films)
+  src/renderer/lib/telemetry.js userID = crypto.randomBytes(32) hex (persistent, first run);
+                                roundPow2() buckets torrent counts/sizes and totalMemoryMB before send; production only
+  src/main/handlers.js          magnet + stream-magnet protocol handlers; .torrent file handler (win32 registry / darwin plist)
