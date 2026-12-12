@@ -1,0 +1,106 @@
+== hardening 1.8.1 ==
+        - property: pie
+          state: disabled
+        - property: nx
+          state: enabled
+        - property: relro
+          state: partial
+        - property: stack_protector
+          state: unknown
+        - property: fortify
+          state: unknown
+        - property: cet_ibt_shstk
+          state: enabled
+        - property: aarch64_bti_pac
+          state: not_applicable
+        - property: rpath
+          state: disabled
+        - property: runpath
+          state: disabled
+        - property: stripped
+          state: enabled
+== audit 1.8.1 statuses ==
+    - id: javascript.source_map_sources
+      status: not_observed
+    - id: javascript.source_maps
+      status: not_observed
+    - id: electron.run_as_node
+      status: not_applicable
+    - id: electron.asar_integrity
+      status: not_applicable
+    - id: electron.only_load_from_asar
+      status: not_applicable
+    - id: electron.node_cli_inspect
+      status: not_applicable
+    - id: packaging.extractable_payload
+      status: not_observed
+    - id: native.debug_companions
+      status: not_observed
+    - id: native.pdb_path
+      status: not_applicable
+    - id: go.build_paths
+      status: unknown
+    - id: rust.dependency_metadata
+      status: unknown
+    - id: text.credential_markers
+      status: not_applicable
+    - id: native.hardening
+      status: not_assessed
+    - id: macho.hardened_runtime
+      status: not_assessed
+    - id: android.manifest
+      status: not_assessed
+    by_status:
+== hardening 1.8.2 ==
+        - property: pie
+          state: disabled
+        - property: nx
+          state: enabled
+        - property: relro
+          state: partial
+        - property: stack_protector
+          state: unknown
+        - property: fortify
+          state: unknown
+        - property: cet_ibt_shstk
+          state: enabled
+        - property: aarch64_bti_pac
+          state: not_applicable
+        - property: rpath
+          state: disabled
+        - property: runpath
+          state: disabled
+        - property: stripped
+          state: enabled
+== audit 1.8.2 statuses ==
+    - id: javascript.source_map_sources
+      status: not_observed
+    - id: javascript.source_maps
+      status: not_observed
+    - id: electron.run_as_node
+      status: not_applicable
+    - id: electron.asar_integrity
+      status: not_applicable
+    - id: electron.only_load_from_asar
+      status: not_applicable
+    - id: electron.node_cli_inspect
+      status: not_applicable
+    - id: packaging.extractable_payload
+      status: not_observed
+    - id: native.debug_companions
+      status: not_observed
+    - id: native.pdb_path
+      status: not_applicable
+    - id: go.build_paths
+      status: unknown
+    - id: rust.dependency_metadata
+      status: unknown
+    - id: text.credential_markers
+      status: not_applicable
+    - id: native.hardening
+      status: not_assessed
+    - id: macho.hardened_runtime
+      status: not_assessed
+    - id: android.manifest
+      status: not_assessed
+    by_status:

@@ -1,0 +1,18 @@
+== 1.8.1 ==
+  Type:                              EXEC (Executable file)
+  Entry point address:               0x403a50
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x10
+  GNU_RELRO      0x0000000000216b88 0x0000000000617b88 0x0000000000617b88
+                 0x0000000000007478 0x0000000000007478  R      0x1
+
+There is no dynamic section in this file.
+== 1.8.2 ==
+  Type:                              EXEC (Executable file)
+  Entry point address:               0x403a50
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x10
+  GNU_RELRO      0x0000000000219b88 0x0000000000619b88 0x0000000000619b88
+                 0x0000000000007478 0x0000000000007478  R      0x1
+
+There is no dynamic section in this file.

@@ -1,0 +1,98 @@
+{
+ "github.com/junegunn/fzf/src/algo.Init": [
+  "0x4f5f00",
+  640
+ ],
+ "github.com/junegunn/fzf/src/algo.charClassOfNonAscii": [
+  "0x4f6180",
+  448
+ ],
+ "github.com/junegunn/fzf/src/algo.bonusAt": [
+  "0x4f6340",
+  512
+ ],
+ "github.com/junegunn/fzf/src/algo.trySkip": [
+  "0x4f6540",
+  416
+ ],
+ "github.com/junegunn/fzf/src/algo.asciiFuzzyIndex": [
+  "0x4f66e0",
+  480
+ ],
+ "github.com/junegunn/fzf/src/algo.debugV2": [
+  "0x4f68c0",
+  1952
+ ],
+ "github.com/junegunn/fzf/src/algo.FuzzyMatchV2": [
+  "0x4f7060",
+  8704
+ ],
+ "github.com/junegunn/fzf/src/algo.calculateScore": [
+  "0x4f9260",
+  2080
+ ],
+ "github.com/junegunn/fzf/src/algo.FuzzyMatchV1": [
+  "0x4f9a80",
+  1824
+ ],
+ "github.com/junegunn/fzf/src/algo.ExactMatchNaive": [
+  "0x4fa1a0",
+  160
+ ],
+ "github.com/junegunn/fzf/src/algo.ExactMatchBoundary": [
+  "0x4fa240",
+  192
+ ],
+ "github.com/junegunn/fzf/src/algo.exactMatchNaive": [
+  "0x4fa300",
+  2816
+ ],
+ "github.com/junegunn/fzf/src/algo.PrefixMatch": [
+  "0x4fae00",
+  800
+ ],
+ "github.com/junegunn/fzf/src/algo.SuffixMatch": [
+  "0x4fb120",
+  864
+ ],
+ "github.com/junegunn/fzf/src/algo.EqualMatch": [
+  "0x4fb480",
+  1536
+ ],
+ "github.com/junegunn/fzf/src/algo.init": [
+  "0x4fba80",
+  192
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).Clear": [
+  "0x53f3a0",
+  192
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).retire": [
+  "0x53f460",
+  256
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).Add": [
+  "0x53f560",
+  640
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).Add.func1": [
+  "0x53f7e0",
+  96
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).Lookup": [
+  "0x53f840",
+  512
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).Lookup.func1": [
+  "0x53fa40",
+  96
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).Search": [
+  "0x53faa0",
+  832
+ ],
+ "github.com/junegunn/fzf/src.(*ChunkCache).Search.func1": [
+  "0x53fde0",
+  96
+ ]
+}

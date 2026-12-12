@@ -1,0 +1,8 @@
+last 32 PRG bytes: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff fa 00 00 80 00 00
+NMI=$00FA RESET=$8000 IRQ=$0000
+addr $00FA ['$FFFA']
+addr $FFFA []
+imm16 $FA00 ['$A1EC', '$C1EC']
+RESET code: 78 a2 40 8e 17 40 a2 ff 9a e8 8e 01 20 8e 10 40 8e 00 20 20 0d 8a 8a 9d 00 00 9d 00 01 9d 00 02
+version string at PRG offset 0x6ece = CPU $EECE
+0xFF runs >=64B: [('$9D9E', 610), ('$B9BC', 1604), ('$DF58', 168), ('$EEE7', 4371)]

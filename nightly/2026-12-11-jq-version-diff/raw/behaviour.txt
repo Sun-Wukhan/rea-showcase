@@ -1,0 +1,24 @@
+deep getpath 20000 1.8.1 EXC expected str, bytes or os.PathLike object, not int
+deep getpath 20000 1.8.2 EXC expected str, bytes or os.PathLike object, not int
+
+deep contains 1.8.1 rc=0 out='true' err=''
+deep contains 1.8.2 rc=5 out='' err='jq: error (at <unknown>): Containment check too deep'
+
+strindices type 1.8.1 rc=-6 out='' err="jq-1.8.1: src/jv.c:1313: jv_string_indexes: Assertion `JVP_HAS_KIND(k, JV_KIND_STRING)' failed."
+strindices type 1.8.2 rc=5 out='' err='jq: error (at <unknown>): number (1) is not a string'
+
+strindices string-on-number 1.8.1 rc=-6 out='' err="jq-1.8.1: src/jv.c:1312: jv_string_indexes: Assertion `JVP_HAS_KIND(j, JV_KIND_STRING)' failed."
+strindices string-on-number 1.8.2 rc=5 out='' err='jq: error (at <unknown>): number (1) cannot be searched, as it is not a string'
+
+tonumber NUL 1.8.1 rc=0 out='1' err=''
+tonumber NUL 1.8.2 rc=5 out='' err='jq: error (at <unknown>): string ("1\\u00002") cannot be parsed as a number'
+
+huge numeric literal 1.8.1 rc=0 out='10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000' err=''
+huge numeric literal 1.8.2 rc=0 out='10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000' err=''
+
+rtrimstr empty (fixed 1.8.2) 1.8.1 rc=0 out='""' err=''
+rtrimstr empty (fixed 1.8.2) 1.8.2 rc=0 out='"abc"' err=''
+
+printing depth 1.8.1 rc=0 out='{\n  "a": {\n    "a": {\n      "a": {\n        "a": {\n          "a": {\n            "a": {\n              "a": {\n                "a": {\n                  "a": {\n                    "a": {\n                  ' err=''
+printing depth 1.8.2 rc=0 out='{\n  "a": {\n    "a": {\n      "a": {\n        "a": {\n          "a": {\n            "a": {\n              "a": {\n                "a": {\n                  "a": {\n                    "a": {\n                  ' err=''
+

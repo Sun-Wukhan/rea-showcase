@@ -36,6 +36,24 @@ artifact from what was *inferred*, and these reports keep that discipline.
     unauthenticated on the LAN, and the 36 MB ASAR ships 9,313 files of which 64 are
     the app itself. The ASAR and release zip are not committed; the header, full file
     listing and report carry the findings.
+  - [fzf 0.65.1](nightly/2026-12-10-fzf-native-cli/REPORT.md) — the fuzzy finder's
+    scoring engine recovered from its stripped release binary via the Go pclntab:
+    FuzzyMatchV2's constants (bonus ×2 +16, gap penalties −3/−1, a 7×7 boundary
+    bonus table), the slab allocator's fallback to V1, and scheme-dependent ranking
+    confirmed black-box against the decompile. The binary and tarball are not
+    committed; the function map, decompile and parser script carry the findings.
+  - [jq 1.8.1 vs 1.8.2 version diff](nightly/2026-12-11-jq-version-diff/REPORT.md) —
+    differential probing of two adjacent releases: 1.8.1 segfaults on 200k-deep
+    filter nesting, aborts on a `_strindices` type confusion, and silently
+    truncates `tonumber` on embedded NULs; 1.8.2 fixes all three (16 CVEs in a
+    +12 KB delta, identical hardening profile). The binaries are not committed;
+    the probe outputs and REA audits carry the findings.
+  - [Lan Master v1.09 (NES homebrew)](nightly/2026-12-12-lan-master-nes/REPORT.md) —
+    Shiru's public-domain puzzle game about wiring LANs: the NMI vector points
+    into zero-page RAM and is armed by a safely ordered trampoline installer, all
+    50 level passcodes sit in a packed-BCD table (level 50's code is 6502), and
+    the win check is a flood-fill over nibble-packed connection masks. The ROM is
+    not committed; the listing and table dumps carry the findings.
 
 ## The worked examples
 

@@ -1,0 +1,18 @@
+deep equality == 50000 1.8.1 rc=0 out='true' err=''
+deep equality == 50000 1.8.2 rc=0 out='true' err=''
+
+deep comparison < 50000 1.8.1 rc=0 out='false' err=''
+deep comparison < 50000 1.8.2 rc=5 out='' err='jq: error (at <unknown>): Comparison too deep'
+
+deep merge * 50000 1.8.1 rc=0 out='"object"' err=''
+deep merge * 50000 1.8.2 rc=5 out='' err='jq: error (at <unknown>): Object merge too deep'
+
+deep equality == 200000 1.8.1 rc=-11 out='' err=''
+deep equality == 200000 1.8.2 rc=0 out='true' err=''
+
+deep comparison < 200000 1.8.1 rc=-11 out='' err=''
+deep comparison < 200000 1.8.2 rc=5 out='' err='jq: error (at <unknown>): Comparison too deep'
+
+deep merge * 200000 1.8.1 rc=-11 out='' err=''
+deep merge * 200000 1.8.2 rc=5 out='' err='jq: error (at <unknown>): Object merge too deep'
+

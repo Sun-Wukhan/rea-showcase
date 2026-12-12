@@ -1,0 +1,4 @@
+table @ $8ACC (8 words): ['$8A79', '$8A7C', '$8A8C', '$E564', '$1620', '$A98A', '$8D00', '$2001']
+refs to $EECE: []
+INC $FF (E6 FF) sites: ['$8A79', '$8A7C', '$8A8C', '$E6EB']
+CHR tiles: 512 all-zero tiles: 74 unique tiles: 235

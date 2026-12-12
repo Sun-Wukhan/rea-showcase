@@ -1,0 +1,60 @@
+          export FZF_DEFAULT_OPTS=$(__fzf_defaults "--reverse --scheme=path" "${FZF_COMPLETION_OPTS-} $2")
+          unset FZF_DEFAULT_COMMAND FZF_DEFAULT_OPTS_FILE
+        FZF_DEFAULT_OPTS=$(__fzf_defaults "" "-n2..,.. --scheme=history --bind=ctrl-r:toggle-sort --wrap-sign '"$'\t'"
+        FZF_DEFAULT_OPTS=$(__fzf_defaults "--reverse --scheme=path" "${FZF_COMPLETION_OPTS-}")
+        FZF_DEFAULT_OPTS_FILE='' $(__fzfcmd) --query "$READLINE_LINE"
+        export FZF_DEFAULT_OPTS
+        unset FZF_DEFAULT_COMMAND FZF_DEFAULT_OPTS_FILE
+      "$FZF_ALT_C_OPTS --no-multi --print0")
+      "$FZF_CTRL_T_OPTS --multi --print0")
+      "--bind=ctrl-r:toggle-sort --highlight-line $FZF_CTRL_R_OPTS" \
+      $FZF_DEFAULT_OPTS $argv[2..-1]
+      '--bind=\'shift-delete:execute-silent(eval history delete --exact --case-sensitive -- (string escape -n -- {+} | string replace -r -a "^\d*\\\\\\t|(?<=\\\\\\n)\\\\\\t" ""))+reload(eval $FZF_DEFAULT_COMMAND)\'' \
+      (test -r "$FZF_DEFAULT_OPTS_FILE"; and string join -- ' ' <$FZF_DEFAULT_OPTS_FILE) \
+      FZF_DEFAULT_OPTS=$(__fzf_defaults "" "-n2..,.. --scheme=history --bind=ctrl-r:toggle-sort --wrap-sign '\t
+      FZF_DEFAULT_OPTS=$(__fzf_defaults "--reverse" "${FZF_COMPLETION_OPTS-} $str_arg") \
+      FZF_DEFAULT_OPTS_FILE='' $(__fzfcmd))"
+      FZF_DEFAULT_OPTS_FILE='' \
+      set -a FZF_DEFAULT_OPTS '--tac'
+      set FZF_DEFAULT_COMMAND 'builtin history -z --reverse | command perl -0 -pe \'s/^/$.\t/g; s/\n/\n\t/gm\''
+      set FZF_DEFAULT_COMMAND \
+     FZF_DEFAULT_COMMAND="$RG_PREFIX '$INITIAL_QUERY'" \\
+    # $argv[1]: Prepend to FZF_DEFAULT_OPTS_FILE and FZF_DEFAULT_OPTS
+    # $argv[2..]: Append to FZF_DEFAULT_OPTS_FILE and FZF_DEFAULT_OPTS
+    --preview-border[=STYLE] Short for --preview-window=border-STYLE
+    --preview-window
+    --preview-window=OPT     Preview window layout (default: right:50%)
+    FZF_DEFAULT_COMMAND      Default command to use when input is tty
+    FZF_DEFAULT_COMMAND=${FZF_ALT_C_COMMAND:-} \
+    FZF_DEFAULT_OPTS         Default options (e.g. '--layout=reverse --info=inline')
+    FZF_DEFAULT_OPTS=$(__fzf_defaults "--reverse --walker=dir,follow,hidden --scheme=path" "${FZF_ALT_C_OPTS-} +m") \
+    FZF_DEFAULT_OPTS=$(__fzf_defaults "--reverse" "${FZF_COMPLETION_OPTS-} $str_arg") \
+    FZF_DEFAULT_OPTS_FILE    Location of the file to read default options from
+    FZF_DEFAULT_OPTS_FILE='' $(__fzfcmd)
+    FZF_DEFAULT_OPTS_FILE='' $(__fzfcmd) < /dev/tty)"
+    FZF_DEFAULT_OPTS_FILE='' \
+    if set -l result (eval $FZF_DEFAULT_COMMAND \| (__fzfcmd) --query=$fzf_query | string split0)
+    set -lx FZF_DEFAULT_COMMAND
+    set -lx FZF_DEFAULT_COMMAND "$FZF_ALT_C_COMMAND"
+    set -lx FZF_DEFAULT_COMMAND "$FZF_CTRL_T_COMMAND"
+    set -lx FZF_DEFAULT_OPTS (__fzf_defaults '' \
+    set -lx FZF_DEFAULT_OPTS (__fzf_defaults \
+    set -lx FZF_DEFAULT_OPTS_FILE
+  --preview-window)
+  DIRECTORY TRAVERSAL        (Only used when $FZF_DEFAULT_COMMAND is not set)
+  FZF_DEFAULT_COMMAND=${FZF_CTRL_T_COMMAND:-} \
+  FZF_DEFAULT_OPTS=$(__fzf_defaults "--reverse --walker=file,dir,follow,hidden --scheme=path" "${FZF_CTRL_T_OPTS-} -m") \
+  FZF_DEFAULT_OPTS_FILE='' $(__fzfcmd) "$@" < /dev/tty | while read -r item; do
+  FZF_DEFAULT_OPTS_FILE='' $(__fzfcmd) "$@" |
+  SHELL INTEGRATION
+  command cat "${FZF_DEFAULT_OPTS_FILE-}" 2> /dev/null
+  if [[ "${FZF_CTRL_T_COMMAND-x}" != "" ]]; then
+  if not set -q FZF_ALT_C_COMMAND; or test -n "$FZF_ALT_C_COMMAND"
+  if not set -q FZF_CTRL_T_COMMAND; or test -n "$FZF_CTRL_T_COMMAND"
+  printf '%s\n' "${FZF_DEFAULT_OPTS-} $2"
+ ' --highlight-line ${FZF_CTRL_R_OPTS-} +m --read0") \
+ ' --highlight-line ${FZF_CTRL_R_OPTS-} --query=${(qqq)LBUFFER} +m --read0") \
+ ' --highlight-line ${FZF_CTRL_R_OPTS-} --query=${(qqq)LBUFFER} +m") \
+ MB,  and  cnt= got= max= ms,  ptr  tab= top=%d/%d%s:%d, fp:/,:;|/dev/1562578125<nil>AdlamAprilBamumBatakBuhidClassDograErrorGreekKhmerLINESLatinLimbuLocalMarchNushuOghamOriyaOsagePANICRunicSHELLSTermTakriTamilTypeA[,:]+\u202
+ target required untyped locals , not a function--border=rounded.WithValue(type /etc/resolv.conf0123456789ABCDEF0123456789abcdef2384185791015625FZF_DEFAULT_OPTSFZF_INPUT_LABEL=FZF_INPUT_STATE=GC scavenge waitGC worker (idle)GODEBUG: value "GOTRACEBACK=noneImperial_AramaicInstRuneAnyNotNLMeroitic_CursiveOther_AlphabeticRCodeFormatErrorSIGNONE: no trapZanabazar_Square
+ text=  zombie% CPU (%d;5;%d%s > %q%s[^%s], goid=, j0 = ,errno=.become/bin/sh19531259765625: type ::ffff:AvestanBengaliBrailleCOLUMNSChanDirCypriotDeseretElbasanElymaicGODEBUGGranthaHanunooIO waitInstAltInstNopJanuaryKannadaMSYSTEMMakasarMandaicMarchenMultaniMyanmarOctoberOsmanyaRadicalSharadaShavianSiddhamSignal SinhalaSogdianSoyomboSwapperTagalogTibetanTirhutaTuesdayTypeALLTypeOPTTypePTRTypeSOATypeSRVTypeTXTTypeWKSUNKNOWN	types 	value=

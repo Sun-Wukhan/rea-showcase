@@ -1,0 +1,9 @@
+STA $FA (85 FA): ['$8A76']
+STA $FB (85 FB): ['$8A70']
+STA $FC (85 FC): []
+STX/STY $FA: ['$8A6E'] []
+LDA #$4C (A9 4C): ['$8A74', '$8E57']
+JMP $00FA (4C FA 00): []
+RTI (40) count: 179
+bytes @ $A1C0-$A220: a0 0d a0 70 00 92 a0 0d a0 0d a0 70 00 98 a0 0d a0 0d a0 30 00 09 a1 0d a0 70 a1 70 00 98 a0 0d a0 70 a1 30 00 9f a0 0d a0 73 a1 70 00 fa a0 0d a0 0d a0 30 00 01 a1 0d a0 7f a1 30 00 06 a1 0d a0 0d a0 30 00 0f a1 0d a0 0d a0 30 00 06 a1 3e a1 0d a0 30 00 9f a0 44 a1 73 a1 70 00 27 a1 0d
+sub @ $8A0D: 2c 02 20 2c 02 20 10 fb 60 a5 ff c5 ff f0 fc 60 a5 d8 f0 0e e6 fe a5 fe c9 05 d0 06 a9 00 85 fe 38 60 18 60 a5 ff c5 ff f0 fc 20 1d 8a 90 0e 8a

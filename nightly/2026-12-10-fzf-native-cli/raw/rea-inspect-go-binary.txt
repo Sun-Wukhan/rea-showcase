@@ -1,0 +1,87 @@
+evidence_id: ev_3d82affd3f17e5cacd86dfdebc3b5a82aa6aa32a47dbee957a0a5822a719a85f
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: 84524f737107fd4ce65fb43877debd83551cceef16fa74e24aa772e2d3b7acf9
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: fzf
+  local_path: /home/hatch/workspace/rea-nightly/2026-12-10-fzf-native-cli/raw/fzf
+provider:
+  id: go-build-info
+  name: REA Go build-information reader
+  version: "1"
+analysis_profile: null
+predicate_type: rea.analysis
+operation: inspect_go_binary
+parameters:
+  path: /home/hatch/workspace/rea-nightly/2026-12-10-fzf-native-cli/raw/fzf
+raw_result: null
+normalized_result:
+  artifact:
+    path: /home/hatch/workspace/rea-nightly/2026-12-10-fzf-native-cli/raw/fzf
+    file_name: fzf
+    sha256: 84524f737107fd4ce65fb43877debd83551cceef16fa74e24aa772e2d3b7acf9
+    bytes: 3973120
+  format: elf
+  architecture: amd64
+  bits: 64
+  byte_order: little
+  build_info:
+    header_offset: 3387392
+    encoding: inline
+    go_version: go1.20.14
+    go_version_bytes_base64: Z28xLjIwLjE0
+    module_text: "path\tgithub.com/junegunn/fzf\nmod\tgithub.com/junegunn/fzf\t(devel)\t\ndep\tgithub.com/charlievieth/fastwalk\tv1.0.12\th1:pwfxe1LajixViQqo7EFLXU2+mQxb6OaO0CeNdVwRKTg=\ndep\tgithub.com/junegunn/go-shellwords\tv0.0.0-20250127100254-2aa3b3277741\th1:7dYDtfMDfKzjT+DVfIS4iqknSEKtZpEcXtu6vuaasHs=\ndep\tgithub.com/mattn/go-isatty\tv0.0.20\th1:xfD0iDuEKnDkl03q4limB+vH+GxLEtL/jb4xVJSWWEY=\ndep\tgithub.com/rivo/uniseg\tv0.4.7\th1:WUdvkW8uEhrYfLC4ZzdpI2ztxP1I582+49Oc5Mq64VQ=\ndep\tgolang.org/x/sys\tv0.30.0\th1:QjkSwP/36a20jFYWkSue1YwXzLmsV5Gfq7Eiy72C1uc=\ndep\tgolang.org/x/term\tv0.29.0\th1:L6pJp37ocefwRRtYPKSWOWzOtWSxVajvz2ldH/xi3iU=\nbuild\t-buildmode=exe\nbuild\t-compiler=gc\nbuild\t-trimpath=true\nbuild\tCGO_ENABLED=0\nbuild\tGOARCH=amd64\nbuild\tGOOS=linux\nbuild\tGOAMD64=v1\nbuild\tvcs=git\nbuild\tvcs.revision=e5cd7f0a3a73ef598267c1e9f29b0fe9a80925ab\nbuild\tvcs.time=2025-08-03T05:41:56Z\nbuild\tvcs.modified=false\n"
+    module_bytes_base64: MHevDJJ0CAJB4cEH5tYY5nBhdGgJZ2l0aHViLmNvbS9qdW5lZ3Vubi9memYKbW9kCWdpdGh1Yi5jb20vanVuZWd1bm4vZnpmCShkZXZlbCkJCmRlcAlnaXRodWIuY29tL2NoYXJsaWV2aWV0aC9mYXN0d2Fsawl2MS4wLjEyCWgxOnB3ZnhlMUxhaml4VmlRcW83RUZMWFUyK21ReGI2T2FPMENlTmRWd1JLVGc9CmRlcAlnaXRodWIuY29tL2p1bmVndW5uL2dvLXNoZWxsd29yZHMJdjAuMC4wLTIwMjUwMTI3MTAwMjU0LTJhYTNiMzI3Nzc0MQloMTo3ZFlEdGZNRGZLempUK0RWZklTNGlxa25TRUt0WnBFY1h0dTZ2dWFhc0hzPQpkZXAJZ2l0aHViLmNvbS9tYXR0bi9nby1pc2F0dHkJdjAuMC4yMAloMTp4ZkQwaUR1RUtuRGtsMDNxNGxpbUIrdkgrR3hMRXRML2piNHhWSlNXV0VZPQpkZXAJZ2l0aHViLmNvbS9yaXZvL3VuaXNlZwl2MC40LjcJaDE6V1VkdmtXOHVFaHJZZkxDNFp6ZHBJMnp0eFAxSTU4Mis0OU9jNU1xNjRWUT0KZGVwCWdvbGFuZy5vcmcveC9zeXMJdjAuMzAuMAloMTpRamtTd1AvMzZhMjBqRllXa1N1ZTFZd1h6TG1zVjVHZnE3RWl5NzJDMXVjPQpkZXAJZ29sYW5nLm9yZy94L3Rlcm0JdjAuMjkuMAloMTpMNnBKcDM3b2NlZndSUnRZUEtTV09Xek90V1N4VmFqdnoybGRIL3hpM2lVPQpidWlsZAktYnVpbGRtb2RlPWV4ZQpidWlsZAktY29tcGlsZXI9Z2MKYnVpbGQJLXRyaW1wYXRoPXRydWUKYnVpbGQJQ0dPX0VOQUJMRUQ9MApidWlsZAlHT0FSQ0g9YW1kNjQKYnVpbGQJR09PUz1saW51eApidWlsZAlHT0FNRDY0PXYxCmJ1aWxkCXZjcz1naXQKYnVpbGQJdmNzLnJldmlzaW9uPWU1Y2Q3ZjBhM2E3M2VmNTk4MjY3YzFlOWYyOWIwZmU5YTgwOTI1YWIKYnVpbGQJdmNzLnRpbWU9MjAyNS0wOC0wM1QwNTo0MTo1NloKYnVpbGQJdmNzLm1vZGlmaWVkPWZhbHNlCvkyQzGGGCByAIJCEEEW2PI=
+    version_location:
+      offset: 3387425
+      bytes: 9
+    module_location:
+      offset: 3387436
+      bytes: 905
+    module:
+      path: github.com/junegunn/fzf
+      main:
+        path: github.com/junegunn/fzf
+        version: (devel)
+        sum: ""
+        replacement: null
+      dependencies[6]{path,version,sum,replacement}:
+        github.com/charlievieth/fastwalk,v1.0.12,"h1:pwfxe1LajixViQqo7EFLXU2+mQxb6OaO0CeNdVwRKTg=",null
+        github.com/junegunn/go-shellwords,v0.0.0-20250127100254-2aa3b3277741,"h1:7dYDtfMDfKzjT+DVfIS4iqknSEKtZpEcXtu6vuaasHs=",null
+        github.com/mattn/go-isatty,v0.0.20,"h1:xfD0iDuEKnDkl03q4limB+vH+GxLEtL/jb4xVJSWWEY=",null
+        github.com/rivo/uniseg,v0.4.7,"h1:WUdvkW8uEhrYfLC4ZzdpI2ztxP1I582+49Oc5Mq64VQ=",null
+        golang.org/x/sys,v0.30.0,"h1:QjkSwP/36a20jFYWkSue1YwXzLmsV5Gfq7Eiy72C1uc=",null
+        golang.org/x/term,v0.29.0,"h1:L6pJp37ocefwRRtYPKSWOWzOtWSxVajvz2ldH/xi3iU=",null
+      settings[11]{key,value}:
+        "-buildmode",exe
+        "-compiler",gc
+        "-trimpath","true"
+        CGO_ENABLED,"0"
+        GOARCH,amd64
+        GOOS,linux
+        GOAMD64,v1
+        vcs,git
+        vcs.revision,e5cd7f0a3a73ef598267c1e9f29b0fe9a80925ab
+        vcs.time,"2025-08-03T05:41:56Z"
+        vcs.modified,"false"
+      unparsed_lines: []
+      unparsed_line_bytes_base64: []
+      complete: true
+  limitations[3]: "Embedded build metadata is observed file content, not proof of compiler identity, dependency authenticity or runtime behavior.","Only Go build information is inspected; function names, source mappings, type metadata and decompiled code are not recovered.","Resource guards use max_input_bytes=268435456, max_header_search_bytes=268435456, max_build_info_bytes=1048576 and max_report_bytes=8388608; increase the named per-call budget for the next inspection when needed. Native structural table decoding retains its separate 16 MiB bound. These are not operating-system memory or CPU limits."
+confidence: observed
+authority: shipped-artifact
+environment: null
+limitations[3]: "Embedded build metadata is observed file content, not proof of compiler identity, dependency authenticity or runtime behavior.","Only Go build information is inspected; function names, source mappings, type metadata and decompiled code are not recovered.","Resource guards use max_input_bytes=268435456, max_header_search_bytes=268435456, max_build_info_bytes=1048576 and max_report_bytes=8388608; increase the named per-call budget for the next inspection when needed. Native structural table decoding retains its separate 16 MiB bound. These are not operating-system memory or CPU limits."
+relationship_coverage: null
+locations[2]:
+  - kind: artifact-path
+    path: /home/hatch/workspace/rea-nightly/2026-12-10-fzf-native-cli/raw/fzf
+  - kind: file-offset-range
+    start: 3387392
+    end: 3387424
+evidence_links: []
+caller_input_path: ./fzf

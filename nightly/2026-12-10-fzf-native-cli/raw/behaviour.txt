@@ -1,0 +1,21 @@
+== scheme ranking, query=fb, input sample.txt
+src/algo/fuzzy_match.go
+README.md
+foo_bar.go
+FooBar.go
+fuzzy.go
+-- scheme=default
+FooBar.go
+foo_bar.go
+-- scheme=path
+FooBar.go
+foo_bar.go
+-- scheme=history
+foo_bar.go
+FooBar.go
+== extended search: 'alpha !gamma (exact alpha, NOT gamma)
+alpha beta
+== print-query / field test
+a/b/c.go
+== version
+0.65.1 (e5cd7f0a)

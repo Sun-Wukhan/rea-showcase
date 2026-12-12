@@ -1,0 +1,27 @@
+deep getpath 1.8.1 rc=5 out='' err='jq: parse error: Exceeds depth limit for parsing at line 1, column 25001'
+deep getpath 1.8.2 rc=5 out='' err='jq: parse error: Exceeds depth limit for parsing at line 1, column 25001'
+
+deep setpath 1.8.1 rc=0 out='"object"' err=''
+deep setpath 1.8.2 rc=5 out='' err='jq: error (at <unknown>): Path too deep'
+
+deep delpaths 1.8.1 rc=5 out='' err='jq: parse error: Exceeds depth limit for parsing at line 1, column 25001'
+deep delpaths 1.8.2 rc=5 out='' err='jq: parse error: Exceeds depth limit for parsing at line 1, column 25001'
+
+deep recursive merge * 1.8.1 rc=0 out='"object"' err=''
+deep recursive merge * 1.8.2 rc=0 out='"object"' err=''
+
+deep equality == 1.8.1 rc=0 out='true' err=''
+deep equality == 1.8.2 rc=0 out='true' err=''
+
+deep input parse+output -c 1.8.1 rc=5 out='' err='jq: parse error: Exceeds depth limit for parsing at line 1, column 25001'
+deep input parse+output -c 1.8.2 rc=5 out='' err='jq: parse error: Exceeds depth limit for parsing at line 1, column 25001'
+
+--skip flag 1.8.1 rc=2 out='' err='jq: Unknown option --skip\nUse jq --help for help with command-line options,\nor see the jq manpage, or online docs  at https://jqlang.org'
+--skip flag 1.8.2 rc=2 out='' err='jq: Unknown option --skip\nUse jq --help for help with command-line options,\nor see the jq manpage, or online docs at https://jqlang.org'
+
+--take flag 1.8.1 rc=2 out='' err='jq: Unknown option --take\nUse jq --help for help with command-line options,\nor see the jq manpage, or online docs  at https://jqlang.org'
+--take flag 1.8.2 rc=2 out='' err='jq: Unknown option --take\nUse jq --help for help with command-line options,\nor see the jq manpage, or online docs at https://jqlang.org'
+
+implode out-of-range 1.8.1 rc=0 out='"�"' err=''
+implode out-of-range 1.8.2 rc=0 out='"�"' err=''
+
