@@ -1,0 +1,5 @@
+Byte-identical BSP groups (>1):
+maps/lq_e1m1.bsp: leafs=6335 vislump=131302 visofs==-1:1744 in-range:4591 out-of-range:0 sample_bad=[] max_inrange=131226
+maps/lq_e2m5.bsp: leafs=16753 vislump=407457 visofs==-1:3295 in-range:13458 out-of-range:0 sample_bad=[] max_inrange=407404
+maps/lq_e4m6.bsp: leafs=86 vislump=177 visofs==-1:7 in-range:79 out-of-range:0 sample_bad=[] max_inrange=167
+maps with out-of-range visofs: {'maps/lq_e2m4.bsp': 17727}

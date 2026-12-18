@@ -1,0 +1,93 @@
+
+== OVMF_VARS_4M.fd
+ FV len=0x84000 hdrlen=72 fs_guid=fff12b8d-7696-4c8b-a985-2747075b4f50
+ varstore guid=aaf32c78-947b-439a-a180-2e144ec37792 size=0x3ffb8 format=0x5a state=0xfe
+  variables parsed=0
+
+== OVMF_VARS_4M.ms.fd
+ FV len=0x84000 hdrlen=72 fs_guid=fff12b8d-7696-4c8b-a985-2747075b4f50
+ varstore guid=aaf32c78-947b-439a-a180-2e144ec37792 size=0x3ffb8 format=0x5a state=0xfe
+  var @0x64 name='CustomMode' guid=c076ec0c-7028-4399-a072-71ee5c448b9f attrs=0x3 name_sz=22 data_sz=1 state=0x3c data_first32=00
+  var @0xb8 name='certdb' guid=d9bee56e-75dc-49d9-b4d7-b534210f637a attrs=0x27 name_sz=14 data_sz=4 state=0x3f data_first32=04000000
+  var @0x108 name='VendorKeysNv' guid=9073e4e0-60ec-4b6e-9903-4c223c260f3c attrs=0x23 name_sz=26 data_sz=1 state=0x3c data_first32=01
+  var @0x160 name='MTC' guid=eb704011-1402-11d3-8e77-00a0c969723b attrs=0x7 name_sz=8 data_sz=4 state=0x3f data_first32=01000000
+  var @0x1a8 name='BootOrder' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=20 data_sz=2 state=0x3c data_first32=0000
+  var @0x1fc name='Boot0000' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=18 data_sz=62 state=0x3f data_first32=090100002c0055006900410070007000000004071400c9bdb87cebf8344faaea
+  var @0x288 name='Timeout' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=16 data_sz=2 state=0x3f data_first32=0000
+  var @0x2d8 name='PlatformLang' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=26 data_sz=3 state=0x3f data_first32=656e00
+  var @0x334 name='Lang' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=10 data_sz=4 state=0x3f data_first32=656e6700
+  var @0x380 name='VarErrorFlag' guid=04b37fe8-f6ae-480b-bdd5-37d98c5e89aa attrs=0x7 name_sz=26 data_sz=1 state=0x3f data_first32=ff
+  var @0x3d8 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=34 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007fff
+  var @0x444 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=73 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x4d8 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=107 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0x58c name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=73 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x620 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x6fc name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=180 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0x7f8 name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x8d4 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=243 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0xa10 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=209 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0xb2c name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=209 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0xc48 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=258 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0xd94 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=241 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0xed0 name='Key0000' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=16 data_sz=14 state=0x3f data_first32=0000004051d7979f00000c000000
+  var @0xf2c name='Key0001' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=16 data_sz=14 state=0x3f data_first32=0000004051d7979f000017000000
+  var @0xf88 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=178 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x1084 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3f data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x1160 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=195 state=0x3f data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0x126c name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3f data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x1348 name='BootOrder' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=20 data_sz=4 state=0x3d data_first32=00000100
+  var @0x139c name='Boot0001' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=18 data_sz=110 state=0x3f data_first32=01000000200055004500460049002000510045004d0055002000480041005200
+  var @0x1458 name='MemoryTypeInformation' guid=4c19049f-4137-4dd3-9c10-8b97a83ffdfa attrs=0x3 name_sz=44 data_sz=48 state=0x3f data_first32=0a00000080000000090000001200000000000000800000000500000000010000
+  var @0x14f0 name='CustomMode' guid=c076ec0c-7028-4399-a072-71ee5c448b9f attrs=0x3 name_sz=22 data_sz=1 state=0x3c data_first32=01
+  var @0x1544 name='db' guid=d719b2cb-3d3a-4596-a3bc-dad00e67656f attrs=0x27 name_sz=6 data_sz=3143 state=0x3f data_first32=a159c0a5e494a74a87b5ab155c2bf0720706000000000000eb050000bd9afa77
+  var @0x21d0 name='dbx' guid=d719b2cb-3d3a-4596-a3bc-dad00e67656f attrs=0x27 name_sz=8 data_sz=76 state=0x3f data_first32=2616c4c14c509240aca941f9369343284c0000000000000030000000a3a8baa0
+  var @0x2260 name='KEK' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x27 name_sz=8 data_sz=2565 state=0x3f data_first32=a159c0a5e494a74a87b5ab155c2bf072ed03000000000000d1030000a3a8baa0
+  var @0x2cac name='PK' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x27 name_sz=6 data_sz=1005 state=0x3f data_first32=a159c0a5e494a74a87b5ab155c2bf072ed03000000000000d103000061dfe48b
+  var @0x30dc name='VendorKeysNv' guid=9073e4e0-60ec-4b6e-9903-4c223c260f3c attrs=0x23 name_sz=26 data_sz=1 state=0x3f data_first32=00
+  var @0x3134 name='SecureBootEnable' guid=f0a30bc7-af08-4556-99c4-001009c93a44 attrs=0x3 name_sz=34 data_sz=1 state=0x3f data_first32=01
+  var @0x3194 name='CustomMode' guid=c076ec0c-7028-4399-a072-71ee5c448b9f attrs=0x3 name_sz=22 data_sz=1 state=0x3f data_first32=00
+  variables parsed=39
+
+== OVMF_VARS_4M.snakeoil.fd
+ FV len=0x84000 hdrlen=72 fs_guid=fff12b8d-7696-4c8b-a985-2747075b4f50
+ varstore guid=aaf32c78-947b-439a-a180-2e144ec37792 size=0x3ffb8 format=0x5a state=0xfe
+  var @0x64 name='CustomMode' guid=c076ec0c-7028-4399-a072-71ee5c448b9f attrs=0x3 name_sz=22 data_sz=1 state=0x3c data_first32=00
+  var @0xb8 name='certdb' guid=d9bee56e-75dc-49d9-b4d7-b534210f637a attrs=0x27 name_sz=14 data_sz=4 state=0x3f data_first32=04000000
+  var @0x108 name='VendorKeysNv' guid=9073e4e0-60ec-4b6e-9903-4c223c260f3c attrs=0x23 name_sz=26 data_sz=1 state=0x3c data_first32=01
+  var @0x160 name='MTC' guid=eb704011-1402-11d3-8e77-00a0c969723b attrs=0x7 name_sz=8 data_sz=4 state=0x3f data_first32=01000000
+  var @0x1a8 name='BootOrder' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=20 data_sz=2 state=0x3c data_first32=0000
+  var @0x1fc name='Boot0000' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=18 data_sz=62 state=0x3f data_first32=090100002c0055006900410070007000000004071400c9bdb87cebf8344faaea
+  var @0x288 name='Timeout' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=16 data_sz=2 state=0x3f data_first32=0000
+  var @0x2d8 name='PlatformLang' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=26 data_sz=3 state=0x3f data_first32=656e00
+  var @0x334 name='Lang' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=10 data_sz=4 state=0x3f data_first32=656e6700
+  var @0x380 name='VarErrorFlag' guid=04b37fe8-f6ae-480b-bdd5-37d98c5e89aa attrs=0x7 name_sz=26 data_sz=1 state=0x3f data_first32=ff
+  var @0x3d8 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=34 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007fff
+  var @0x444 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=73 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x4d8 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=107 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0x58c name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=73 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x620 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x6fc name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=180 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0x7f8 name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x8d4 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=243 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0xa10 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=209 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0xb2c name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=209 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0xc48 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=258 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0xd94 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=241 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0xed0 name='Key0000' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=16 data_sz=14 state=0x3f data_first32=0000004051d7979f00000c000000
+  var @0xf2c name='Key0001' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=16 data_sz=14 state=0x3f data_first32=0000004051d7979f000017000000
+  var @0xf88 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=178 state=0x3c data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x1084 name='ConOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3f data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x1160 name='ConIn' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=12 data_sz=195 state=0x3f data_first32=02010c00d041030a0000000001010600001f02010c00d0410303000000007f01
+  var @0x126c name='ErrOut' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=14 data_sz=146 state=0x3f data_first32=02010c00d041030a0000000001010600001f02010c00d041010500000000030e
+  var @0x1348 name='BootOrder' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=20 data_sz=4 state=0x3d data_first32=00000100
+  var @0x139c name='Boot0001' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x7 name_sz=18 data_sz=110 state=0x3f data_first32=01000000200055004500460049002000510045004d0055002000480041005200
+  var @0x1458 name='MemoryTypeInformation' guid=4c19049f-4137-4dd3-9c10-8b97a83ffdfa attrs=0x3 name_sz=44 data_sz=48 state=0x3f data_first32=0a00000080000000090000001200000000000000800000000500000000010000
+  var @0x14f0 name='CustomMode' guid=c076ec0c-7028-4399-a072-71ee5c448b9f attrs=0x3 name_sz=22 data_sz=1 state=0x3c data_first32=01
+  var @0x1544 name='db' guid=d719b2cb-3d3a-4596-a3bc-dad00e67656f attrs=0x27 name_sz=6 data_sz=1031 state=0x3f data_first32=a159c0a5e494a74a87b5ab155c2bf0720704000000000000eb030000a3a8baa0
+  var @0x1990 name='dbx' guid=d719b2cb-3d3a-4596-a3bc-dad00e67656f attrs=0x27 name_sz=8 data_sz=76 state=0x3f data_first32=2616c4c14c509240aca941f9369343284c0000000000000030000000a3a8baa0
+  var @0x1a20 name='KEK' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x27 name_sz=8 data_sz=1031 state=0x3f data_first32=a159c0a5e494a74a87b5ab155c2bf0720704000000000000eb030000a3a8baa0
+  var @0x1e6c name='PK' guid=8be4df61-93ca-11d2-aa0d-00e098032b8c attrs=0x27 name_sz=6 data_sz=1031 state=0x3f data_first32=a159c0a5e494a74a87b5ab155c2bf0720704000000000000eb03000061dfe48b
+  var @0x22b8 name='VendorKeysNv' guid=9073e4e0-60ec-4b6e-9903-4c223c260f3c attrs=0x23 name_sz=26 data_sz=1 state=0x3f data_first32=00
+  var @0x2310 name='SecureBootEnable' guid=f0a30bc7-af08-4556-99c4-001009c93a44 attrs=0x3 name_sz=34 data_sz=1 state=0x3f data_first32=01
+  var @0x2370 name='CustomMode' guid=c076ec0c-7028-4399-a072-71ee5c448b9f attrs=0x3 name_sz=22 data_sz=1 state=0x3f data_first32=00
+  variables parsed=39

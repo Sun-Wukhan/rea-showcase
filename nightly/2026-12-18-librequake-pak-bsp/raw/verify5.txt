@@ -1,0 +1,4 @@
+BSP2 e2m4 reparse: leafs=18567 nodes=21476 clipnodes=132554 faces=22932 models=276
+leaf contents={-2: 11924, -1: 6206, -4: 241, -3: 108, -5: 62, -6: 26} visofs -1=15237 out-of-range=0
+entities=1249 top=[('light', 381), ('path_corner', 121), ('func_door', 102), ('light_flame_small_yellow', 63), ('func_train', 49)]
+model headnode out-of-range refs: 0

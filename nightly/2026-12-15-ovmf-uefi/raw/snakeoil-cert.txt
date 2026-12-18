@@ -1,0 +1,6 @@
+subject=C = US, ST = Colorado, L = Fort Collins, O = SnakeOil, CN = SnakeOil Test Key for EFI Secure Boot
+issuer=C = US, ST = Colorado, L = Fort Collins, O = SnakeOil, CN = SnakeOil Test Key for EFI Secure Boot
+serial=0CC1BBC461843E3F8006F6DF9629B43CD6FF968A
+notBefore=May 19 23:11:45 2023 GMT
+notAfter=May 17 23:11:45 2053 GMT
+sha256 Fingerprint=5E:2A:88:6D:7D:56:DC:91:8F:16:80:63:66:D4:C2:E1:C0:DE:23:A6:F1:02:6B:A5:DF:14:F0:37:0F:0E:19:A0

@@ -1,0 +1,12 @@
+malformed JSON
+malformed inverted index for FTS%d table %s.%s
+malformed MATCH expression: [%s]
+malformed inverted index for FTS5 table %s.%s
+malformed prefix=... directive
+malformed contentless_delete=... directive
+malformed columnsize=... directive
+malformed detail=... directive
+malformed tokendata=... directive
+database disk image is malformed
+malformed database schema (%s)
+3.45.1

@@ -1,0 +1,60 @@
+package/version: ['sharedUserId="com.termux"', 'versionCode="1002"', 'versionName="0.118.3"', 'compileSdkVersion="30"', 'package="com.termux"']
+
+permissions:
+  android.permission.ACCESS_NETWORK_STATE
+  android.permission.DUMP
+  android.permission.FOREGROUND_SERVICE
+  android.permission.INTERNET
+  android.permission.MANAGE_EXTERNAL_STORAGE
+  android.permission.PACKAGE_USAGE_STATS
+  android.permission.READ_LOGS
+  android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+  android.permission.REQUEST_INSTALL_PACKAGES
+  android.permission.SYSTEM_ALERT_WINDOW
+  android.permission.VIBRATE
+  android.permission.WAKE_LOCK
+  android.permission.WRITE_EXTERNAL_STORAGE
+  android.permission.WRITE_SECURE_SETTINGS
+  com.android.alarm.permission.SET_ALARM
+
+custom permission defs:
+  <permission
+        android:label="@string/permission_run_command_label"
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.termux.permission.RUN_COMMAND"
+        android:protectionLevel="dangerous"
+        android:description="@string/permission_run_command_description"/>
+
+exported components:
+  activity com.termux.app.activities.SettingsActivity
+  provider com.termux.filepicker.TermuxDocumentsProvider
+  provider com.termux.app.TermuxOpenReceiver.ContentProvider
+  service com.termux.app.RunCommandService
+
+usesCleartext / networkSecurity / allowBackup / requestLegacyExternalStorage:
+  usesCleartextTraffic []
+  allowBackup ['false']
+  requestLegacyExternalStorage []
+  extractNativeLibs ['true']
+  debuggable ['true']
+
+target/min sdk: ['<uses-sdk\n        android:minSdkVersion="24"\n        android:targetSdkVersion="28"/>']
+
+RunCommandService block:
+s"
+            android:grantUriPermissions="true"/>
+        <receiver
+            android:name="com.termux.app.TermuxOpenReceiver"
+            android:exported="false"/>
+        <receiver
+            android:name="com.termux.shared.activities.ReportActivity.ReportActivityBroadcastReceiver"
+            android:exported="false"/>
+        <service
+            android:name="com.termux.app.TermuxService"
+            android:exported="false"/>
+        <service
+            android:name="com.termux.app.RunCommandService"
+            android:permission="com.termux.permission.RUN_COMMAND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.termux.

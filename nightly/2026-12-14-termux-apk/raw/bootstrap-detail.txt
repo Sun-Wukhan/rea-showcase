@@ -1,0 +1,8 @@
+first 4 bytes: b'\x7fELF'
+entries 3490
+[('share', 2045), ('include', 650), ('bin', 253), ('lib', 189), ('var', 173), ('etc', 109), ('libexec', 69), ('SYMLINKS.txt', 1), ('tmp', 1)]
+SYMLINKS.txt lines: 1146
+first 5 symlink lines: ['../../LICENSES/GPL-2.0.txt←./share/doc/net-tools/LICENSE', '../../LICENSES/LGPL-3.0.txt←./share/doc/libmpfr/LICENSE', '../../LICENSES/GPL-3.0.txt←./share/doc/termux-licenses/copyright', '../../LICENSES/GPL-3.0.txt←./share/doc/inetutils/copyright', '../../LICENSES/LGPL-2.1.txt←./share/doc/libgpg-error/copyright']
+bin files: 252
+lib files in bootstrap: 189 ['lib/', 'lib/libtermux-exec-ld-preload.so', 'lib/libpcre2-8.so', 'lib/libcurl.so', 'lib/libcrypto.so.3', 'lib/libreadline.so.8.2', 'lib/libunistring.so', 'lib/libc++_shared.so', 'lib/libunbound.so', 'lib/libncursesw.so.6.5']
+etc files: 109 ['etc/', 'etc/nanorc', 'etc/profile.d/', 'etc/profile.d/01-termux-bootstrap-second-stage-fallback.sh', 'etc/profile.d/init-termux-properties.sh', 'etc/profile.d/gawk.sh', 'etc/profile.d/gawk.csh', 'etc/inputrc', 'etc/hosts', 'etc/termux-login.sh', 'etc/termux/', 'etc/termux/bootstrap/', 'etc/termux/bootstrap/termux-bootstrap-second-stage.sh', 'etc/termux/mirrors/', 'etc/termux/mirrors/default', 'etc/termux/mirrors/asia/', 'etc/termux/mirrors/asia/linux.domainesia.com', 'etc/termux/mirrors/asia/termux.niranjan.co', 'etc/termux/mirrors/asia/mirror.bardia.tech', 'etc/termux/mirrors/asia/mirrors.saswata.cc']

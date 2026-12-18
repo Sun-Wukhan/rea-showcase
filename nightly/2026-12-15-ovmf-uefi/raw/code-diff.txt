@@ -1,0 +1,5 @@
+plain vs secboot size 3653632 vs 3653632 diff_bytes=1648715 (45.13%) first_diff=0x88 last_diff=0x3531dc
+secboot vs strictnx size 3653632 vs 3653632 diff_bytes=964432 (26.40%) first_diff=0x88 last_diff=0x194a0a
+plain vs strictnx size 3653632 vs 3653632 diff_bytes=1648619 (45.12%) first_diff=0x88 last_diff=0x3531dc
+unified[0x84000:0x84000+len(code_plain)] == CODE plain ? True
+unified[0:0x84000] first FV? vars region equals VARS empty template first 0x84000? True

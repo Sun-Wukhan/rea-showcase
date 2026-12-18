@@ -1,0 +1,11 @@
+78e0d54df11fc77406cb7a0bc9a39e5bca6d1cbe06556b91d9a73491c52decdf  raw/work/ovmf.deb
+624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0  raw/work/deb-extract/usr/share/OVMF/OVMF_CODE_4M.fd
+1a46295574430cfb7f825ee3e4dc64b052acbef08e310377ed7c64cb757a9dc1  raw/work/deb-extract/usr/share/OVMF/OVMF_CODE_4M.ms.fd
+1a46295574430cfb7f825ee3e4dc64b052acbef08e310377ed7c64cb757a9dc1  raw/work/deb-extract/usr/share/OVMF/OVMF_CODE_4M.secboot.fd
+9ee9f2382e0c6aa95c87fed4131f9c1080a084d8ef7bff3d8b89147bf2a34b1b  raw/work/deb-extract/usr/share/OVMF/OVMF_CODE_4M.secboot.strictnx.fd
+1a46295574430cfb7f825ee3e4dc64b052acbef08e310377ed7c64cb757a9dc1  raw/work/deb-extract/usr/share/OVMF/OVMF_CODE_4M.snakeoil.fd
+5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e  raw/work/deb-extract/usr/share/OVMF/OVMF_VARS_4M.fd
+0d12f9839018a68f4b13c9819cbf607b8b62d566f9c9dd7966550d93335f06b2  raw/work/deb-extract/usr/share/OVMF/OVMF_VARS_4M.ms.fd
+e875a265aabb3fa97d34583ed3ab70a898062dbde42e374c42d37686e90be8d4  raw/work/deb-extract/usr/share/OVMF/OVMF_VARS_4M.snakeoil.fd
+14954040cc754ade0c625ac3470ea46d4c14318b5b1396de4ef77090203d76db  raw/work/deb-extract/usr/share/ovmf/OVMF.fd
+cf0f772ef891e189ab8af7fabc5001afec8d6118c68fa3b91c9da5114349d776  raw/sample-dxe.efi

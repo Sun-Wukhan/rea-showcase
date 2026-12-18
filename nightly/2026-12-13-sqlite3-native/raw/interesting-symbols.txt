@@ -1,0 +1,7 @@
+00000000000ac400 T sqlite3_deserialize
+00000000000a9dc0 T sqlite3_file_control
+00000000000c6350 T sqlite3_randomness
+00000000000a4900 T sqlite3_wal_autocheckpoint
+00000000000a9b30 T sqlite3_wal_checkpoint
+00000000000a9a00 T sqlite3_wal_checkpoint_v2
+00000000000a48b0 T sqlite3_wal_hook

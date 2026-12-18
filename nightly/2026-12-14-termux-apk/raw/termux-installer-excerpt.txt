@@ -1,0 +1,72 @@
+    }
+
+    /* JADX WARN: Type inference failed for: r1v1, types: [com.termux.app.TermuxInstaller$2] */
+    static void setupStorageSymlinks(final Context context) {
+        Logger.logInfo("termux-storage", "Setting up storage symlinks.");
+        new Thread() { // from class: com.termux.app.TermuxInstaller.2
+            @Override // java.lang.Thread, java.lang.Runnable
+            public void run() throws ErrnoException {
+                File[] dirs;
+                Error error;
+                try {
+                    File storageDir = TermuxConstants.TERMUX_STORAGE_HOME_DIR;
+                    Error error2 = FileUtils.clearDirectory("~/storage", storageDir.getAbsolutePath());
+                    if (error2 != null) {
+                        Logger.logErrorAndShowToast(context, "termux-storage", error2.getMessage());
+                        Logger.logErrorExtended("termux-storage", "Setup Storage Error\n" + error2.toString());
+                        CrashUtils.sendCrashReportNotification(context, "termux-storage", "## Setup Storage Error\n\n" + Error.getErrorMarkdownString(error2), true, true);
+                        return;
+                    }
+                    Logger.logInfo("termux-storage", "Setting up storage symlinks at ~/storage/shared, ~/storage/downloads, ~/storage/dcim, ~/storage/pictures, ~/storage/music and ~/storage/movies for directories in \"" + Environment.getExternalStorageDirectory().getAbsolutePath() + "\".");
+                    File sharedDir = Environment.getExternalStorageDirectory();
+                    Os.symlink(sharedDir.getAbsolutePath(), new File(storageDir, "shared").getAbsolutePath());
+                    File downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+                    Os.symlink(downloadsDir.getAbsolutePath(), new File(storageDir, "downloads").getAbsolutePath());
+                    File dcimDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DCIM);
+                    Os.symlink(dcimDir.getAbsolutePath(), new File(storageDir, "dcim").getAbsolutePath());
+                    File picturesDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES);
+                    Os.symlink(picturesDir.getAbsolutePath(), new File(storageDir, "pictures").getAbsolutePath());
+                    File musicDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC);
+                    Os.symlink(musicDir.getAbsolutePath(), new File(storageDir, "music").getAbsolutePath());
+                    File moviesDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MOVIES);
+                    Os.symlink(moviesDir.getAbsolutePath(), new File(storageDir, "movies").getAbsolutePath());
+                    File[] dirs2 = context.getExternalFilesDirs(null);
+                    if (dirs2 != null && dirs2.length > 1) {
+                        int i = 1;
+                        while (i < dirs2.length) {
+                            File dir = dirs2[i];
+                            if (dir == null) {
+                                dirs = dirs2;
+                                error = error2;
+                            } else {
+                                dirs = dirs2;
+                                String symlinkName = "external-" + i;
+                                error = error2;
+                                Logger.logInfo("termux-storage", "Setting up storage symlinks at ~/storage/" + symlinkName + " for \"" + dir.getAbsolutePath() + "\".");
+                                Os.symlink(dir.getAbsolutePath(), new File(storageDir, symlinkName).getAbsolutePath());
+                            }
+                            i++;
+                            dirs2 = dirs;
+                            error2 = error;
+                        }
+                    }
+                    Logger.logInfo("termux-storage", "Storage symlinks created successfully.");
+                } catch (Exception e) {
+                    Logger.logErrorAndShowToast(context, "termux-storage", e.getMessage());
+                    Logger.logStackTraceWithMessage("termux-storage", "Setup Storage Error: Error setting up link", e);
+                    CrashUtils.sendCrashReportNotification(context, "termux-storage", "## Setup Storage Error\n\n" + Logger.getStackTracesMarkdownString(null, Logger.getStackTracesStringArray(e)), true, true);
+                }
+            }
+        }.start();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static Error ensureDirectoryExists(File directory) {
+        return FileUtils.createDirectoryFile(directory.getAbsolutePath());
+    }
+
+    public static byte[] loadZipBytes() {
+        System.loadLibrary("termux-bootstrap");
+        return getZip();
+    }
+}

@@ -1,0 +1,32 @@
+entities       ofs=  6632948 len=   127306
+planes         ofs=      124 len=   193420
+textures       ofs=  6760256 len=  1407468
+vertices       ofs=  1010492 len=   281916
+visibility     ofs=  6552216 len=    80730
+nodes          ofs=  1292408 len=   944944
+texinfo        ofs=  2237352 len=   112800
+faces          ofs=  2350152 len=   642096
+lighting       ofs=  5483964 len=  1068252
+clipnodes      ofs=  2992248 len=  1590648
+leafs          ofs=   193544 len=   816948
+marksurfaces   ofs=  4582896 len=   109520
+edges          ofs=  5070076 len=   396224
+surfedges      ofs=  4692416 len=   377660
+models         ofs=  5466300 len=    17664
+leaf lump hexdump first 96 bytes:
+  fe ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00
+  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff
+  00 00 00 00 00 00 50 45 00 00 88 44 00 00 00 44
+  00 00 58 45 00 00 c0 44 00 00 30 44 00 00 00 00
+  0c 00 00 00 ff 00 00 00 ff ff ff ff 13 00 00 00
+node lump first 64 bytes:
+  00 00 00 00 01 00 00 00 ba 0c 00 00 00 80 65 c5
+  00 80 29 c5 00 00 e3 c4 00 80 71 45 00 80 59 45
+  00 80 6d 45 00 00 00 00 5c 00 00 00 01 00 00 00
+  02 00 00 00 23 09 00 00 00 80 65 c5 00 00 7c 42
+nodes len 944944 divisible by [4, 7, 8, 11, 13, 14, 16, 22, 26, 28, 44, 52, 56, 59, 77]
+leafs len 816948 divisible by [4, 6, 9, 11, 12, 18, 22, 33, 36, 44, 66]
+clipnodes len 1590648 divisible by [4, 6, 8, 12, 24]
+faces len 642096 divisible by [4, 6, 7, 8, 9, 12, 13, 14, 16, 18, 21, 24, 26, 28, 36, 39, 42, 48, 49, 52, 56, 63, 72, 78]
+models len 17664 divisible by [4, 6, 8, 12, 16, 23, 24, 32, 46, 48, 64, 69]

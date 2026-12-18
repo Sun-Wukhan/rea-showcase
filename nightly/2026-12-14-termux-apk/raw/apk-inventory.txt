@@ -1,0 +1,154 @@
+entries: 757
+uncompressed total: 43355795
+compressed total: 34976248
+res 637
+META-INF 47
+javax 31
+kotlin 7
+lib 2
+classes.dex 1
+classes10.dex 1
+classes11.dex 1
+classes12.dex 1
+classes13.dex 1
+classes14.dex 1
+classes15.dex 1
+classes16.dex 1
+classes17.dex 1
+classes18.dex 1
+classes19.dex 1
+classes2.dex 1
+classes20.dex 1
+classes21.dex 1
+classes22.dex 1
+classes23.dex 1
+classes24.dex 1
+classes25.dex 1
+classes26.dex 1
+classes27.dex 1
+classes28.dex 1
+classes29.dex 1
+classes3.dex 1
+classes4.dex 1
+classes5.dex 1
+classes6.dex 1
+classes7.dex 1
+classes8.dex 1
+classes9.dex 1
+DebugProbesKt.bin 1
+org 1
+AndroidManifest.xml 1
+resources.arsc 1
+
+-- largest 25 --
+    29392992     28730519 lib/arm64-v8a/libtermux-bootstrap.so
+     9758652      4074004 classes.dex
+     1374020       550901 classes29.dex
+      790940       790940 resources.arsc
+      705924       168746 classes16.dex
+      138264        70297 classes14.dex
+       75488        35866 classes20.dex
+       72164        31302 classes2.dex
+       66996        33033 classes4.dex
+       44444        21755 classes21.dex
+       41460        18563 classes10.dex
+       39356        18662 classes13.dex
+       38092        15761 classes11.dex
+       36504        16131 classes9.dex
+       33120        15048 classes6.dex
+       24470        10865 org/commonmark/internal/util/entities.properties
+       21524         9889 classes8.dex
+       19380         8045 classes15.dex
+       18260         9204 classes18.dex
+       15228         6412 classes22.dex
+       14151         4392 kotlin/kotlin.kotlin_builtins
+       13340         3251 AndroidManifest.xml
+       12572         6253 classes26.dex
+       11036         4836 classes12.dex
+       10416         4744 classes5.dex
+
+-- dex --
+classes.dex 9758652
+classes10.dex 41460
+classes11.dex 38092
+classes12.dex 11036
+classes13.dex 39356
+classes14.dex 138264
+classes15.dex 19380
+classes16.dex 705924
+classes17.dex 3796
+classes18.dex 18260
+classes19.dex 7972
+classes2.dex 72164
+classes20.dex 75488
+classes21.dex 44444
+classes22.dex 15228
+classes23.dex 3780
+classes24.dex 5232
+classes25.dex 9916
+classes26.dex 12572
+classes27.dex 3796
+classes28.dex 932
+classes29.dex 1374020
+classes3.dex 3088
+classes4.dex 66996
+classes5.dex 10416
+classes6.dex 33120
+classes7.dex 7088
+classes8.dex 21524
+classes9.dex 36504
+
+-- native libs --
+lib/arm64-v8a/libtermux-bootstrap.so 29392992
+lib/arm64-v8a/libtermux.so 9008
+
+-- assets --
+
+-- META-INF --
+META-INF/com/android/build/gradle/app-metadata.properties 55
+META-INF/androidx.activity_activity.version 6
+META-INF/androidx.annotation_annotation-experimental.version 6
+META-INF/androidx.appcompat_appcompat-resources.version 6
+META-INF/androidx.appcompat_appcompat.version 6
+META-INF/androidx.arch.core_core-runtime.version 6
+META-INF/androidx.cardview_cardview.version 6
+META-INF/androidx.coordinatorlayout_coordinatorlayout.version 6
+META-INF/androidx.core_core.version 6
+META-INF/androidx.cursoradapter_cursoradapter.version 6
+META-INF/androidx.customview_customview.version 6
+META-INF/androidx.documentfile_documentfile.version 6
+META-INF/androidx.drawerlayout_drawerlayout.version 6
+META-INF/androidx.dynamicanimation_dynamicanimation.version 6
+META-INF/androidx.fragment_fragment.version 6
+META-INF/androidx.interpolator_interpolator.version 6
+META-INF/androidx.legacy_legacy-support-core-utils.version 6
+META-INF/androidx.lifecycle_lifecycle-livedata-core.version 6
+META-INF/androidx.lifecycle_lifecycle-livedata.version 6
+META-INF/androidx.lifecycle_lifecycle-runtime.version 6
+META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version 6
+META-INF/androidx.lifecycle_lifecycle-viewmodel.version 6
+META-INF/androidx.loader_loader.version 6
+META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version 6
+META-INF/androidx.preference_preference.version 6
+META-INF/androidx.print_print.version 6
+META-INF/androidx.recyclerview_recyclerview.version 6
+META-INF/androidx.savedstate_savedstate.version 6
+META-INF/androidx.tracing_tracing.version 6
+META-INF/androidx.transition_transition.version 6
+META-INF/androidx.vectordrawable_vectordrawable-animated.version 6
+META-INF/androidx.vectordrawable_vectordrawable.version 6
+META-INF/androidx.versionedparcelable_versionedparcelable.version 6
+META-INF/androidx.viewpager2_viewpager2.version 6
+META-INF/androidx.viewpager_viewpager.version 6
+META-INF/androidx.window_window.version 14
+META-INF/annotation-experimental_release.kotlin_module 24
+META-INF/com.google.android.material_material.version 6
+META-INF/kotlin-stdlib-common.kotlin_module 1558
+META-INF/kotlin-stdlib-jdk7.kotlin_module 146
+META-INF/kotlin-stdlib-jdk8.kotlin_module 268
+META-INF/kotlin-stdlib.kotlin_module 4880
+META-INF/kotlinx-coroutines-android.kotlin_module 75
+META-INF/kotlinx-coroutines-core.kotlin_module 2465
+META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler 54
+META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory 52
+META-INF/window_release.kotlin_module 58

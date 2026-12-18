@@ -1,0 +1,54 @@
+
+== OVMF_CODE_4M.fd size=3653632 sha256=624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0 zero=0.5% ff=56.0%
+  FV @0x0 len=0x348000 hdrlen=72
+    FFS @0x48 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x78 type=0x0b size=1569657 guid=9e21fd93-9c72-4c15-8c4b-e77f1db2d792
+    count=2
+  FV @0x348000 len=0x34000 hdrlen=72
+    FFS @0x348048 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x348078 type=0x03 size=45566 guid=df1ccef6-f301-4a63-9661-fc6030dcc880
+    FFS @0x353278 type=0xf0 size=164432 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x37b4c8 type=0x01 size=2872 guid=1ba0062e-c779-4582-8566-336ae8f78f09
+    count=4
+
+== OVMF_CODE_4M.secboot.fd size=3653632 sha256=1a46295574430cfb7f825ee3e4dc64b052acbef08e310377ed7c64cb757a9dc1 zero=0.5% ff=53.6%
+  FV @0x0 len=0x348000 hdrlen=72
+    FFS @0x48 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x78 type=0x0b size=1657220 guid=9e21fd93-9c72-4c15-8c4b-e77f1db2d792
+    count=2
+  FV @0x348000 len=0x34000 hdrlen=72
+    FFS @0x348048 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x348078 type=0x03 size=45566 guid=df1ccef6-f301-4a63-9661-fc6030dcc880
+    FFS @0x353278 type=0xf0 size=164432 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x37b4c8 type=0x01 size=2872 guid=1ba0062e-c779-4582-8566-336ae8f78f09
+    count=4
+
+== OVMF_CODE_4M.secboot.strictnx.fd size=3653632 sha256=9ee9f2382e0c6aa95c87fed4131f9c1080a084d8ef7bff3d8b89147bf2a34b1b zero=0.5% ff=53.6%
+  FV @0x0 len=0x348000 hdrlen=72
+    FFS @0x48 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x78 type=0x0b size=1657235 guid=9e21fd93-9c72-4c15-8c4b-e77f1db2d792
+    count=2
+  FV @0x348000 len=0x34000 hdrlen=72
+    FFS @0x348048 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x348078 type=0x03 size=45566 guid=df1ccef6-f301-4a63-9661-fc6030dcc880
+    FFS @0x353278 type=0xf0 size=164432 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x37b4c8 type=0x01 size=2872 guid=1ba0062e-c779-4582-8566-336ae8f78f09
+    count=4
+
+== OVMF_VARS_4M.fd size=540672 sha256=5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e zero=0.0% ff=100.0%
+
+== OVMF_VARS_4M.ms.fd size=540672 sha256=0d12f9839018a68f4b13c9819cbf607b8b62d566f9c9dd7966550d93335f06b2 zero=0.6% ff=97.7%
+
+== OVMF_VARS_4M.snakeoil.fd size=540672 sha256=e875a265aabb3fa97d34583ed3ab70a898062dbde42e374c42d37686e90be8d4 zero=0.5% ff=98.3%
+
+== unified OVMF.fd size=4194304 sha256=14954040cc754ade0c625ac3470ea46d4c14318b5b1396de4ef77090203d76db zero=0.4% ff=61.6%
+  FV @0x84000 len=0x348000 hdrlen=72
+    FFS @0x84048 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x84078 type=0x0b size=1569657 guid=9e21fd93-9c72-4c15-8c4b-e77f1db2d792
+    count=2
+  FV @0x3cc000 len=0x34000 hdrlen=72
+    FFS @0x3cc048 type=0xf0 size=44 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x3cc078 type=0x03 size=45566 guid=df1ccef6-f301-4a63-9661-fc6030dcc880
+    FFS @0x3d7278 type=0xf0 size=164432 guid=ffffffff-ffff-ffff-ffff-ffffffffffff
+    FFS @0x3ff4c8 type=0x01 size=2872 guid=1ba0062e-c779-4582-8566-336ae8f78f09
+    count=4

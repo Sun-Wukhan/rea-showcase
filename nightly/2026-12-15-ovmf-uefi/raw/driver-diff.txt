@@ -1,0 +1,10 @@
+plain 133 unique 131
+secboot 142 unique 140
+strictnx 142 unique 140
+
+Only in plain (vs secboot): ['EmuVariableFvbRuntimeDxe', 'FaultTolerantWriteDxe', 'FvbServicesRuntimeDxe', 'LinuxInitrdDynamicShellCommand', 'Shell', 'VariablePolicyDynamicCommand', 'VariableRuntimeDxe', 'httpDynamicCommand', 'tftpDynamicCommand']
+
+Only in secboot (vs plain): ['CpuHotplugSmm', 'CpuIo2Smm', 'CpuS3DataDxe', 'FaultTolerantWritePei', 'FvbServicesSmm', 'PeiVariable', 'PiSmmCore', 'PiSmmCpuDxeSmm', 'PiSmmIpl', 'SecureBootConfigDxe', 'SmmAccess2Dxe', 'SmmAccessPei', 'SmmControl2Dxe', 'SmmFaultTolerantWriteDxe', 'SmmLockBox', 'TcgMorLockSmm', 'VariableSmm', 'VariableSmmRuntimeDxe']
+
+Only in strictnx (vs secboot): []
+Only in secboot (vs strictnx): []

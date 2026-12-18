@@ -1,0 +1,149 @@
+evidence_id: ev_8674a3e5b13ebc55d4098aa89d16fd29899a399fe3d6e964026e9add6bf2a9db
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: c9126b7ce030c80b10fa44c282463e125e1072b49a962f225a82104ec2bad838
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: libsqlite3.so
+  local_path: /home/hatch/workspace/rea-nightly/2026-12-13-sqlite3-native/raw/libsqlite3.so
+provider:
+  id: rea-binary-hardening
+  name: REA binary hardening parser
+  version: "1"
+analysis_profile: null
+predicate_type: rea.analysis
+operation: inspect_binary_hardening
+parameters:
+  path: /home/hatch/workspace/rea-nightly/2026-12-13-sqlite3-native/raw/libsqlite3.so
+  max_file_bytes: 67108864
+raw_result: null
+normalized_result:
+  artifact:
+    path: /home/hatch/workspace/rea-nightly/2026-12-13-sqlite3-native/raw/libsqlite3.so
+    sha256: c9126b7ce030c80b10fa44c282463e125e1072b49a962f225a82104ec2bad838
+    bytes: 1468440
+  format: elf
+  images[1]:
+    - format: elf
+      status: parsed
+      reason: null
+      architecture: x86_64
+      bits: 64
+      byte_order: little
+      machine: 62
+      slice: null
+      rows[10]:
+        - property: pie
+          state: not_applicable
+          confidence: observed
+          basis: "e_type is ET_DYN without PT_INTERP or DF_1_PIE, so this is a shared object rather than a PIE executable."
+          location:
+            offset: 16
+            bytes: 2
+          note: null
+          next_probe: null
+        - property: nx
+          state: enabled
+          confidence: observed
+          basis: PT_GNU_STACK p_flags does not include PF_X.
+          location:
+            offset: 572
+            bytes: 4
+          note: null
+          next_probe: null
+        - property: relro
+          state: enabled
+          confidence: derived
+          basis: PT_GNU_RELRO is present and BIND_NOW is set.
+          location:
+            offset: 624
+            bytes: 56
+          note: null
+          next_probe: null
+        - property: stack_protector
+          state: enabled
+          confidence: observed
+          basis: Undefined dynamic symbol __stack_chk_fail is present.
+          location:
+            offset: 49169
+            bytes: 16
+          note: null
+          next_probe: null
+        - property: fortify
+          state: enabled
+          confidence: observed
+          basis: Undefined dynamic symbol __memcpy_chk is present.
+          location:
+            offset: 63337
+            bytes: 12
+          note: null
+          next_probe: null
+        - property: cet_ibt_shstk
+          state: enabled
+          confidence: derived
+          basis: CET IBT and SHSTK GNU property word is 0x3.
+          location:
+            offset: 704
+            bytes: 4
+          note: null
+          next_probe: null
+        - property: aarch64_bti_pac
+          state: not_applicable
+          confidence: observed
+          basis: AArch64 BTI and PAC notes apply to a different architecture.
+          location: null
+          note: null
+          next_probe: null
+        - property: rpath
+          state: disabled
+          confidence: observed
+          basis: DT_RPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: runpath
+          state: disabled
+          confidence: observed
+          basis: DT_RUNPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: stripped
+          state: enabled
+          confidence: observed
+          basis: Section headers are present and none has type SHT_SYMTAB.
+          location: null
+          note: null
+          next_probe: null
+  limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+confidence: derived
+authority: shipped-artifact
+environment: null
+limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+relationship_coverage: null
+locations[7]:
+  - kind: artifact-path
+    path: /home/hatch/workspace/rea-nightly/2026-12-13-sqlite3-native/raw/libsqlite3.so
+  - kind: file-offset-range
+    start: 16
+    end: 18
+  - kind: file-offset-range
+    start: 572
+    end: 576
+  - kind: file-offset-range
+    start: 624
+    end: 680
+  - kind: file-offset-range
+    start: 49169
+    end: 49185
+  - kind: file-offset-range
+    start: 63337
+    end: 63349
+  - kind: file-offset-range
+    start: 704
+    end: 708
+evidence_links: []
+caller_input_path: ./libsqlite3.so

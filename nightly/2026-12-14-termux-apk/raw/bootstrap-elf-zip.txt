@@ -1,0 +1,16 @@
+total size 29392992
+first PK offset 1328
+EOCD offset 29390209
+e_shoff 29391584 shnum 22 ELF end approx 29392992
+e_phoff 64
+seg0 offset=64 filesz=448 end=512
+seg1 offset=0 filesz=29390576 end=29390576
+seg2 offset=29390576 filesz=504 end=29391080
+seg3 offset=29390600 filesz=416 end=29391016
+seg4 offset=29390576 filesz=504 end=29391080
+seg5 offset=29390236 filesz=20 end=29390256
+seg6 offset=0 filesz=0 end=0
+seg7 offset=512 filesz=188 end=700
+max segment end 29391080
+bytes between ELF end and PK start: -29389752
+zip portion size: 29391664

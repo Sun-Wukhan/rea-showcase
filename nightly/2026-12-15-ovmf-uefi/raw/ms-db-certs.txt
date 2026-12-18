@@ -1,0 +1,11 @@
+
+db: total 3143 bytes (var @0x1544)
+ list0 list_size=1543 sig_size=1515 cert_len=1499 :: subject=C = US, ST = Washington, L = Redmond, O = Microsoft Corporation, CN = Microsoft Windows Production PCA 2011
+ list1 list_size=1600 sig_size=1572 cert_len=1556 :: subject=C = US, ST = Washington, L = Redmond, O = Microsoft Corporation, CN = Microsoft Corporation UEFI CA 2011
+
+KEK: total 2565 bytes (var @0x2260)
+ list0 list_size=1005 sig_size=977 cert_len=961 :: subject=O = Debian, CN = Debian UEFI Secure Boot (PK/KEK key), emailAddress = debian-devel@lists.debian.org
+ list1 list_size=1560 sig_size=1532 cert_len=1516 :: subject=C = US, ST = Washington, L = Redmond, O = Microsoft Corporation, CN = Microsoft Corporation KEK CA 2011
+
+PK: total 1005 bytes (var @0x2cac)
+ list0 list_size=1005 sig_size=977 cert_len=961 :: subject=O = Debian, CN = Debian UEFI Secure Boot (PK/KEK key), emailAddress = debian-devel@lists.debian.org

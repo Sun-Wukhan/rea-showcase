@@ -1,0 +1,4 @@
+sig block magic: b'APK Sig Block 42'
+signing block size 4088
+0x7109871a APK Signature Scheme v2 pair len 1396
+0x42726577 Source Stamp pair len 2652

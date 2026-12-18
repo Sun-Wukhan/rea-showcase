@@ -1,0 +1,7 @@
+e2m4 lumps: {'visibility': (6552216, 80730), 'leafs': (193544, 816948), 'nodes': (1292408, 944944)}
+e2m4 visofs: min -2147483648 max 1164574720 count -1: 3077 distinct: 3993 first 10: [0, 0, 1140850688, -1, 1145044992, 1157627904, 255, 1158676480, 1158152192, 14]
+e2m4 vis lump first 32 bytes: ff0fc606060024600003c01800037800ff006fffffc706060001800004c00100
+e4m2 vs e4m6 sizes 155912 155912 equal: False
+differing bytes: 11846 ranges: (14076, 40055)
+e4m2 entities == e4m6 entities: False
+e4m2 entity lump: b'{\n"mapversion" "220"\n"classname" "worldspawn"\n"wad" "../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad;../../../../texture-wads/lq_flesh.wad"\n"sounds" "0"\n"worldtype" "2"\n"_sunl'

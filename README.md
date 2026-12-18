@@ -54,6 +54,41 @@ artifact from what was *inferred*, and these reports keep that discipline.
     50 level passcodes sit in a packed-BCD table (level 50's code is 6502), and
     the win check is a flood-fill over nibble-packed connection masks. The ROM is
     not committed; the listing and table dumps carry the findings.
+  - [SQLite 3.45.1](nightly/2026-12-13-sqlite3-native/REPORT.md) — the whole file
+    format pivots on one 512-byte function, `sqlite3GetVarint`, decompiled as an
+    unrolled 7-bit-per-byte ladder; WAL mode verified byte-for-byte in the header
+    (bytes 18/19 = 2/2); and the hardened library still exports 1,422 symbols and
+    self-reports 58 compile options, including SECURE_DELETE and loadable
+    extensions. The binaries and test database are not committed; the REA
+    evidence and format dumps carry the findings.
+  - [Termux v0.118.3 APK](nightly/2026-12-14-termux-apk/REPORT.md) — a full Linux
+    distro smuggled as a 29.4 MB ZIP inside a library's `.rodata` (3,490 files,
+    1,146 symlinks), the GitHub build signed with a shared test key and
+    `debuggable=true`, and the whole terminal reduced to a 9 KB JNI library with
+    five exports. The APK and native libraries are not committed; the inventory,
+    manifest and REA hardening files carry the findings.
+  - [OVMF / EDK II 2025.02 UEFI firmware](nightly/2026-12-15-ovmf-uefi/REPORT.md) —
+    the Debian package ships the snakeoil Secure Boot private key on purpose and
+    the enrolled PK matches it byte for byte; the secboot variant is a different
+    firmware, not a flag (an 18-module SMM stack replaces the shell and emulated
+    variables); and the Microsoft VARS template's full PK/KEK/db chain parses
+    clean. The firmware binaries and extracted certs are not committed; the
+    parsers and parse outputs carry the findings.
+  - [Joplin Desktop 3.7.24](nightly/2026-12-16-joplin-electron/REPORT.md) — an
+    Electron bundle that ships its full TypeScript source, 1,696 source maps and
+    its tests inside app.asar (extraction verified against the ASAR header
+    hash); Electron fuses at factory defaults (RunAsNode on, ASAR integrity off)
+    on a current Electron 42; and a genuinely well-built E2EE design underneath:
+    11 methods, versioned JED headers, chunked PBKDF2-AES-GCM. The deb, the
+    extracted trees and the 87 MB JS evidence file are not committed; the REA
+    JSONs and report carry the findings.
+  - [LibreQuake v0.09-beta PAK/BSP](nightly/2026-12-18-librequake-pak-bsp/REPORT.md) —
+    one map in 54 (lq_e2m4) is secretly the extended BSP2 format, which a v29
+    parser misreads as 17,727 corrupt visibility offsets; eleven episode maps
+    are 11-to-15-entity placeholders while thirteen equally tiny maps are
+    legitimate pickup brush models; and every worldspawn still carries the
+    mapper's relative texture path. The 115 MB release zip is not committed;
+    the parsers and their outputs carry the findings.
 
 ## The worked examples
 

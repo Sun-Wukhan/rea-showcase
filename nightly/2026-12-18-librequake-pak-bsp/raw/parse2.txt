@@ -1,0 +1,53 @@
+PAK full/id1/pak0.pak: size=94730968 entries=370 exts={'wav': 190, 'mdl': 63, 'lmp': 56, 'bsp': 30, 'lit': 17, 'cfg': 4, 'dem': 3, 'spr': 3, 'dat': 2, 'rc': 1, 'wad': 1}
+PROGS full/id1/pak0.pak!qwprogs.dat: size=151150 version=6 crc=54730 sha256=f58ab08bd452cbdb
+PROGS full/id1/pak0.pak!progs.dat: size=331814 version=6 crc=5927 sha256=edf885511f739ed0
+WAD2 full/id1/pak0.pak!gfx.wad: size=133132 magic=b'WAD2' entries=149 dirofs=128364
+PAK full/id1/pak1.pak: size=100635264 entries=106 exts={'wav': 31, 'bsp': 24, 'lit': 23, 'mdl': 18, 'lmp': 10}
+TOTAL BSP in PAKs: 54
+STUB-SIZE maps (entities<=20): 24
+  STUB pak1.pak!maps/b_exbox2.bsp size=17196 entities=6 faces=14 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_shell0.bsp size=19304 entities=6 faces=32 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_nail0.bsp size=19696 entities=6 faces=42 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_batt0.bsp size=21804 entities=6 faces=56 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_nail1.bsp size=22468 entities=6 faces=45 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_explob.bsp size=22668 entities=6 faces=14 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_batt1.bsp size=24176 entities=6 faces=66 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_rock0.bsp size=24724 entities=6 faces=67 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_shell1.bsp size=28208 entities=6 faces=82 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_bh10.bsp size=32572 entities=1 faces=65 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_rock1.bsp size=35952 entities=6 faces=125 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_bh25.bsp size=40336 entities=1 faces=65 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak0.pak!maps/b_bh100.bsp size=42004 entities=1 faces=109 models=1 worldspawn='../../../../texture-wads/lq_health_ammo.wad;../../../../texture-wads/lq_dev.wad'
+  STUB pak1.pak!maps/lq_e4m8.bsp size=155912 entities=11 faces=246 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad;../../../../texture-wads/lq_flesh.wad'
+  STUB pak1.pak!maps/lq_e4m2.bsp size=155912 entities=11 faces=246 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad;../../../../texture-wads/lq_flesh.wad'
+  STUB pak1.pak!maps/lq_e4m6.bsp size=155912 entities=11 faces=246 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad;../../../../texture-wads/lq_flesh.wad'
+  STUB pak1.pak!maps/lq_e4m7.bsp size=155980 entities=12 faces=246 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad;../../../../texture-wads/lq_flesh.wad'
+  STUB pak1.pak!maps/lq_end.bsp size=189496 entities=15 faces=379 models=4 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad;../../../../texture-wads/lq_flesh.wad;../../../../texture-wads/lq_palette.wad'
+  STUB pak1.pak!maps/lq_e3m5.bsp size=216964 entities=13 faces=252 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad'
+  STUB pak1.pak!maps/lq_e3m7.bsp size=216964 entities=13 faces=252 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad'
+  STUB pak1.pak!maps/lq_e2m7.bsp size=232056 entities=11 faces=235 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad'
+  STUB pak1.pak!maps/lq_e2m1.bsp size=232056 entities=11 faces=235 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad'
+  STUB pak1.pak!maps/lq_e2m6.bsp size=232124 entities=12 faces=235 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad'
+  STUB pak0.pak!maps/lq_e1m6.bsp size=245896 entities=11 faces=254 models=2 worldspawn='../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_tech.wad;../../../../texture-wads/lq_wood.wad'
+  BIG pak1.pak!maps/lq_e3m6.bsp size=6516624 entities=497 faces=19539 nodes=24585 leafs=13329 top=[('light', 109), ('func_door', 53), ('light_torch_small_walltorch', 35), ('monster_shalrath', 25)]
+  BIG pak1.pak!maps/lq_e4m5.bsp size=7697148 entities=1313 faces=37130 nodes=19587 leafs=12126 top=[('light', 601), ('func_door', 111), ('path_corner', 105), ('trigger_relay', 50)]
+  BIG pak1.pak!maps/lq_e2m4.bsp size=8543692 entities=1249 faces=32104 nodes=39372 leafs=29176 top=[('light', 381), ('path_corner', 121), ('func_door', 102), ('light_flame_small_yellow', 63)]
+  BIG pak0.pak!maps/lq_e1m4.bsp size=9829400 entities=1136 faces=39798 nodes=18343 leafs=11269 top=[('light', 434), ('light_flame_small_yellow', 89), ('trigger_relay', 66), ('func_door', 41)]
+  BIG pak1.pak!maps/lq_e2m5.bsp size=10377416 entities=1805 faces=46434 nodes=29029 leafs=16753 top=[('light', 691), ('func_door', 217), ('light_globe', 104), ('trigger_push', 59)]
+VIS: leaves with visofs=-1 (no-vis)=39691; visofs out-of-range=17727; headnode bad refs=0
+ENTITIES total=19120 distinct classnames=90 top=[('light', 6422), ('func_door', 1433), ('light_torch_small_walltorch', 627), ('path_corner', 622), ('trigger_teleport', 520), ('monster_knight', 519), ('trigger_relay', 509), ('item_health', 503), ('info_teleport_destination', 485), ('light_flame_small_yellow', 467), ('func_wall', 413), ('item_spikes', 381)]
+LOOSE maps/*.bsp in zip: 13
+  LOOSE lqdm1.bsp: NOT in any PAK
+  LOOSE lqdm10.bsp: NOT in any PAK
+  LOOSE lqdm11.bsp: NOT in any PAK
+  LOOSE lqdm12.bsp: NOT in any PAK
+  LOOSE lqdm13.bsp: NOT in any PAK
+  LOOSE lqdm2.bsp: NOT in any PAK
+  LOOSE lqdm3.bsp: NOT in any PAK
+  LOOSE lqdm4.bsp: NOT in any PAK
+  LOOSE lqdm5.bsp: NOT in any PAK
+  LOOSE lqdm6.bsp: NOT in any PAK
+  LOOSE lqdm7.bsp: NOT in any PAK
+  LOOSE lqdm8.bsp: NOT in any PAK
+  LOOSE lqdm9.bsp: NOT in any PAK
+LOOSE identical to a PAK map: 0/13

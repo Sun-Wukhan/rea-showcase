@@ -1,0 +1,3 @@
+PK EFI_SIGNATURE_LIST: sig_type a5c059a1-94e4-4aa7-87b5-ab155c2bf072 list_size 1031 hdr_size 0 sig_size 1003
+cert bytes 987 sha256 5e2a886d7d56dc918f16806366d4c2e1c0de23a6f1026ba5df14f0370f0e19a0
+MS PK cert bytes 961 sha256 5fb05ed84c5170d542ed6a7b7487dd57b8faedb02f7e107b0409e1d22cac4169

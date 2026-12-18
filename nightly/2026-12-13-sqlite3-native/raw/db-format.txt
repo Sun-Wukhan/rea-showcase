@@ -1,0 +1,9 @@
+file bytes 12288
+header magic b'SQLite format 3\x00'
+page_size 4096
+file_format write/read 2 2
+db size pages 3
+freelist trunk/count 0 0
+schema cookie 2 schema format 4 encoding 1 user_version 0
+version_valid_for 2 sqlite_version_number 3045001
+page1 type 0xd first freeblock 0 cells 2 cell content start 3994 fragmented 0
