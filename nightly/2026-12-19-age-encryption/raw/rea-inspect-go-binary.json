@@ -1,0 +1,86 @@
+evidence_id: ev_d856e4e3f0f504ccf64ef64d6499f1bcaef6fa1788039ebab2897978386a3254
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: aaec874ed903da4b02a9d503778ae05ee5005b2acc0f4a4cf10e5d0f17fd4384
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: age
+  local_path: /home/hatch/workspace/rea-nightly/2026-12-19-age-encryption/raw/age/age
+provider:
+  id: go-build-info
+  name: REA Go build-information reader
+  version: "1"
+analysis_profile: null
+predicate_type: rea.analysis
+operation: inspect_go_binary
+parameters:
+  path: /home/hatch/workspace/rea-nightly/2026-12-19-age-encryption/raw/age/age
+raw_result: null
+normalized_result:
+  artifact:
+    path: /home/hatch/workspace/rea-nightly/2026-12-19-age-encryption/raw/age/age
+    file_name: age
+    sha256: aaec874ed903da4b02a9d503778ae05ee5005b2acc0f4a4cf10e5d0f17fd4384
+    bytes: 5588157
+  format: elf
+  architecture: amd64
+  bits: 64
+  byte_order: little
+  build_info:
+    header_offset: 3571712
+    encoding: inline
+    go_version: go1.23.4
+    go_version_bytes_base64: Z28xLjIzLjQ=
+    module_text: "path\tfilippo.io/age/cmd/age\nmod\tfilippo.io/age\t(devel)\t\ndep\tfilippo.io/edwards25519\tv1.1.0\th1:FNf4tywRC1HmFuKW5xopWpigGjJKiJSV0Cqo0cJWDaA=\ndep\tgolang.org/x/crypto\tv0.24.0\th1:mnl8DM0o513X8fdIkmyFE/5hTYxbwYOjDS/+rK6qpRI=\ndep\tgolang.org/x/sys\tv0.21.0\th1:rF+pYz3DAGSQAxAu1CbC7catZg4ebC4UIeIhKxBZvws=\ndep\tgolang.org/x/term\tv0.21.0\th1:WVXCp+/EBEHOj53Rvu+7KiT/iElMrO8ACK16SMZ3jaA=\nbuild\t-buildmode=exe\nbuild\t-compiler=gc\nbuild\t-trimpath=true\nbuild\tDefaultGODEBUG=asynctimerchan=1,gotypesalias=0,httplaxcontentlength=1,httpmuxgo121=1,httpservecontentkeepheaders=1,panicnil=1,tls10server=1,tls3des=1,tlskyber=0,tlsrsakex=1,tlsunsafeekm=1,winreadlinkvolume=0,winsymlink=0,x509keypairleaf=0,x509negativeserial=1\nbuild\tCGO_ENABLED=0\nbuild\tGOARCH=amd64\nbuild\tGOOS=linux\nbuild\tGOAMD64=v1\nbuild\tvcs=git\nbuild\tvcs.revision=482cf6fc9babd3ab06f6606762aac10447222201\nbuild\tvcs.time=2024-12-18T15:01:18Z\nbuild\tvcs.modified=false\n"
+    module_bytes_base64: MHevDJJ0CAJB4cEH5tYY5nBhdGgJZmlsaXBwby5pby9hZ2UvY21kL2FnZQptb2QJZmlsaXBwby5pby9hZ2UJKGRldmVsKQkKZGVwCWZpbGlwcG8uaW8vZWR3YXJkczI1NTE5CXYxLjEuMAloMTpGTmY0dHl3UkMxSG1GdUtXNXhvcFdwaWdHakpLaUpTVjBDcW8wY0pXRGFBPQpkZXAJZ29sYW5nLm9yZy94L2NyeXB0bwl2MC4yNC4wCWgxOm1ubDhETTBvNTEzWDhmZElrbXlGRS81aFRZeGJ3WU9qRFMvK3JLNnFwUkk9CmRlcAlnb2xhbmcub3JnL3gvc3lzCXYwLjIxLjAJaDE6ckYrcFl6M0RBR1NRQXhBdTFDYkM3Y2F0Wmc0ZWJDNFVJZUloS3hCWnZ3cz0KZGVwCWdvbGFuZy5vcmcveC90ZXJtCXYwLjIxLjAJaDE6V1ZYQ3ArL0VCRUhPajUzUnZ1KzdLaVQvaUVsTXJPOEFDSzE2U01aM2phQT0KYnVpbGQJLWJ1aWxkbW9kZT1leGUKYnVpbGQJLWNvbXBpbGVyPWdjCmJ1aWxkCS10cmltcGF0aD10cnVlCmJ1aWxkCURlZmF1bHRHT0RFQlVHPWFzeW5jdGltZXJjaGFuPTEsZ290eXBlc2FsaWFzPTAsaHR0cGxheGNvbnRlbnRsZW5ndGg9MSxodHRwbXV4Z28xMjE9MSxodHRwc2VydmVjb250ZW50a2VlcGhlYWRlcnM9MSxwYW5pY25pbD0xLHRsczEwc2VydmVyPTEsdGxzM2Rlcz0xLHRsc2t5YmVyPTAsdGxzcnNha2V4PTEsdGxzdW5zYWZlZWttPTEsd2lucmVhZGxpbmt2b2x1bWU9MCx3aW5zeW1saW5rPTAseDUwOWtleXBhaXJsZWFmPTAseDUwOW5lZ2F0aXZlc2VyaWFsPTEKYnVpbGQJQ0dPX0VOQUJMRUQ9MApidWlsZAlHT0FSQ0g9YW1kNjQKYnVpbGQJR09PUz1saW51eApidWlsZAlHT0FNRDY0PXYxCmJ1aWxkCXZjcz1naXQKYnVpbGQJdmNzLnJldmlzaW9uPTQ4MmNmNmZjOWJhYmQzYWIwNmY2NjA2NzYyYWFjMTA0NDcyMjIyMDEKYnVpbGQJdmNzLnRpbWU9MjAyNC0xMi0xOFQxNTowMToxOFoKYnVpbGQJdmNzLm1vZGlmaWVkPWZhbHNlCvkyQzGGGCByAIJCEEEW2PI=
+    version_location:
+      offset: 3571745
+      bytes: 8
+    module_location:
+      offset: 3571755
+      bytes: 941
+    module:
+      path: filippo.io/age/cmd/age
+      main:
+        path: filippo.io/age
+        version: (devel)
+        sum: ""
+        replacement: null
+      dependencies[4]{path,version,sum,replacement}:
+        filippo.io/edwards25519,v1.1.0,"h1:FNf4tywRC1HmFuKW5xopWpigGjJKiJSV0Cqo0cJWDaA=",null
+        golang.org/x/crypto,v0.24.0,"h1:mnl8DM0o513X8fdIkmyFE/5hTYxbwYOjDS/+rK6qpRI=",null
+        golang.org/x/sys,v0.21.0,"h1:rF+pYz3DAGSQAxAu1CbC7catZg4ebC4UIeIhKxBZvws=",null
+        golang.org/x/term,v0.21.0,"h1:WVXCp+/EBEHOj53Rvu+7KiT/iElMrO8ACK16SMZ3jaA=",null
+      settings[12]{key,value}:
+        "-buildmode",exe
+        "-compiler",gc
+        "-trimpath","true"
+        DefaultGODEBUG,"asynctimerchan=1,gotypesalias=0,httplaxcontentlength=1,httpmuxgo121=1,httpservecontentkeepheaders=1,panicnil=1,tls10server=1,tls3des=1,tlskyber=0,tlsrsakex=1,tlsunsafeekm=1,winreadlinkvolume=0,winsymlink=0,x509keypairleaf=0,x509negativeserial=1"
+        CGO_ENABLED,"0"
+        GOARCH,amd64
+        GOOS,linux
+        GOAMD64,v1
+        vcs,git
+        vcs.revision,482cf6fc9babd3ab06f6606762aac10447222201
+        vcs.time,"2024-12-18T15:01:18Z"
+        vcs.modified,"false"
+      unparsed_lines: []
+      unparsed_line_bytes_base64: []
+      complete: true
+  limitations[3]: "Embedded build metadata is observed file content, not proof of compiler identity, dependency authenticity or runtime behavior.","Only Go build information is inspected; function names, source mappings, type metadata and decompiled code are not recovered.","Resource guards use max_input_bytes=268435456, max_header_search_bytes=268435456, max_build_info_bytes=1048576 and max_report_bytes=8388608; increase the named per-call budget for the next inspection when needed. Native structural table decoding retains its separate 16 MiB bound. These are not operating-system memory or CPU limits."
+confidence: observed
+authority: shipped-artifact
+environment: null
+limitations[3]: "Embedded build metadata is observed file content, not proof of compiler identity, dependency authenticity or runtime behavior.","Only Go build information is inspected; function names, source mappings, type metadata and decompiled code are not recovered.","Resource guards use max_input_bytes=268435456, max_header_search_bytes=268435456, max_build_info_bytes=1048576 and max_report_bytes=8388608; increase the named per-call budget for the next inspection when needed. Native structural table decoding retains its separate 16 MiB bound. These are not operating-system memory or CPU limits."
+relationship_coverage: null
+locations[2]:
+  - kind: artifact-path
+    path: /home/hatch/workspace/rea-nightly/2026-12-19-age-encryption/raw/age/age
+  - kind: file-offset-range
+    start: 3571712
+    end: 3571744
+evidence_links: []
+caller_input_path: age/age

@@ -1,0 +1,10 @@
+Round-trip: age-keygen -> age -r <pub> -> age -d -i key.txt == plaintext (verified byte-identical)
+Chunk test (X25519, header 168 bytes incl. final --- line):
+  plaintext 0 -> payload 32 (16-byte STREAM nonce + 1x16-byte Poly1305 tag, one empty final chunk)
+  plaintext 1 -> payload 33
+  plaintext 65536 -> payload 65568 (one full 64 KiB chunk, flagged final)
+  plaintext 65537 -> payload 65585 (two chunks, 2 tags)
+  plaintext 131072 -> payload 131120 (two full chunks)
+Multi-recipient: two -r flags produce two independent X25519 stanzas, same file key, header grows by one stanza each.
+Passphrase (via tty): header is "-> scrypt <22-char b64 salt> 18" - logN=18 (2^18 work factor), wrapped file key 32 bytes b64.
+Tamper: flipping last payload byte -> "failed to decrypt and authenticate payload chunk"; flipping first header-MAC byte -> "bad header MAC". Both exit 1, no plaintext output trusted.

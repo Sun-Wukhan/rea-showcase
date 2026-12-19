@@ -89,6 +89,14 @@ artifact from what was *inferred*, and these reports keep that discipline.
     legitimate pickup brush models; and every worldspawn still carries the
     mapper's relative texture path. The 115 MB release zip is not committed;
     the parsers and their outputs carry the findings.
+  - [age v1.2.1 encryption CLI](nightly/2026-12-19-age-encryption/REPORT.md) —
+    the whole format is a 16-byte file key wrapped once per recipient under an
+    HMAC'd text header; the STREAM payload's 64 KiB chunking and nonce layout
+    were measured from output lengths alone and confirmed with one-bit tamper
+    tests; and the official binary ships unstripped with full DWARF yet audits
+    clean, because trimpath and a reproducible VCS stamp do the real work. The
+    release tarball and ciphertext samples are not committed; the REA evidence
+    JSONs and behaviour log carry the findings.
 
 ## The worked examples
 
