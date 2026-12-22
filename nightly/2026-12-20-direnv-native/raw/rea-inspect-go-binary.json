@@ -1,0 +1,85 @@
+evidence_id: ev_467a691df486cff9a90bd12698c5cffa3df6773c55dd62e75faf7dad72628e10
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: 148820a187930d36ca6a204504e5cdb30d8396cd1a97e64c3b3f10d793c11247
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: direnv.linux-amd64
+  local_path: /home/hatch/workspace/rea-nightly/2026-12-20-direnv-native/raw/direnv.linux-amd64
+provider:
+  id: go-build-info
+  name: REA Go build-information reader
+  version: "1"
+analysis_profile: null
+predicate_type: rea.analysis
+operation: inspect_go_binary
+parameters:
+  path: /home/hatch/workspace/rea-nightly/2026-12-20-direnv-native/raw/direnv.linux-amd64
+raw_result: null
+normalized_result:
+  artifact:
+    path: /home/hatch/workspace/rea-nightly/2026-12-20-direnv-native/raw/direnv.linux-amd64
+    file_name: direnv.linux-amd64
+    sha256: 148820a187930d36ca6a204504e5cdb30d8396cd1a97e64c3b3f10d793c11247
+    bytes: 8548514
+  format: elf
+  architecture: amd64
+  bits: 64
+  byte_order: little
+  build_info:
+    header_offset: 8159232
+    encoding: inline
+    go_version: go1.26.8
+    go_version_bytes_base64: Z28xLjI2Ljg=
+    module_text: "path\tgithub.com/direnv/direnv/v2\nmod\tgithub.com/direnv/direnv/v2\tv2.38.2\t\ndep\tgithub.com/BurntSushi/toml\tv1.6.0\th1:dRaEfpa2VI55EwlIW72hMRHdWouJeRF7TPYhI+AUQjk=\ndep\tgithub.com/mattn/go-isatty\tv0.0.24\th1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsReI=\ndep\tgolang.org/x/mod\tv0.41.0\th1:qJmnOUb4YB+FsEuM3HcWucdZASCPGhsX6uljO6pog0c=\ndep\tgolang.org/x/sys\tv0.48.0\th1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo=\nbuild\t-buildmode=exe\nbuild\t-compiler=gc\nbuild\t-trimpath=true\nbuild\tCGO_ENABLED=0\nbuild\tGOARCH=amd64\nbuild\tGOOS=linux\nbuild\tGOAMD64=v1\nbuild\tvcs=git\nbuild\tvcs.revision=28a73d1df3f387e16f3c7fa888c2a049e0059e7a\nbuild\tvcs.time=2026-10-10T01:23:10Z\nbuild\tvcs.modified=false\n"
+    module_bytes_base64: MHevDJJ0CAJB4cEH5tYY5nBhdGgJZ2l0aHViLmNvbS9kaXJlbnYvZGlyZW52L3YyCm1vZAlnaXRodWIuY29tL2RpcmVudi9kaXJlbnYvdjIJdjIuMzguMgkKZGVwCWdpdGh1Yi5jb20vQnVybnRTdXNoaS90b21sCXYxLjYuMAloMTpkUmFFZnBhMlZJNTVFd2xJVzcyaE1SSGRXb3VKZVJGN1RQWWhJK0FVUWprPQpkZXAJZ2l0aHViLmNvbS9tYXR0bi9nby1pc2F0dHkJdjAuMC4yNAloMTp0R1pab1ZnVC9LaXFLMWM4b2NWTGVEUzhCU1dNUmQ0N0ozTGJ6N3ZzUmVJPQpkZXAJZ29sYW5nLm9yZy94L21vZAl2MC40MS4wCWgxOnFKbW5PVWI0WUIrRnNFdU0zSGNXdWNkWkFTQ1BHaHNYNnVsak82cG9nMGM9CmRlcAlnb2xhbmcub3JnL3gvc3lzCXYwLjQ4LjAJaDE6YmJYL2kvNk1nVDlCVkxNOVJUMXRobXhMMDR5ZVRBaGJFejRTeWFkYlhvbz0KYnVpbGQJLWJ1aWxkbW9kZT1leGUKYnVpbGQJLWNvbXBpbGVyPWdjCmJ1aWxkCS10cmltcGF0aD10cnVlCmJ1aWxkCUNHT19FTkFCTEVEPTAKYnVpbGQJR09BUkNIPWFtZDY0CmJ1aWxkCUdPT1M9bGludXgKYnVpbGQJR09BTUQ2ND12MQpidWlsZAl2Y3M9Z2l0CmJ1aWxkCXZjcy5yZXZpc2lvbj0yOGE3M2QxZGYzZjM4N2UxNmYzYzdmYTg4OGMyYTA0OWUwMDU5ZTdhCmJ1aWxkCXZjcy50aW1lPTIwMjYtMTAtMTBUMDE6MjM6MTBaCmJ1aWxkCXZjcy5tb2RpZmllZD1mYWxzZQr5MkMxhhggcgCCQhBBFtjy
+    version_location:
+      offset: 8159265
+      bytes: 8
+    module_location:
+      offset: 8159275
+      bytes: 702
+    module:
+      path: github.com/direnv/direnv/v2
+      main:
+        path: github.com/direnv/direnv/v2
+        version: v2.38.2
+        sum: ""
+        replacement: null
+      dependencies[4]{path,version,sum,replacement}:
+        github.com/BurntSushi/toml,v1.6.0,"h1:dRaEfpa2VI55EwlIW72hMRHdWouJeRF7TPYhI+AUQjk=",null
+        github.com/mattn/go-isatty,v0.0.24,"h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsReI=",null
+        golang.org/x/mod,v0.41.0,"h1:qJmnOUb4YB+FsEuM3HcWucdZASCPGhsX6uljO6pog0c=",null
+        golang.org/x/sys,v0.48.0,"h1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo=",null
+      settings[11]{key,value}:
+        "-buildmode",exe
+        "-compiler",gc
+        "-trimpath","true"
+        CGO_ENABLED,"0"
+        GOARCH,amd64
+        GOOS,linux
+        GOAMD64,v1
+        vcs,git
+        vcs.revision,28a73d1df3f387e16f3c7fa888c2a049e0059e7a
+        vcs.time,"2026-10-10T01:23:10Z"
+        vcs.modified,"false"
+      unparsed_lines: []
+      unparsed_line_bytes_base64: []
+      complete: true
+  limitations[3]: "Embedded build metadata is observed file content, not proof of compiler identity, dependency authenticity or runtime behavior.","Only Go build information is inspected; function names, source mappings, type metadata and decompiled code are not recovered.","Resource guards use max_input_bytes=268435456, max_header_search_bytes=268435456, max_build_info_bytes=1048576 and max_report_bytes=8388608; increase the named per-call budget for the next inspection when needed. Native structural table decoding retains its separate 16 MiB bound. These are not operating-system memory or CPU limits."
+confidence: observed
+authority: shipped-artifact
+environment: null
+limitations[3]: "Embedded build metadata is observed file content, not proof of compiler identity, dependency authenticity or runtime behavior.","Only Go build information is inspected; function names, source mappings, type metadata and decompiled code are not recovered.","Resource guards use max_input_bytes=268435456, max_header_search_bytes=268435456, max_build_info_bytes=1048576 and max_report_bytes=8388608; increase the named per-call budget for the next inspection when needed. Native structural table decoding retains its separate 16 MiB bound. These are not operating-system memory or CPU limits."
+relationship_coverage: null
+locations[2]:
+  - kind: artifact-path
+    path: /home/hatch/workspace/rea-nightly/2026-12-20-direnv-native/raw/direnv.linux-amd64
+  - kind: file-offset-range
+    start: 8159232
+    end: 8159264
+evidence_links: []
+caller_input_path: ./direnv.linux-amd64

@@ -1,0 +1,147 @@
+file size: 262144 bytes (256 KiB)
+sha256: 0a0e8018dbbc8d7f8cd99f05e7cdc7b4cc9e358ecfe9377ebfb2291a84c6e310
+nintendo logo match: True
+title: 'TOBUDX'  manufacturer: b'\x00\x00\x00\x00'
+CGB flag: 0x80 (0x80 = DMG+CGB dual compat)
+SGB flag: 0x03 (0x03 = SGB functions supported)
+cart type: 0x03 (0x03 = MBC1 + RAM + BATTERY)
+ROM size byte: 0x03 -> 256 KiB, 16 banks of 16 KiB
+RAM size byte: 0x02 -> 8 KiB battery SRAM
+destination: 0x01  version: 0
+header checksum: stored 0x52, recomputed 0x52, match: True
+global checksum: stored 0x9608, recomputed 0x9608, match: True
+
+entry @0x100: 00 c3 50 01 (00 = NOP, c3 50 01 = JP 0x0150)
+vector VBlank @0x40: e5 21 5d c2 c3 67 00 ff
+vector LCD STAT @0x48: e5 21 6d c2 c3 67 00 ff
+vector Timer @0x50: e5 21 7d c2 c3 67 00 ff
+vector Serial @0x58: e5 21 8d c2 c3 67 00 ff
+vector Joypad @0x60: e5 21 9d c2 c3 67 00 f5
+RST vectors 0x00-0x38 first bytes: ['0xc9', '0xff', '0x80', '0x1', '0xff', '0xff', '0xff', '0xff']
+
+bank map (16 KiB banks):
+  bank  0: entropy  6.73  0xFF  2.8%  0x00  6.6%  last non-FF offset 0x3fe7
+  bank  1: entropy  6.75  0xFF  2.3%  0x00  7.5%  last non-FF offset 0x3f80
+  bank  2: entropy  4.68  0xFF 41.9%  0x00  7.1%  last non-FF offset 0x26b1
+  bank  3: entropy  5.75  0xFF 17.0%  0x00 18.2%  last non-FF offset 0x3a39
+  bank  4: entropy  3.94  0xFF 50.8%  0x00 11.0%  last non-FF offset 0x2422
+  bank  5: entropy  4.77  0xFF 39.3%  0x00  9.9%  last non-FF offset 0x2acf
+  bank  6: entropy  4.59  0xFF 42.9%  0x00  9.7%  last non-FF offset 0x2845
+  bank  7: entropy  3.55  0xFF 46.3%  0x00 20.3%  last non-FF offset 0x2ac1
+  bank  8: entropy  5.57  0xFF 16.8%  0x00 18.5%  last non-FF offset 0x3828
+  bank  9: entropy  5.54  0xFF 26.2%  0x00  9.3%  last non-FF offset 0x31fe
+  bank 10: entropy  4.84  0xFF 34.9%  0x00 14.6%  last non-FF offset 0x2df0
+  bank 11: entropy  4.73  0xFF 29.3%  0x00 19.3%  last non-FF offset 0x36fb
+  bank 12: entropy  5.29  0xFF  3.7%  0x00  0.8%  last non-FF offset 0x3daf
+  bank 13: entropy  5.00  0xFF 16.8%  0x00  1.7%  last non-FF offset 0x3547
+  bank 14: entropy  4.83  0xFF 18.2%  0x00  1.0%  last non-FF offset 0x3458
+  bank 15: entropy  4.44  0xFF 33.1%  0x00  1.1%  last non-FF offset 0x2ad3
+
+symbols in tobudx.sym: 182
+symbols per bank: {0: 36, 1: 146}
+
+RLE decompression (1):
+  bank  0 $1165  _set_bkg_data_rle
+
+SGB (Super Game Boy) (21):
+  bank  0 $3968  _sgb_send_packet
+  bank  1 $5006  _SGB_GAME_HEAVEN_PAL01
+  bank  1 $5016  _SGB_GAME_WAVE_PAL01
+  bank  1 $5026  _SGB_GAME_ATTRDIV
+  bank  1 $5036  _SGB_GAME_WAVE_ATTRDIV
+  bank  1 $6401  _SGB_INIT6
+  bank  1 $6411  _SGB_INIT7
+  bank  1 $6421  _SGB_INIT8
+  bank  1 $6431  _SGB_FREEZE
+  bank  1 $6441  _SGB_UNFREEZE
+  bank  1 $6451  _SGB_BORDER_CHR_TRN1
+  bank  1 $6461  _SGB_BORDER_CHR_TRN2
+  bank  1 $6471  _SGB_BORDER_PCT_TRN
+  bank  1 $6481  _SGB_MLT_REQ1
+  bank  1 $6491  _SGB_MLT_REQ2
+  bank  1 $6524  _sgb_check2
+  bank  1 $6579  _SGB_UNLOCKED_PAL01
+  bank  1 $6581  _sgb_init
+  bank  1 $6589  _SGB_UNLOCKED_ATTRBLK
+  bank  1 $6834  _SGB_LOGOS_PAL01
+  bank  1 $6844  _SGB_LOGOS_ATTRDIV1
+
+music/sound (12):
+  bank  0 $1793  _wait_sound_done
+  bank  1 $4000  _heaven_song_data
+  bank  1 $4000  _highscore_song_data
+  bank  1 $4000  _mainmenu_song_data
+  bank  1 $4000  _title_song_data
+  bank  1 $4895  _score_tally_song_data
+  bank  1 $5510  _clouds_song_data
+  bank  1 $5876  _ending_part1_song_data
+  bank  1 $6270  _minigame_song_data
+  bank  1 $6674  _potato_jingle_song_data
+  bank  1 $6762  _tangram_shine_song_data
+  bank  1 $6916  _unlocked_song_data
+
+highscore/save/RAM (9):
+  bank  1 $4000  _highscore_song_data
+  bank  1 $4516  _initRAM
+  bank  1 $5556  _highscore_sprites_palette_data
+  bank  1 $5566  _tangram_data
+  bank  1 $5795  _highscore_tiles
+  bank  1 $5825  _highscore_dx_data
+  bank  1 $5917  _tangram_palette_data
+  bank  1 $6304  _saveMinigameTime
+  bank  1 $6762  _tangram_shine_song_data
+
+trig/math (3):
+  bank  0 $1307  _cos32_64
+  bank  0 $1347  _cos16_32_diff
+  bank  0 $1367  _cos4_16
+
+printable ASCII strings >=5 chars: 844
+   3>TOBUDX
+   "r+^#V
+   ++wYP
+   *foq#p
+   *foq#p
+   88@@}sZ
+   ^#V#*fo{
+   6,#6C
+   6D#6C++6
+   (!##6@#6K
+   #6U++6
+   #6[++6
+   6\#6a
+   6l#6a++6
+   6$#6j++6
+   6+#6m
+   #6l++6
+   #6G#6G#6G
+   #6S#6
+   #6\#6
+   6t#6g#6
+   #6n#6G#6n
+   ))))33
+   "s+^#V
+        
+   <<ffffffff<<
+   <<pp~~
+   <<llLLNN~~
+   ||``||
+   <<``||ffff<<
+   <<NN<<NNNN<<
+   <<NNNN>>
+   <<NNNN~~NNNN
+   ||ff||ffff||
+   <<ff````ff<<
+   ||NNNNNNNN||
+   ~~``||````~~
+   ~~````||````
+   <<ff``nnff>>
+   ffff~~ffffff
+
+MBC1 register-write opcode sites (EA lo hi, raw scan incl. data false positives): {'ld ($0000),a': 0, 'ld ($2000),a': 2, 'ld ($3000),a': 0, 'ld ($4000),a': 0, 'ld ($6000),a': 0}
+
+extra anchors:
+- "TOBUTOBU" save signature constant: ROM offset 0x2a4a1 = bank 10, $64a1 (init.o is OBJ_BANK10 in Makefile) - 1 occurrence
+- songs: songs.mk assigns MMLBANK 12,13,14,15 - matches ROM banks 12-15 (dense note data, 0.8-1.7% 0x00)
+- interrupt vectors are GBDK trampolines: push hl; ld hl,$C25D/$C26D/$C27D/$C28D/$C29D (WRAM slots, BSS base $C254 per sym); jp $0067 dispatcher
+- provenance: sha256 matches gbdev/database (Homebrew Hub) file and phmatray/cartouche THIRD_PARTY_NOTICES.md published checksum

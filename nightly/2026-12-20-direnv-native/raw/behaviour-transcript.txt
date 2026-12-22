@@ -1,0 +1,25 @@
+Behavioural transcript (single run, 2026-12-20, sandboxed HOME/XDG under raw/testhome, since removed)
+Binary: direnv.linux-amd64 v2.38.2, sha256 in sha256.txt
+Test .envrc content: "export HELLO_FROM_ENVRC=tobu42" + "PATH_add bin"
+
+1) Unallowed `direnv export bash`:
+   exit 1
+   stderr: "direnv: error <abs path>/.envrc is blocked. Run `direnv allow` to approve its content"
+   stdout STILL emitted: export DIRENV_DIFF=$'eJyszE2ymjAAAOC7ZP0o...' (zlib/base64 gzenv blob),
+   export DIRENV_WATCHES=$'eJy8z81O6zAQxfF3...' , export DIRENV_FILE=<abs path>,
+   export DIRENV_DIR=$'-<abs dir>' (note leading dash prefix on DIRENV_DIR)
+
+2) `direnv allow`: exit 0. Created exactly one file:
+   $XDG_DATA_HOME/direnv/allow/125c8eec0b7dacd123fcdbc731c2872a16b61fa0136e33760ddd559d2f1476a9
+   (64 lowercase hex chars = a SHA-256-sized name; file contents were not inspected)
+
+3) Allowed `direnv export bash` (eval'd): HELLO_FROM_ENVRC=tobu42 present in shell;
+   stderr: "direnv: loading <path>" and "direnv: export +HELLO_FROM_ENVRC ~PATH"
+
+4) `direnv status --json` after allow+load reported foundRC.allowed = 0 and loadedRC.allowed = 0
+   (numeric enum, not a boolean; 0 is the value observed in the allowed state)
+
+5) UNRESOLVED: after appending a line to the .envrc, a re-export returned exit 0 with no
+   stdout in the captured transcript. This run was flagged execution-risk by the runtime
+   and was NOT repeated, so no claim is made here about whether the tampered file was
+   blocked, silently unloaded, or unloaded via the diff mechanism. Verify manually before citing.

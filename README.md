@@ -97,6 +97,27 @@ artifact from what was *inferred*, and these reports keep that discipline.
     clean, because trimpath and a reproducible VCS stamp do the real work. The
     release tarball and ciphertext samples are not committed; the REA evidence
     JSONs and behaviour log carry the findings.
+  - [direnv v2.38.2](nightly/2026-12-20-direnv-native/REPORT.md) — the stripped
+    release binary gives up all 9,895 function names through its retained
+    .gopclntab; the whole allow/trust model is two hash functions and a
+    64-hex marker file; and a blocked .envrc still emits its watch state so
+    the shell can track a file it refused to run. The binary itself is not
+    committed; the REA JSONs, function map and behaviour transcript carry the
+    findings.
+  - [Terraformer v1.0.5 release audit](nightly/2026-12-21-terraformer-release/REPORT.md) —
+    Navid's own shipped binary, audited with the same pipeline: the release was
+    built from a dirty tree (vcs.modified=true, +dirty stamp), ships unstripped
+    with DWARF leaking /home/runner CI paths that REA's own audit missed, and
+    totals 268 assets and 22.92 GB with no checksums file. The report carries a
+    five-point fix list for v1.0.6. The two sampled binaries are not committed;
+    the REA JSONs and function lists carry the findings.
+  - [Tobu Tobu Girl Deluxe](nightly/2026-12-22-tobu-tobu-girl-dx/REPORT.md) —
+    a free open-source Game Boy platformer whose header and global checksums
+    recompute exactly and whose SHA-256 matches two independent redistributors;
+    the entire save system is 128 bytes of SRAM guarded by the ASCII magic
+    "TOBUTOBU", all five interrupt vectors are trampolines into WRAM handler
+    slots, and the last four banks are the MML-compiled soundtrack. The ROM
+    itself is not committed; the analysis and checksums carry the findings.
 
 ## The worked examples
 
