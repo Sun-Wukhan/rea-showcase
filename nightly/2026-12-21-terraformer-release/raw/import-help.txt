@@ -1,0 +1,16 @@
+Import current state to Terraform configuration
+
+Usage:
+   import [command]
+
+Available Commands:
+  github      Import current state to Terraform configuration from GitHub
+  plan        Import planned state to Terraform configuration
+
+Flags:
+  -h, --help   help for import
+
+Additional help topics:
+   import no-sort Don't sort resources
+
+Use " import [command] --help" for more information about a command.

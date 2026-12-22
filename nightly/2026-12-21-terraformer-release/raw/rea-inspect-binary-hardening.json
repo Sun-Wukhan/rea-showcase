@@ -1,0 +1,139 @@
+evidence_id: ev_7902d7d6bef88f99038b9bc6ce8884cf1724c9b2f32ff5aa9a3f6556309d1a0b
+evidence_format: 2
+subject:
+  identity:
+    kind: file
+    sha256: 142db4ea6ed85675ad548f6a2e4cdebe6ddd2d6bde8d9bb9988adae58816aa4d
+    selection: null
+    format: elf
+    architecture: x86_64
+  name: terraformer-github-linux-amd64
+  local_path: /home/hatch/workspace/rea-nightly/2026-12-21-terraformer-release/raw/terraformer-github-linux-amd64
+provider:
+  id: rea-binary-hardening
+  name: REA binary hardening parser
+  version: "1"
+analysis_profile: null
+predicate_type: rea.analysis
+operation: inspect_binary_hardening
+parameters:
+  path: /home/hatch/workspace/rea-nightly/2026-12-21-terraformer-release/raw/terraformer-github-linux-amd64
+  max_file_bytes: 67108864
+raw_result: null
+normalized_result:
+  artifact:
+    path: /home/hatch/workspace/rea-nightly/2026-12-21-terraformer-release/raw/terraformer-github-linux-amd64
+    sha256: 142db4ea6ed85675ad548f6a2e4cdebe6ddd2d6bde8d9bb9988adae58816aa4d
+    bytes: 59080030
+  format: elf
+  images[1]:
+    - format: elf
+      status: parsed
+      reason: null
+      architecture: x86_64
+      bits: 64
+      byte_order: little
+      machine: 62
+      slice: null
+      rows[10]:
+        - property: pie
+          state: disabled
+          confidence: observed
+          basis: e_type is ET_EXEC.
+          location:
+            offset: 16
+            bytes: 2
+          note: null
+          next_probe: null
+        - property: nx
+          state: enabled
+          confidence: observed
+          basis: PT_GNU_STACK p_flags does not include PF_X.
+          location:
+            offset: 516
+            bytes: 4
+          note: null
+          next_probe: null
+        - property: relro
+          state: disabled
+          confidence: observed
+          basis: PT_GNU_RELRO is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: stack_protector
+          state: unknown
+          confidence: observed
+          basis: No __stack_chk_fail symbol was found in the dynamic symbol table. A static or stripped image can omit that import while still using a stack protector.
+          location: null
+          note: No __stack_chk_fail symbol was found in the dynamic symbol table. A static or stripped image can omit that import while still using a stack protector.
+          next_probe: null
+        - property: fortify
+          state: enabled
+          confidence: observed
+          basis: Undefined dynamic symbol __vfprintf_chk is present.
+          location:
+            offset: 27192249
+            bytes: 14
+          note: null
+          next_probe: null
+        - property: cet_ibt_shstk
+          state: disabled
+          confidence: observed
+          basis: CET IBT and SHSTK GNU property note is absent. These bits are opt-in.
+          location: null
+          note: null
+          next_probe: null
+        - property: aarch64_bti_pac
+          state: not_applicable
+          confidence: observed
+          basis: AArch64 BTI and PAC notes apply to a different architecture.
+          location: null
+          note: null
+          next_probe: null
+        - property: rpath
+          state: disabled
+          confidence: observed
+          basis: DT_RPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: runpath
+          state: disabled
+          confidence: observed
+          basis: DT_RUNPATH is absent.
+          location: null
+          note: null
+          next_probe: null
+        - property: stripped
+          state: disabled
+          confidence: observed
+          basis: A section header has type SHT_SYMTAB.
+          location:
+            offset: 2936
+            bytes: 64
+          note: null
+          next_probe: null
+  limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+confidence: observed
+authority: shipped-artifact
+environment: null
+limitations[6]: "This inspection reads headers, program tables, dynamic symbols, and imports. It does not execute the image or assess exploitability.",A missing stack-protector or fortify symbol does not establish that the protection is absent.,"An undefined stack-protector or fortify symbol is a sign that some code uses the protection, not proof that all code does.","Authenticode and Mach-O code-signature rows report table or load-command presence, not signature validity.","PE control-flow guard state is the GuardFlags linker claim, not a check that CFG checks run.",Mach-O hardened runtime is not read here. inspect_signature owns CodeDirectory flags.
+relationship_coverage: null
+locations[5]:
+  - kind: artifact-path
+    path: /home/hatch/workspace/rea-nightly/2026-12-21-terraformer-release/raw/terraformer-github-linux-amd64
+  - kind: file-offset-range
+    start: 16
+    end: 18
+  - kind: file-offset-range
+    start: 516
+    end: 520
+  - kind: file-offset-range
+    start: 27192249
+    end: 27192263
+  - kind: file-offset-range
+    start: 2936
+    end: 3000
+evidence_links: []
+caller_input_path: terraformer-github-linux-amd64

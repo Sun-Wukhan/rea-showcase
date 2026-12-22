@@ -1,0 +1,2 @@
+142db4ea6ed85675ad548f6a2e4cdebe6ddd2d6bde8d9bb9988adae58816aa4d  terraformer-github-linux-amd64
+e9b76d93081729a68b686f841aef7be99bea087adc1f2eed580cf7b9acdf9656  terraformer-gmailfilter-linux-amd64

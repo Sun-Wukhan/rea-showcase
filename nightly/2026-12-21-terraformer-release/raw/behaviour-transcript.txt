@@ -1,0 +1,16 @@
+Terraformer v1.0.5
+Usage:
+   [command]
+
+Available Commands:
+  help        Help about any command
+  import      Import current state to Terraform configuration
+  plan        Plan to import current state to Terraform configuration
+  version     Print the version number of Terraformer
+  wizard      Interactive import wizard — answer questions, get the exact import command
+
+Flags:
+  -h, --help      help for this command
+  -v, --version   version for this command
+
+Use " [command] --help" for more information about a command.
